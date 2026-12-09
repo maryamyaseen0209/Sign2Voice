@@ -1,0 +1,52 @@
+{
+  "dataset": "mohibkhansherwani/DynamicWordLevelPakistanSignLanguageDataset",
+  "revision": "1ba8b9fc58ad01431e50031fe3fe31e4d01f689d",
+  "archive": "PakistanSignLanguageDatasetV2.zip",
+  "primary_subset": "laptop_data",
+  "external_subsets": {
+    "mobile_data": 2236,
+    "webcam_data": 1219
+  },
+  "subsets_not_used": [],
+  "clips_read": 7097,
+  "clips_kept_primary": 3347,
+  "excluded_by_reason": {
+    "entirely zero (no hand detected)": 103,
+    "class below minimum sample count": 41,
+    "placeholder class excluded by config": 31,
+    "shorter than 15 frames": 14
+  },
+  "classes": 67,
+  "input_tensor_shape": [
+    60,
+    126
+  ],
+  "split_strategy": "take_block_group",
+  "split_counts": {
+    "train": 2343,
+    "validation": 505,
+    "test": 499
+  },
+  "groups_per_split": {
+    "train": 469,
+    "validation": 101,
+    "test": 100
+  },
+  "group_overlap_between_splits": 0,
+  "leakage_check": [
+    {
+      "split": "random stratified (old method)",
+      "mean_nn_distance": 6.44901180267334,
+      "nn_same_class_rate": 0.709741550695825,
+      "nn_is_adjacent_take_rate": 0.10139165009940358
+    },
+    {
+      "split": "take-block group (this pipeline)",
+      "mean_nn_distance": 6.8113627433776855,
+      "nn_same_class_rate": 0.6793587174348698,
+      "nn_is_adjacent_take_rate": 0.01603206412825651
+    }
+  ],
+  "scaler": "sklearn StandardScaler fitted on training frames only",
+  "seed": 42
+}

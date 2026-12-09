@@ -1,0 +1,10 @@
+# Pinned versions used to produce the v1.0-lab3 results (Python 3.11+).
+# On Colab keep the preinstalled GPU build of torch if the exact version is unavailable.
+torch==2.15.0
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+PyYAML==6.0.3
+huggingface_hub==0.36.0
+pytest==9.1.1

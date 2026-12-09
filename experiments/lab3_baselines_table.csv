@@ -1,0 +1,5 @@
+baseline,model,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,roc_auc_macro_ovr,pr_auc_macro,top5_accuracy,log_loss,ece,params_M,size_MB,latency_ms_per_sample,latency_p95_ms,latency_device,best_val_epoch,val_macro_f1
+baseline_1,Temporal CNN,0.9940,0.9925,0.9937,0.9925,0.9925,0.9948,0.9940,0.9939,1.0000,1.0000,0.9980,0.0363,0.0216,0.1397,0.5688,0.4544,0.6694,cpu,19,0.9892
+baseline_2,BiLSTM,0.9800,0.9791,0.9780,0.9791,0.9766,0.9834,0.9800,0.9801,0.9999,0.9970,0.9980,0.0752,0.0083,0.6929,2.7807,1.9489,2.1837,cpu,30,0.9575
+baseline_3,BiGRU,0.9880,0.9866,0.9862,0.9866,0.9852,0.9898,0.9880,0.9880,1.0000,0.9990,0.9980,0.0484,0.0159,0.5281,2.1211,12.8351,21.5387,cpu,21,0.9841
+baseline_4,Transformer Encoder,0.9920,0.9910,0.9919,0.9910,0.9901,0.9936,0.9920,0.9919,1.0000,1.0000,1.0000,0.0264,0.0054,0.4291,1.7295,1.2925,3.0857,cpu,20,0.9910

@@ -1,0 +1,3 @@
+split,mean_nn_distance,nn_same_class_rate,nn_is_adjacent_take_rate
+random stratified (old method),6.44901180267334,0.709741550695825,0.10139165009940358
+take-block group (this pipeline),6.8113627433776855,0.6793587174348698,0.01603206412825651

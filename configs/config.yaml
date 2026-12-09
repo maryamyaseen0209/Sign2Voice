@@ -1,0 +1,62 @@
+# Sign2Voice-PK | AIC380 Lab Assignment 3 (Phase I) — single source of truth.
+# Every script reads this file. Change values here, never inside model files.
+
+seed: 42
+
+paths:
+  raw_dir: data/raw                       # downloaded publisher archives (not committed)
+  processed_dir: data/processed           # cached resampled tensors (not committed)
+  preprocessors_dir: saved_models/preprocessors
+  baselines_dir: saved_models/baselines
+  manifest: saved_models/weights_manifest.json
+  experiments_dir: experiments
+
+dataset:
+  hf_repo: mohibkhansherwani/DynamicWordLevelPakistanSignLanguageDataset
+  revision: 1ba8b9fc58ad01431e50031fe3fe31e4d01f689d   # pinned publisher revision
+  archive: PakistanSignLanguageDatasetV2.zip
+  primary_subset: laptop_data       # webcam/desktop recordings -> train / validation / test
+  external_subset:                  # other recording setups -> cross-device stress tests only (never trained on)
+    - mobile_data                   #   phone camera
+    - webcam_data                   #   separate webcam session
+  exclude_labels: [test_word]       # publisher placeholder class, not a PSL word
+  min_frames: 15
+  min_samples_per_class: 20
+  sequence_length: 60               # every clip is linearly resampled to 60 frames
+  features_per_frame: 126           # 2 hands x 21 MediaPipe landmarks x (x, y, z)
+
+split:
+  # Video-group split for sign language: clips are grouped into blocks of
+  # consecutive recording takes, and a whole block goes to exactly one split,
+  # so near-identical neighbouring repetitions cannot leak into the test set.
+  strategy: take_block_group
+  block_size: 5                     # takes 0-4, 5-9, ... form one recording group
+  train_blocks_per_class: 7         # 70 %
+  # the remaining 3 blocks alternate 1/2 and 2/1 between validation and test (15 % / 15 %)
+
+training:
+  batch_size: 32
+  max_epochs: 50
+  early_stopping_patience: 8
+  monitor: val_macro_f1
+  optimizer: AdamW
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  lr_scheduler: {name: ReduceLROnPlateau, factor: 0.5, patience: 4}
+  gradient_clip_norm: 5.0
+  loss: CrossEntropyLoss
+
+models:
+  hidden: 128
+  dropout: 0.2
+  baselines:                         # order fixes the baseline_<n> file names
+    - temporal_cnn
+    - bilstm
+    - bigru
+    - transformer
+
+evaluation:
+  latency_warmup: 10
+  latency_repeats: 100
+  latency_batch_size: 1
+  top_k: 5

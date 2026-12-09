@@ -1,0 +1,9 @@
+model,eval_set,n,accuracy,macro_f1,weighted_f1,roc_auc_macro_ovr
+Temporal CNN,mobile_data,2236,0.5845,0.5508,0.5461,0.9621
+Temporal CNN,webcam_data,1219,0.8638,0.8367,0.8366,0.9844
+BiLSTM,mobile_data,2236,0.3175,0.3114,0.3028,0.8806
+BiLSTM,webcam_data,1219,0.5053,0.4779,0.4775,0.9664
+BiGRU,mobile_data,2236,0.3672,0.3431,0.3354,0.9256
+BiGRU,webcam_data,1219,0.6514,0.6131,0.6129,0.9827
+Transformer Encoder,mobile_data,2236,0.5617,0.5192,0.5323,0.9452
+Transformer Encoder,webcam_data,1219,0.8138,0.7873,0.7872,0.9813

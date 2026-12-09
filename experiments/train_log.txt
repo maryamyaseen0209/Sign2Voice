@@ -1,0 +1,127 @@
+
+===== baseline_1: Temporal CNN on cpu =====
+[temporal_cnn] epoch 01 loss 3.1317 train-F1 0.3899 val-loss 2.2155 val-F1 0.6333 *
+[temporal_cnn] epoch 02 loss 1.7882 train-F1 0.8167 val-loss 1.1931 val-F1 0.9194 *
+[temporal_cnn] epoch 03 loss 1.0057 train-F1 0.9355 val-loss 0.6554 val-F1 0.9597 *
+[temporal_cnn] epoch 04 loss 0.5818 train-F1 0.9804 val-loss 0.3953 val-F1 0.9724 *
+[temporal_cnn] epoch 05 loss 0.3492 train-F1 0.9890 val-loss 0.2694 val-F1 0.9715
+[temporal_cnn] epoch 06 loss 0.2440 train-F1 0.9897 val-loss 0.3050 val-F1 0.9549
+[temporal_cnn] epoch 07 loss 0.1983 train-F1 0.9885 val-loss 0.1583 val-F1 0.9855 *
+[temporal_cnn] epoch 08 loss 0.1459 train-F1 0.9928 val-loss 0.1271 val-F1 0.9868 *
+[temporal_cnn] epoch 09 loss 0.1072 train-F1 0.9953 val-loss 0.1021 val-F1 0.9858
+[temporal_cnn] epoch 10 loss 0.0874 train-F1 0.9945 val-loss 0.0992 val-F1 0.9815
+[temporal_cnn] epoch 11 loss 0.0740 train-F1 0.9962 val-loss 0.0826 val-F1 0.9847
+[temporal_cnn] epoch 12 loss 0.0629 train-F1 0.9970 val-loss 0.0925 val-F1 0.9808
+[temporal_cnn] epoch 13 loss 0.0642 train-F1 0.9932 val-loss 0.0930 val-F1 0.9858
+[temporal_cnn] epoch 14 loss 0.0425 train-F1 0.9966 val-loss 0.0743 val-F1 0.9828
+[temporal_cnn] epoch 15 loss 0.0350 train-F1 0.9979 val-loss 0.0680 val-F1 0.9871 *
+[temporal_cnn] epoch 16 loss 0.0337 train-F1 0.9983 val-loss 0.0608 val-F1 0.9847
+[temporal_cnn] epoch 17 loss 0.0301 train-F1 0.9991 val-loss 0.0586 val-F1 0.9847
+[temporal_cnn] epoch 18 loss 0.0310 train-F1 0.9970 val-loss 0.0695 val-F1 0.9828
+[temporal_cnn] epoch 19 loss 0.0273 train-F1 0.9983 val-loss 0.0616 val-F1 0.9892 *
+[temporal_cnn] epoch 20 loss 0.0287 train-F1 0.9983 val-loss 0.0732 val-F1 0.9828
+[temporal_cnn] epoch 21 loss 0.0242 train-F1 0.9983 val-loss 0.0489 val-F1 0.9910 *
+[temporal_cnn] epoch 22 loss 0.0231 train-F1 0.9991 val-loss 0.0561 val-F1 0.9871
+[temporal_cnn] epoch 23 loss 0.0247 train-F1 0.9979 val-loss 0.0693 val-F1 0.9828
+[temporal_cnn] epoch 24 loss 0.0282 train-F1 0.9966 val-loss 0.0625 val-F1 0.9849
+[temporal_cnn] epoch 25 loss 0.0291 train-F1 0.9961 val-loss 0.0555 val-F1 0.9847
+[temporal_cnn] epoch 26 loss 0.0195 train-F1 0.9983 val-loss 0.0442 val-F1 0.9868
+[temporal_cnn] epoch 27 loss 0.0180 train-F1 0.9987 val-loss 0.0467 val-F1 0.9847
+[temporal_cnn] epoch 28 loss 0.0160 train-F1 0.9996 val-loss 0.0450 val-F1 0.9847
+[temporal_cnn] epoch 29 loss 0.0134 train-F1 0.9991 val-loss 0.0461 val-F1 0.9871
+
+===== baseline_2: BiLSTM on cpu =====
+[bilstm] epoch 01 loss 3.1575 train-F1 0.2327 val-loss 1.9091 val-F1 0.5076 *
+[bilstm] epoch 02 loss 1.2745 train-F1 0.7225 val-loss 0.9265 val-F1 0.8006 *
+[bilstm] epoch 03 loss 0.5963 train-F1 0.9014 val-loss 0.5880 val-F1 0.8544 *
+[bilstm] epoch 04 loss 0.3437 train-F1 0.9383 val-loss 0.3795 val-F1 0.9075 *
+[bilstm] epoch 05 loss 0.2035 train-F1 0.9680 val-loss 0.3297 val-F1 0.9149 *
+[bilstm] epoch 06 loss 0.1528 train-F1 0.9721 val-loss 0.3436 val-F1 0.9074
+[bilstm] epoch 07 loss 0.1195 train-F1 0.9813 val-loss 0.2360 val-F1 0.9294 *
+[bilstm] epoch 08 loss 0.0962 train-F1 0.9842 val-loss 0.2114 val-F1 0.9338 *
+[bilstm] epoch 09 loss 0.0727 train-F1 0.9867 val-loss 0.2446 val-F1 0.9381 *
+[bilstm] epoch 10 loss 0.0914 train-F1 0.9820 val-loss 0.2796 val-F1 0.9167
+[bilstm] epoch 11 loss 0.0543 train-F1 0.9906 val-loss 0.1767 val-F1 0.9490 *
+[bilstm] epoch 12 loss 0.0308 train-F1 0.9962 val-loss 0.1705 val-F1 0.9530 *
+[bilstm] epoch 13 loss 0.0307 train-F1 0.9945 val-loss 0.1879 val-F1 0.9403
+[bilstm] epoch 14 loss 0.0417 train-F1 0.9927 val-loss 0.1964 val-F1 0.9456
+[bilstm] epoch 15 loss 0.0253 train-F1 0.9966 val-loss 0.1582 val-F1 0.9558 *
+[bilstm] epoch 16 loss 0.0181 train-F1 0.9970 val-loss 0.1804 val-F1 0.9456
+[bilstm] epoch 17 loss 0.0148 train-F1 0.9979 val-loss 0.1580 val-F1 0.9407
+[bilstm] epoch 18 loss 0.0133 train-F1 0.9974 val-loss 0.1526 val-F1 0.9495
+[bilstm] epoch 19 loss 0.0078 train-F1 0.9987 val-loss 0.1564 val-F1 0.9529
+[bilstm] epoch 20 loss 0.0081 train-F1 0.9979 val-loss 0.1667 val-F1 0.9541
+[bilstm] epoch 21 loss 0.0065 train-F1 0.9996 val-loss 0.1775 val-F1 0.9439
+[bilstm] epoch 22 loss 0.0049 train-F1 0.9996 val-loss 0.1554 val-F1 0.9596 *
+[bilstm] epoch 23 loss 0.0046 train-F1 0.9996 val-loss 0.1687 val-F1 0.9456
+[bilstm] epoch 24 loss 0.0037 train-F1 0.9996 val-loss 0.1673 val-F1 0.9482
+[bilstm] epoch 25 loss 0.0035 train-F1 0.9996 val-loss 0.1739 val-F1 0.9456
+[bilstm] epoch 26 loss 0.0033 train-F1 1.0000 val-loss 0.1630 val-F1 0.9477
+[bilstm] epoch 27 loss 0.0028 train-F1 1.0000 val-loss 0.1675 val-F1 0.9456
+[bilstm] epoch 28 loss 0.0027 train-F1 1.0000 val-loss 0.1659 val-F1 0.9471
+[bilstm] epoch 29 loss 0.0026 train-F1 1.0000 val-loss 0.1665 val-F1 0.9471
+[bilstm] epoch 30 loss 0.0023 train-F1 1.0000 val-loss 0.1649 val-F1 0.9507
+
+===== baseline_3: BiGRU on cpu =====
+[bigru] epoch 01 loss 2.9078 train-F1 0.3123 val-loss 1.6743 val-F1 0.6681 *
+[bigru] epoch 02 loss 1.0537 train-F1 0.8573 val-loss 0.6015 val-F1 0.9099 *
+[bigru] epoch 03 loss 0.3708 train-F1 0.9684 val-loss 0.3307 val-F1 0.9170 *
+[bigru] epoch 04 loss 0.1943 train-F1 0.9757 val-loss 0.2172 val-F1 0.9251 *
+[bigru] epoch 05 loss 0.0971 train-F1 0.9927 val-loss 0.1827 val-F1 0.9542 *
+[bigru] epoch 06 loss 0.0728 train-F1 0.9910 val-loss 0.2096 val-F1 0.9429
+[bigru] epoch 07 loss 0.0501 train-F1 0.9958 val-loss 0.1300 val-F1 0.9636 *
+[bigru] epoch 08 loss 0.0304 train-F1 0.9970 val-loss 0.1134 val-F1 0.9728 *
+[bigru] epoch 09 loss 0.0297 train-F1 0.9957 val-loss 0.1426 val-F1 0.9537
+[bigru] epoch 10 loss 0.0258 train-F1 0.9970 val-loss 0.1008 val-F1 0.9613
+[bigru] epoch 11 loss 0.0159 train-F1 0.9974 val-loss 0.0875 val-F1 0.9759 *
+[bigru] epoch 12 loss 0.0113 train-F1 0.9983 val-loss 0.0836 val-F1 0.9583
+[bigru] epoch 13 loss 0.0110 train-F1 0.9991 val-loss 0.0874 val-F1 0.9610
+[bigru] epoch 14 loss 0.0086 train-F1 0.9983 val-loss 0.0976 val-F1 0.9747
+[bigru] epoch 15 loss 0.0073 train-F1 0.9991 val-loss 0.0712 val-F1 0.9797 *
+[bigru] epoch 16 loss 0.0054 train-F1 0.9996 val-loss 0.0725 val-F1 0.9776
+[bigru] epoch 17 loss 0.0042 train-F1 1.0000 val-loss 0.0832 val-F1 0.9589
+[bigru] epoch 18 loss 0.0036 train-F1 1.0000 val-loss 0.0692 val-F1 0.9754
+[bigru] epoch 19 loss 0.0031 train-F1 1.0000 val-loss 0.0702 val-F1 0.9796
+[bigru] epoch 20 loss 0.0029 train-F1 1.0000 val-loss 0.0664 val-F1 0.9798 *
+[bigru] epoch 21 loss 0.0024 train-F1 1.0000 val-loss 0.0647 val-F1 0.9841 *
+[bigru] epoch 22 loss 0.0022 train-F1 1.0000 val-loss 0.0655 val-F1 0.9820
+[bigru] epoch 23 loss 0.0022 train-F1 1.0000 val-loss 0.0646 val-F1 0.9820
+[bigru] epoch 24 loss 0.0022 train-F1 1.0000 val-loss 0.0640 val-F1 0.9841
+[bigru] epoch 25 loss 0.0020 train-F1 1.0000 val-loss 0.0649 val-F1 0.9820
+[bigru] epoch 26 loss 0.0019 train-F1 1.0000 val-loss 0.0645 val-F1 0.9820
+[bigru] epoch 27 loss 0.0018 train-F1 1.0000 val-loss 0.0640 val-F1 0.9820
+[bigru] epoch 28 loss 0.0018 train-F1 1.0000 val-loss 0.0638 val-F1 0.9820
+[bigru] epoch 29 loss 0.0017 train-F1 1.0000 val-loss 0.0636 val-F1 0.9820
+
+===== baseline_4: Transformer Encoder on cpu =====
+[transformer] epoch 01 loss 2.4668 train-F1 0.4849 val-loss 1.1620 val-F1 0.7962 *
+[transformer] epoch 02 loss 0.6754 train-F1 0.9244 val-loss 0.3065 val-F1 0.9599 *
+[transformer] epoch 03 loss 0.2138 train-F1 0.9794 val-loss 0.2912 val-F1 0.9065
+[transformer] epoch 04 loss 0.1137 train-F1 0.9855 val-loss 0.1392 val-F1 0.9463
+[transformer] epoch 05 loss 0.0597 train-F1 0.9923 val-loss 0.0916 val-F1 0.9733 *
+[transformer] epoch 06 loss 0.0393 train-F1 0.9953 val-loss 0.1649 val-F1 0.9359
+[transformer] epoch 07 loss 0.0480 train-F1 0.9923 val-loss 0.0880 val-F1 0.9728
+[transformer] epoch 08 loss 0.0352 train-F1 0.9940 val-loss 0.0725 val-F1 0.9719
+[transformer] epoch 09 loss 0.0432 train-F1 0.9906 val-loss 0.1827 val-F1 0.9453
+[transformer] epoch 10 loss 0.0728 train-F1 0.9851 val-loss 0.1498 val-F1 0.9432
+[transformer] epoch 11 loss 0.0227 train-F1 0.9957 val-loss 0.0592 val-F1 0.9787 *
+[transformer] epoch 12 loss 0.0129 train-F1 0.9983 val-loss 0.0469 val-F1 0.9796 *
+[transformer] epoch 13 loss 0.0061 train-F1 0.9996 val-loss 0.0426 val-F1 0.9811 *
+[transformer] epoch 14 loss 0.0045 train-F1 1.0000 val-loss 0.0436 val-F1 0.9810
+[transformer] epoch 15 loss 0.0035 train-F1 1.0000 val-loss 0.0430 val-F1 0.9820 *
+[transformer] epoch 16 loss 0.0031 train-F1 1.0000 val-loss 0.0441 val-F1 0.9773
+[transformer] epoch 17 loss 0.0027 train-F1 1.0000 val-loss 0.0414 val-F1 0.9810
+[transformer] epoch 18 loss 0.0025 train-F1 1.0000 val-loss 0.0410 val-F1 0.9842 *
+[transformer] epoch 19 loss 0.0023 train-F1 1.0000 val-loss 0.0413 val-F1 0.9773
+[transformer] epoch 20 loss 0.0022 train-F1 1.0000 val-loss 0.0412 val-F1 0.9810
+[transformer] epoch 21 loss 0.0020 train-F1 1.0000 val-loss 0.0392 val-F1 0.9842
+[transformer] epoch 22 loss 0.0018 train-F1 1.0000 val-loss 0.0395 val-F1 0.9810
+[transformer] epoch 23 loss 0.0018 train-F1 1.0000 val-loss 0.0401 val-F1 0.9810
+[transformer] epoch 24 loss 0.0016 train-F1 1.0000 val-loss 0.0393 val-F1 0.9810
+[transformer] epoch 25 loss 0.0016 train-F1 1.0000 val-loss 0.0386 val-F1 0.9810
+[transformer] epoch 26 loss 0.0015 train-F1 1.0000 val-loss 0.0385 val-F1 0.9810
+baseline_id               model    model_key                            file            framework  params  params_M  size_MB  best_val_epoch  epochs_trained  best_val_macro_f1  best_val_accuracy  train_time_s
+ baseline_1        Temporal CNN temporal_cnn baseline_1_temporal_cnn_best.pt PyTorch 2.15.0+cu132  139715    0.1397   0.5688              21              29             0.9910             0.9921          37.6
+ baseline_2              BiLSTM       bilstm       baseline_2_bilstm_best.pt PyTorch 2.15.0+cu132  692931    0.6929   2.7807              22              30             0.9596             0.9624         135.9
+ baseline_3               BiGRU        bigru        baseline_3_bigru_best.pt PyTorch 2.15.0+cu132  528067    0.5281   2.1211              21              29             0.9841             0.9842         194.5
+ baseline_4 Transformer Encoder  transformer  baseline_4_transformer_best.pt PyTorch 2.15.0+cu132  429123    0.4291   1.7296              18              26             0.9842             0.9861         147.1
