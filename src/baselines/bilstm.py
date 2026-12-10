@@ -1,4 +1,4 @@
-"""Baseline 2 — 2-layer Bidirectional LSTM with mean pooling over time."""
+"""[ASSIGNMENT 3 · Module 2 · Baseline 2]  Baseline 2 — 2-layer Bidirectional LSTM with mean pooling over time."""
 from torch import nn
 
 

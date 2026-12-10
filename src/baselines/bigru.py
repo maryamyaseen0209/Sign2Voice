@@ -1,4 +1,4 @@
-"""Baseline 3 — 2-layer Bidirectional GRU with mean pooling over time."""
+"""[ASSIGNMENT 3 · Module 2 · Baseline 3]  Baseline 3 — 2-layer Bidirectional GRU with mean pooling over time."""
 from torch import nn
 
 

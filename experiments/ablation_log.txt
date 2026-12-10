@@ -1,0 +1,241 @@
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+variant                              A
+description              Full MATS-Net
+removed                              -
+params_M                       0.39882
+latency_ms                    2.648994
+best_val_epoch                      25
+val_macro_f1                  0.997858
+test_accuracy                      1.0
+test_macro_f1                      1.0
+test_weighted_f1                   1.0
+test_roc_auc                       1.0
+test_pr_auc                        1.0
+test_log_loss                  0.08937
+test_ece                      0.084553
+mobile_data_macro_f1          0.891304
+webcam_data_macro_f1           0.92369
+cross_device_macro_f1         0.907497
+
+===== Ablation B: w/o Hand-Geometry Normalisation (primary) =====
+[ablation_B_no_geometry] epoch 01 loss 3.0243 train-F1 0.3381 val-F1 0.6399 *
+[ablation_B_no_geometry] epoch 02 loss 1.7691 train-F1 0.7283 val-F1 0.8964 *
+[ablation_B_no_geometry] epoch 03 loss 1.3047 train-F1 0.8575 val-F1 0.8875
+[ablation_B_no_geometry] epoch 04 loss 1.1193 train-F1 0.9224 val-F1 0.9339 *
+[ablation_B_no_geometry] epoch 05 loss 1.0319 train-F1 0.9451 val-F1 0.9593 *
+[ablation_B_no_geometry] epoch 06 loss 1.0108 train-F1 0.9442 val-F1 0.9550
+[ablation_B_no_geometry] epoch 07 loss 0.9612 train-F1 0.9645 val-F1 0.9596 *
+[ablation_B_no_geometry] epoch 08 loss 0.9389 train-F1 0.9663 val-F1 0.9793 *
+[ablation_B_no_geometry] epoch 09 loss 0.9034 train-F1 0.9812 val-F1 0.9652
+[ablation_B_no_geometry] epoch 10 loss 0.9125 train-F1 0.9701 val-F1 0.9805 *
+[ablation_B_no_geometry] epoch 11 loss 0.9318 train-F1 0.9633 val-F1 0.9546
+[ablation_B_no_geometry] epoch 12 loss 0.8872 train-F1 0.9774 val-F1 0.9822 *
+[ablation_B_no_geometry] epoch 13 loss 0.8714 train-F1 0.9824 val-F1 0.9693
+[ablation_B_no_geometry] epoch 14 loss 0.8580 train-F1 0.9881 val-F1 0.9806
+[ablation_B_no_geometry] epoch 15 loss 0.8434 train-F1 0.9914 val-F1 0.9905 *
+[ablation_B_no_geometry] epoch 16 loss 0.8506 train-F1 0.9838 val-F1 0.9920 *
+[ablation_B_no_geometry] epoch 17 loss 0.8530 train-F1 0.9830 val-F1 0.9773
+[ablation_B_no_geometry] epoch 18 loss 0.8407 train-F1 0.9906 val-F1 0.9897
+[ablation_B_no_geometry] epoch 19 loss 0.8438 train-F1 0.9876 val-F1 0.9789
+[ablation_B_no_geometry] epoch 20 loss 0.8422 train-F1 0.9872 val-F1 0.9825
+[ablation_B_no_geometry] epoch 21 loss 0.8318 train-F1 0.9893 val-F1 0.9795
+[ablation_B_no_geometry] epoch 22 loss 0.8188 train-F1 0.9919 val-F1 0.9913
+[ablation_B_no_geometry] epoch 23 loss 0.8006 train-F1 0.9961 val-F1 0.9912
+[ablation_B_no_geometry] epoch 24 loss 0.7961 train-F1 0.9970 val-F1 0.9928 *
+[ablation_B_no_geometry] epoch 25 loss 0.7918 train-F1 0.9979 val-F1 0.9928
+[ablation_B_no_geometry] epoch 26 loss 0.7929 train-F1 0.9961 val-F1 0.9941 *
+[ablation_B_no_geometry] epoch 27 loss 0.7888 train-F1 0.9987 val-F1 0.9920
+[ablation_B_no_geometry] epoch 28 loss 0.7828 train-F1 0.9991 val-F1 0.9897
+[ablation_B_no_geometry] epoch 29 loss 0.7869 train-F1 0.9979 val-F1 0.9883
+[ablation_B_no_geometry] epoch 30 loss 0.7871 train-F1 0.9966 val-F1 0.9753
+[ablation_B_no_geometry] epoch 31 loss 0.7929 train-F1 0.9962 val-F1 0.9879
+[ablation_B_no_geometry] epoch 32 loss 0.7848 train-F1 0.9979 val-F1 0.9905
+[ablation_B_no_geometry] epoch 33 loss 0.7775 train-F1 0.9991 val-F1 0.9912
+[ablation_B_no_geometry] epoch 34 loss 0.7796 train-F1 0.9979 val-F1 0.9928
+[ablation_B_no_geometry] epoch 35 loss 0.7841 train-F1 0.9970 val-F1 0.9935
+[ablation_B_no_geometry] epoch 36 loss 0.7740 train-F1 1.0000 val-F1 0.9907
+[ablation_B_no_geometry] epoch 37 loss 0.7733 train-F1 0.9996 val-F1 0.9868
+[ablation_B_no_geometry] epoch 38 loss 0.7755 train-F1 0.9983 val-F1 0.9907
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+variant                                                          B
+description              w/o Hand-Geometry Normalisation (primary)
+removed                                                no_geometry
+params_M                                                    0.3809
+latency_ms                                                1.434373
+best_val_epoch                                                  26
+val_macro_f1                                              0.994132
+test_accuracy                                              0.98998
+test_macro_f1                                             0.988031
+test_weighted_f1                                          0.989572
+test_roc_auc                                                   1.0
+test_pr_auc                                                    1.0
+test_log_loss                                             0.109523
+test_ece                                                  0.082485
+mobile_data_macro_f1                                      0.476566
+webcam_data_macro_f1                                      0.856677
+cross_device_macro_f1                                     0.666621
+
+===== Ablation C: w/o Multi-Scale Residual SE blocks =====
+[ablation_C_no_multiscale] epoch 01 loss 2.6866 train-F1 0.4649 val-F1 0.7674 *
+[ablation_C_no_multiscale] epoch 02 loss 1.4104 train-F1 0.8349 val-F1 0.9126 *
+[ablation_C_no_multiscale] epoch 03 loss 1.0726 train-F1 0.9314 val-F1 0.9471 *
+[ablation_C_no_multiscale] epoch 04 loss 0.9904 train-F1 0.9458 val-F1 0.9742 *
+[ablation_C_no_multiscale] epoch 05 loss 0.9226 train-F1 0.9747 val-F1 0.9635
+[ablation_C_no_multiscale] epoch 06 loss 0.9043 train-F1 0.9762 val-F1 0.9738
+[ablation_C_no_multiscale] epoch 07 loss 0.8668 train-F1 0.9871 val-F1 0.9621
+[ablation_C_no_multiscale] epoch 08 loss 0.8654 train-F1 0.9855 val-F1 0.9849 *
+[ablation_C_no_multiscale] epoch 09 loss 0.8389 train-F1 0.9953 val-F1 0.9828
+[ablation_C_no_multiscale] epoch 10 loss 0.8338 train-F1 0.9919 val-F1 0.9753
+[ablation_C_no_multiscale] epoch 11 loss 0.8432 train-F1 0.9884 val-F1 0.9621
+[ablation_C_no_multiscale] epoch 12 loss 0.8292 train-F1 0.9936 val-F1 0.9630
+[ablation_C_no_multiscale] epoch 13 loss 0.8662 train-F1 0.9790 val-F1 0.9793
+[ablation_C_no_multiscale] epoch 14 loss 0.8147 train-F1 0.9949 val-F1 0.9803
+[ablation_C_no_multiscale] epoch 15 loss 0.8019 train-F1 0.9966 val-F1 0.9872 *
+[ablation_C_no_multiscale] epoch 16 loss 0.7947 train-F1 0.9966 val-F1 0.9874 *
+[ablation_C_no_multiscale] epoch 17 loss 0.7947 train-F1 0.9970 val-F1 0.9838
+[ablation_C_no_multiscale] epoch 18 loss 0.7874 train-F1 0.9987 val-F1 0.9813
+[ablation_C_no_multiscale] epoch 19 loss 0.7861 train-F1 0.9979 val-F1 0.9788
+[ablation_C_no_multiscale] epoch 20 loss 0.7916 train-F1 0.9961 val-F1 0.9842
+[ablation_C_no_multiscale] epoch 21 loss 0.7851 train-F1 0.9974 val-F1 0.9802
+[ablation_C_no_multiscale] epoch 22 loss 0.7818 train-F1 0.9991 val-F1 0.9865
+[ablation_C_no_multiscale] epoch 23 loss 0.7774 train-F1 0.9991 val-F1 0.9867
+[ablation_C_no_multiscale] epoch 24 loss 0.7761 train-F1 0.9987 val-F1 0.9948 *
+[ablation_C_no_multiscale] epoch 25 loss 0.7765 train-F1 0.9983 val-F1 0.9909
+[ablation_C_no_multiscale] epoch 26 loss 0.7731 train-F1 0.9991 val-F1 0.9892
+[ablation_C_no_multiscale] epoch 27 loss 0.7743 train-F1 0.9987 val-F1 0.9882
+[ablation_C_no_multiscale] epoch 28 loss 0.7724 train-F1 0.9991 val-F1 0.9858
+[ablation_C_no_multiscale] epoch 29 loss 0.7724 train-F1 0.9996 val-F1 0.9865
+[ablation_C_no_multiscale] epoch 30 loss 0.7718 train-F1 0.9987 val-F1 0.9898
+[ablation_C_no_multiscale] epoch 31 loss 0.7707 train-F1 0.9987 val-F1 0.9844
+[ablation_C_no_multiscale] epoch 32 loss 0.7712 train-F1 0.9991 val-F1 0.9858
+[ablation_C_no_multiscale] epoch 33 loss 0.7701 train-F1 0.9991 val-F1 0.9858
+[ablation_C_no_multiscale] epoch 34 loss 0.7698 train-F1 0.9991 val-F1 0.9882
+[ablation_C_no_multiscale] epoch 35 loss 0.7682 train-F1 0.9996 val-F1 0.9939
+[ablation_C_no_multiscale] epoch 36 loss 0.7675 train-F1 0.9996 val-F1 0.9912
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+variant                                                   C
+description              w/o Multi-Scale Residual SE blocks
+removed                                       no_multiscale
+params_M                                           0.290884
+latency_ms                                         0.870759
+best_val_epoch                                           24
+val_macro_f1                                       0.994842
+test_accuracy                                      0.993988
+test_macro_f1                                      0.994358
+test_weighted_f1                                   0.994094
+test_roc_auc                                            1.0
+test_pr_auc                                             1.0
+test_log_loss                                      0.098646
+test_ece                                           0.083257
+mobile_data_macro_f1                               0.894647
+webcam_data_macro_f1                               0.890341
+cross_device_macro_f1                              0.892494
+
+===== Ablation D: w/o Temporal Attention + attention pooling =====
+[ablation_D_no_attention] epoch 01 loss 2.7475 train-F1 0.4521 val-F1 0.7844 *
+[ablation_D_no_attention] epoch 02 loss 1.4924 train-F1 0.8307 val-F1 0.9337 *
+[ablation_D_no_attention] epoch 03 loss 1.1387 train-F1 0.9182 val-F1 0.9497 *
+[ablation_D_no_attention] epoch 04 loss 1.0261 train-F1 0.9505 val-F1 0.9524 *
+[ablation_D_no_attention] epoch 05 loss 0.9802 train-F1 0.9592 val-F1 0.9522
+[ablation_D_no_attention] epoch 06 loss 0.9338 train-F1 0.9759 val-F1 0.9772 *
+[ablation_D_no_attention] epoch 07 loss 0.9127 train-F1 0.9787 val-F1 0.9830 *
+[ablation_D_no_attention] epoch 08 loss 0.9004 train-F1 0.9856 val-F1 0.9909 *
+[ablation_D_no_attention] epoch 09 loss 0.8796 train-F1 0.9888 val-F1 0.9879
+[ablation_D_no_attention] epoch 10 loss 0.8829 train-F1 0.9824 val-F1 0.9837
+[ablation_D_no_attention] epoch 11 loss 0.8621 train-F1 0.9915 val-F1 0.9847
+[ablation_D_no_attention] epoch 12 loss 0.8483 train-F1 0.9944 val-F1 0.9912 *
+[ablation_D_no_attention] epoch 13 loss 0.8492 train-F1 0.9906 val-F1 0.9925 *
+[ablation_D_no_attention] epoch 14 loss 0.8452 train-F1 0.9931 val-F1 0.9892
+[ablation_D_no_attention] epoch 15 loss 0.8388 train-F1 0.9936 val-F1 0.9924
+[ablation_D_no_attention] epoch 16 loss 0.8383 train-F1 0.9936 val-F1 0.9940 *
+[ablation_D_no_attention] epoch 17 loss 0.8296 train-F1 0.9949 val-F1 0.9927
+[ablation_D_no_attention] epoch 18 loss 0.8224 train-F1 0.9948 val-F1 0.9886
+[ablation_D_no_attention] epoch 19 loss 0.8237 train-F1 0.9953 val-F1 0.9949 *
+[ablation_D_no_attention] epoch 20 loss 0.8254 train-F1 0.9923 val-F1 0.9939
+[ablation_D_no_attention] epoch 21 loss 0.8136 train-F1 0.9948 val-F1 0.9979 *
+[ablation_D_no_attention] epoch 22 loss 0.8201 train-F1 0.9906 val-F1 0.9874
+[ablation_D_no_attention] epoch 23 loss 0.8237 train-F1 0.9931 val-F1 0.9979
+[ablation_D_no_attention] epoch 24 loss 0.8211 train-F1 0.9914 val-F1 0.9849
+[ablation_D_no_attention] epoch 25 loss 0.8183 train-F1 0.9928 val-F1 0.9948
+[ablation_D_no_attention] epoch 26 loss 0.8071 train-F1 0.9970 val-F1 0.9979
+[ablation_D_no_attention] epoch 27 loss 0.7933 train-F1 0.9979 val-F1 0.9955
+[ablation_D_no_attention] epoch 28 loss 0.7852 train-F1 0.9987 val-F1 0.9979
+[ablation_D_no_attention] epoch 29 loss 0.7849 train-F1 0.9991 val-F1 0.9979
+[ablation_D_no_attention] epoch 30 loss 0.7870 train-F1 0.9974 val-F1 0.9979
+[ablation_D_no_attention] epoch 31 loss 0.7841 train-F1 0.9996 val-F1 0.9979
+[ablation_D_no_attention] epoch 32 loss 0.7814 train-F1 0.9996 val-F1 0.9979
+[ablation_D_no_attention] epoch 33 loss 0.7787 train-F1 0.9991 val-F1 0.9979
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+variant                                                           D
+description              w/o Temporal Attention + attention pooling
+removed                                                no_attention
+params_M                                                   0.250339
+latency_ms                                                 1.395344
+best_val_epoch                                                   21
+val_macro_f1                                               0.997858
+test_accuracy                                              0.995992
+test_macro_f1                                              0.994842
+test_weighted_f1                                            0.99601
+test_roc_auc                                                    1.0
+test_pr_auc                                                     1.0
+test_log_loss                                              0.086875
+test_ece                                                   0.075993
+mobile_data_macro_f1                                       0.804818
+webcam_data_macro_f1                                       0.875148
+cross_device_macro_f1                                      0.839983
+
+===== Ablation E: w/o Augmentation + Label Smoothing =====
+[ablation_E_no_training_enh] epoch 01 loss 1.5648 train-F1 0.7434 val-F1 0.9117 *
+[ablation_E_no_training_enh] epoch 02 loss 0.2560 train-F1 0.9771 val-F1 0.9895 *
+[ablation_E_no_training_enh] epoch 03 loss 0.1042 train-F1 0.9910 val-F1 0.9741
+[ablation_E_no_training_enh] epoch 04 loss 0.0445 train-F1 0.9966 val-F1 0.9970 *
+[ablation_E_no_training_enh] epoch 05 loss 0.0242 train-F1 0.9983 val-F1 0.9805
+[ablation_E_no_training_enh] epoch 06 loss 0.0328 train-F1 0.9970 val-F1 0.9961
+[ablation_E_no_training_enh] epoch 07 loss 0.0181 train-F1 0.9974 val-F1 0.9882
+[ablation_E_no_training_enh] epoch 08 loss 0.0565 train-F1 0.9906 val-F1 0.9844
+[ablation_E_no_training_enh] epoch 09 loss 0.0255 train-F1 0.9970 val-F1 0.9970
+[ablation_E_no_training_enh] epoch 10 loss 0.0141 train-F1 0.9979 val-F1 0.9985 *
+[ablation_E_no_training_enh] epoch 11 loss 0.0054 train-F1 0.9996 val-F1 0.9985
+[ablation_E_no_training_enh] epoch 12 loss 0.0040 train-F1 1.0000 val-F1 0.9961
+[ablation_E_no_training_enh] epoch 13 loss 0.0033 train-F1 1.0000 val-F1 1.0000 *
+[ablation_E_no_training_enh] epoch 14 loss 0.0029 train-F1 1.0000 val-F1 1.0000
+[ablation_E_no_training_enh] epoch 15 loss 0.0024 train-F1 1.0000 val-F1 0.9985
+[ablation_E_no_training_enh] epoch 16 loss 0.0024 train-F1 1.0000 val-F1 0.9985
+[ablation_E_no_training_enh] epoch 17 loss 0.0024 train-F1 1.0000 val-F1 0.9961
+[ablation_E_no_training_enh] epoch 18 loss 0.0022 train-F1 1.0000 val-F1 0.9976
+[ablation_E_no_training_enh] epoch 19 loss 0.0021 train-F1 1.0000 val-F1 1.0000
+[ablation_E_no_training_enh] epoch 20 loss 0.0017 train-F1 1.0000 val-F1 1.0000
+[ablation_E_no_training_enh] epoch 21 loss 0.0018 train-F1 1.0000 val-F1 1.0000
+[ablation_E_no_training_enh] epoch 22 loss 0.0023 train-F1 0.9996 val-F1 1.0000
+[ablation_E_no_training_enh] epoch 23 loss 0.0016 train-F1 1.0000 val-F1 1.0000
+[ablation_E_no_training_enh] epoch 24 loss 0.0016 train-F1 1.0000 val-F1 1.0000
+[ablation_E_no_training_enh] epoch 25 loss 0.0016 train-F1 1.0000 val-F1 0.9961
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:2939: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+variant                                                   E
+description              w/o Augmentation + Label Smoothing
+removed                                     no_training_enh
+params_M                                            0.39882
+latency_ms                                         1.596315
+best_val_epoch                                           13
+val_macro_f1                                            1.0
+test_accuracy                                      0.993988
+test_macro_f1                                      0.992473
+test_weighted_f1                                   0.993942
+test_roc_auc                                            1.0
+test_pr_auc                                             1.0
+test_log_loss                                       0.01738
+test_ece                                            0.00834
+mobile_data_macro_f1                               0.829652
+webcam_data_macro_f1                               0.875477
+cross_device_macro_f1                              0.852564
+variant                                description  test_macro_f1  mobile_data_macro_f1  webcam_data_macro_f1  delta_test_macro_f1  delta_cross_device_macro_f1
+      A                              Full MATS-Net       1.000000              0.891304              0.923690             0.000000                     0.000000
+      B  w/o Hand-Geometry Normalisation (primary)       0.988031              0.476566              0.856677            -0.011969                    -0.240876
+      C         w/o Multi-Scale Residual SE blocks       0.994358              0.894647              0.890341            -0.005642                    -0.015003
+      D w/o Temporal Attention + attention pooling       0.994842              0.804818              0.875148            -0.005158                    -0.067514
+      E         w/o Augmentation + Label Smoothing       0.992473              0.829652              0.875477            -0.007527                    -0.054933

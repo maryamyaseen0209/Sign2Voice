@@ -36,7 +36,7 @@
   "leakage_check": [
     {
       "split": "random stratified (old method)",
-      "mean_nn_distance": 6.44901180267334,
+      "mean_nn_distance": 6.449011325836182,
       "nn_same_class_rate": 0.709741550695825,
       "nn_is_adjacent_take_rate": 0.10139165009940358
     },

@@ -1,0 +1,57 @@
+[mats_net] epoch 01 loss 2.6755 train-F1 0.4612 val-F1 0.7691 *
+[mats_net] epoch 02 loss 1.3867 train-F1 0.8538 val-F1 0.8966 *
+[mats_net] epoch 03 loss 1.0781 train-F1 0.9254 val-F1 0.9610 *
+[mats_net] epoch 04 loss 0.9773 train-F1 0.9626 val-F1 0.9751 *
+[mats_net] epoch 05 loss 0.9197 train-F1 0.9756 val-F1 0.9531
+[mats_net] epoch 06 loss 0.8963 train-F1 0.9798 val-F1 0.9810 *
+[mats_net] epoch 07 loss 0.8587 train-F1 0.9885 val-F1 0.9818 *
+[mats_net] epoch 08 loss 0.8682 train-F1 0.9864 val-F1 0.9882 *
+[mats_net] epoch 09 loss 0.8556 train-F1 0.9863 val-F1 0.9888 *
+[mats_net] epoch 10 loss 0.8343 train-F1 0.9944 val-F1 0.9918 *
+[mats_net] epoch 11 loss 0.8338 train-F1 0.9889 val-F1 0.9933 *
+[mats_net] epoch 12 loss 0.8346 train-F1 0.9901 val-F1 0.9761
+[mats_net] epoch 13 loss 0.8429 train-F1 0.9870 val-F1 0.9580
+[mats_net] epoch 14 loss 0.8274 train-F1 0.9901 val-F1 0.9812
+[mats_net] epoch 15 loss 0.8197 train-F1 0.9898 val-F1 0.9917
+[mats_net] epoch 16 loss 0.8150 train-F1 0.9927 val-F1 0.9964 *
+[mats_net] epoch 17 loss 0.8106 train-F1 0.9940 val-F1 0.9901
+[mats_net] epoch 18 loss 0.8050 train-F1 0.9949 val-F1 0.9933
+[mats_net] epoch 19 loss 0.7958 train-F1 0.9948 val-F1 0.9902
+[mats_net] epoch 20 loss 0.7893 train-F1 0.9979 val-F1 0.9892
+[mats_net] epoch 21 loss 0.7919 train-F1 0.9957 val-F1 0.9903
+[mats_net] epoch 22 loss 0.7787 train-F1 0.9996 val-F1 0.9956
+[mats_net] epoch 23 loss 0.7759 train-F1 0.9991 val-F1 0.9955
+[mats_net] epoch 24 loss 0.7824 train-F1 0.9978 val-F1 0.9948
+[mats_net] epoch 25 loss 0.7706 train-F1 0.9991 val-F1 0.9979 *
+[mats_net] epoch 26 loss 0.7691 train-F1 0.9991 val-F1 0.9926
+[mats_net] epoch 27 loss 0.7766 train-F1 0.9983 val-F1 0.9979
+[mats_net] epoch 28 loss 0.7700 train-F1 0.9987 val-F1 0.9948
+[mats_net] epoch 29 loss 0.7683 train-F1 0.9983 val-F1 0.9948
+[mats_net] epoch 30 loss 0.7690 train-F1 0.9987 val-F1 0.9979
+[mats_net] epoch 31 loss 0.7658 train-F1 0.9996 val-F1 0.9979
+[mats_net] epoch 32 loss 0.7656 train-F1 0.9991 val-F1 0.9979
+[mats_net] epoch 33 loss 0.7631 train-F1 0.9996 val-F1 0.9979
+[mats_net] epoch 34 loss 0.7627 train-F1 1.0000 val-F1 0.9979
+[mats_net] epoch 35 loss 0.7617 train-F1 1.0000 val-F1 0.9956
+[mats_net] epoch 36 loss 0.7623 train-F1 1.0000 val-F1 0.9956
+[mats_net] epoch 37 loss 0.7614 train-F1 1.0000 val-F1 0.9956
+variant                                                       mats_net
+file                                                     best_model.pt
+path                               saved_models/proposed/best_model.pt
+framework                                         PyTorch 2.15.0+cu132
+params                                                          398820
+params_M                                                        0.3988
+size_MB                                                          1.636
+best_val_epoch                                                      25
+epochs_trained                                                      37
+best_val_macro_f1                                               0.9979
+augmentation                                                      True
+label_smoothing                                                    0.1
+use_geometry                                                      True
+use_multiscale                                                    True
+use_attention                                                     True
+latency_ms                                                        3.92
+train_time_s                                                     260.4
+sha256               c712de4be385dc0e9381de4a7046c20663f3bf579e908a...
+model                                                         MATS-Net
+model_key                                                     mats_net

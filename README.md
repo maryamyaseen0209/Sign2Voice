@@ -1,4 +1,4 @@
-# Sign2Voice-PK — AIC380 Lab Assignment 3 (Semester Project Phase I)
+# Sign2Voice-PK — AIC380 Lab Assignments 3 & 4 (Semester Project Phases I–II)
 
 Isolated dynamic **Pakistan Sign Language (PSL) word recognition** from MediaPipe hand-landmark sequences.
 Lab 3 delivers a leakage-free data pipeline, four trained baseline deep-learning models with archived weights,
@@ -32,17 +32,27 @@ src/
   baselines/
     temporal_cnn.py bilstm.py bigru.py transformer.py   the 4 baseline architectures
     train_baselines.py            M2: trains all 4 under identical conditions, saves best weights + manifest
+  proposed_model.py               M4 (Lab 4): MATS-Net architecture (with ablation switches)
+  train_proposed.py               M4: augmentation, label smoothing, training, temperature calibration
+  ablation_study.py               M5: variants A-E, ablation table + delta plot
+  compare_models.py               M6: master comparison, ROC/PR curves, confusion matrix, failure audit
+  inference.py                    standalone ModelPredictor (saved weights + preprocessors only) with XAI
   utils.py
 saved_models/
   preprocessors/                  scaler.pkl, class_map.json, split_indices.json, split_assignments.csv
   baselines/                      baseline_1_temporal_cnn_best.pt ... baseline_4_transformer_best.pt (committed, < 3 MB each)
-  weights_manifest.json           file, params, size (MB), framework, best val epoch, SHA-256
+  proposed/best_model.pt          MATS-Net weights (Lab 4)
+  ablations/                      ablation_A_full.pt ... ablation_E_no_training_enh.pt
+  weights_manifest.json           baselines + proposed + ablations: file, params, size, framework, best epoch, SHA-256
 experiments/                      lab3_baselines_table.csv, learning curves, confusion matrices, gap_analysis.md, split checks
 scripts/
-  verify_saved_weights.py         in-lab check-off: reload every checkpoint and re-score the test set
+  verify_saved_weights.py         in-lab check-off: reload every checkpoint (10) and re-score the test set
+  make_samples.py                 copies unseen raw clips into samples/ for the inference demo
+  draw_architecture.py            MATS-Net diagram with tensor shapes
   build_report.py                 regenerates the technical report PDF from the result files
-notebooks/Run_Lab3_Colab.ipynb    thin Colab driver that only calls the scripts above
-tests/test_pipeline.py            fast synthetic tests (pytest)
+notebooks/Run_Sign2Voice_Colab.ipynb  thin Colab driver that only calls the scripts (Lab 3 + Lab 4)
+samples/                          unseen raw clips (per-frame .npy) + explanations/ PNGs from inference.py
+tests/test_pipeline.py            15 fast synthetic tests (pytest), incl. camera-invariance and inference decoupling
 Lab3_Technical_Report_Sign2Voice_PK.pdf
 requirements.txt                  pinned versions
 ```
@@ -55,7 +65,7 @@ python -m src.data_pipeline                 # ~1 min: downloads pinned dataset, 
 python -m src.baselines.train_baselines     # ~10 min on CPU: trains the 4 baselines
 python -m src.metrics                       # benchmark + plots + gap analysis
 python scripts/verify_saved_weights.py      # reload check (prints ALL CHECKS PASSED)
-python -m pytest -q                         # 8 synthetic tests
+python -m pytest -q                         # 15 synthetic tests
 ```
 
 Weights are already committed, so for the live demo only the first and last two commands are needed
@@ -75,6 +85,85 @@ Weights are already committed, so for the live demo only the first and last two 
 * Phone (`mobile_data`) and separate-webcam (`webcam_data`) recordings are never trained on; they are cross-device stress tests.
 * Limitation: the publisher gives no signer IDs, so the split is take/session-group independent, not signer-independent.
 
+
+---
+
+# Lab Assignment 4 (Phase II): proposed MATS-Net
+
+Release tag: **`v2.0-lab4`**
+
+**MATS-Net (Motion-Aware Temporal-Spatial Network)**, `src/proposed_model.py`. Each component targets a Lab 3 gap:
+
+| Component | Lab 3 gap |
+|---|---|
+| Hand-Geometry Normalisation: wrist-centred, palm-length-scaled shape + wrist trajectory + velocity + presence (266 features) | G1 cross-device collapse |
+| 2 × Multi-Scale Residual blocks: dilated Conv1D (1, 2, 4) + Squeeze-and-Excitation + skip path | G3 similar signs, G4 latency |
+| Temporal self-attention (1 layer, 4 heads) + attention pooling instead of mean pooling | G3 long-range motion, explainability |
+| Augmentation (rotate, scale, shift, mirror, time-crop, jitter, time-mask) + label smoothing; temperature calibration | G2 over-fitting, calibrated confidence |
+
+Diagram with tensor shapes: `experiments/lab4_architecture.png`.
+
+## Master comparison (same `src/metrics.py`, same locked 499-clip test set)
+
+| Category | Model | Params (M) | Acc (%) | Precision (%) | Recall (%) | Macro-F1 (%) | ROC-AUC / PR-AUC | Cross-device Macro-F1 (%) | Latency (ms) |
+|---|---|---|---|---|---|---|---|---|---|
+| Baseline 1 | Temporal CNN | 0.140 | 99.20 | 99.05 | 99.10 | 99.04 | 1.0000 / 0.9991 | 68.6 | 0.21 |
+| Baseline 2 | BiLSTM | 0.693 | 98.00 | 97.73 | 97.76 | 97.51 | 0.9999 / 0.9952 | 41.2 | 2.52 |
+| Baseline 3 | BiGRU | 0.528 | 98.80 | 98.62 | 98.66 | 98.52 | 1.0000 / 0.9990 | 47.9 | 3.84 |
+| Baseline 4 | Transformer Encoder | 0.429 | 99.40 | 99.44 | 99.25 | 99.27 | 1.0000 / 1.0000 | 68.4 | 0.72 |
+| Proposed (Ours) | MATS-Net | 0.399 | 100.00 | 100.00 | 100.00 | 100.00 | 1.0000 / 1.0000 | 90.8 | 2.40 |
+
+Cross-device = mean Macro-F1 on unseen phone and webcam recordings (never trained on). Full table: `experiments/lab4_master_comparison.csv`.
+
+## Ablation (fixed split, seed, optimiser; one factor removed per variant)
+
+| Variant | Change | Test Macro-F1 (Δ) | Phone F1 | Webcam F1 | Δ cross-device |
+|---|---|---|---|---|---|
+| A | Full MATS-Net | 100.00 (+0.00) | 89.1 | 92.4 | +0.0 |
+| B | w/o Hand-Geometry Normalisation (primary) | 98.80 (-1.20) | 47.7 | 85.7 | -24.1 |
+| C | w/o Multi-Scale Residual SE blocks | 99.44 (-0.56) | 89.5 | 89.0 | -1.5 |
+| D | w/o Temporal Attention + attention pooling | 99.48 (-0.52) | 80.5 | 87.5 | -6.8 |
+| E | w/o Augmentation + Label Smoothing | 99.25 (-0.75) | 83.0 | 87.5 | -5.5 |
+
+`experiments/lab4_ablation_table.csv`, `experiments/lab4_ablation_delta.png`; weights in `saved_models/ablations/`.
+
+## Run Lab 4
+
+```bash
+python -m src.train_proposed               # ~5 min CPU -> saved_models/proposed/best_model.pt (+ ablation A)
+python -m src.ablation_study               # ~20 min CPU -> variants B-E   (--skip-training: re-score saved weights)
+python -m src.compare_models               # master table, ROC/PR, confusion matrix, 5-case failure audit
+python src/inference.py                    # live test on unseen raw clips in samples/ (saved weights only)
+python src/inference.py --input samples/mobile_take21__welldone --explain-out explanation.png
+python scripts/verify_saved_weights.py     # reloads all 10 checkpoints, checks SHA-256 + parameters
+```
+
+`src/inference.py` → `ModelPredictor().predict(raw_input)` returns `prediction, confidence, top5, latency_ms, explanation`
+(attention weights per frame + landmark occlusion importance + keypoint overlay PNG). It loads only
+`saved_models/proposed/` and `saved_models/preprocessors/`: no training or dataset code (enforced by a unit test).
+
+Finding from the failure audit: on the publisher's **phone** subset, 32/32 "toothpaste" clips are predicted "toothbrush" (and 22/31 the
+reverse), while the webcam subset is 100% correct for both words. This points to swapped labels in that subset, not a model error.
+
+---
+
+# Web app (Week 3)
+
+```bash
+python web/download_assets.py     # once, with internet: saves the hand-tracking model for offline use
+python web/app.py                 # then open http://127.0.0.1:5000
+```
+
+| Tab | What it shows | Connected to |
+|---|---|---|
+| Live recognition | webcam → MediaPipe hand landmarks in the browser → MATS-Net → word spoken aloud, with explanation | A4 `src/inference.py` |
+| Compare models | one clip through the 4 baselines and MATS-Net side by side | A3 `saved_models/baselines/` + A4 |
+| Assignment 3 / Assignment 4 | tables and figures from `experiments/` | A3 / A4 results |
+| Project map | which file belongs to which assignment (also in `PROJECT_MAP.md`) | — |
+
+MediaPipe's browser library and its WebAssembly runtime are bundled in `web/static/vendor/mediapipe/` (Apache-2.0);
+the font is Atkinson Hyperlegible (OFL-1.1). The server runs no training: it loads the saved weights only.
+
 ## Group commits (rubric: every member needs verifiable commits)
 
 Commit the work in role-sized pieces from each member's own GitHub account, for example:
@@ -86,8 +175,13 @@ Commit the work in role-sized pieces from each member's own GitHub account, for 
 | Umm-e-Aimen | Evaluation (M3) | `src/metrics.py`, `experiments/` results, `scripts/verify_saved_weights.py`, tests |
 | Maryam Yaseen | Report & release | report PDF, README, notebook, then tag `v1.0-lab3` |
 
+Lab 4 suggestion: one member commits `src/proposed_model.py` + `src/train_proposed.py` + `saved_models/proposed/`,
+the other `src/ablation_study.py` + `saved_models/ablations/` + `src/compare_models.py`, and `src/inference.py` + `samples/` +
+report can be split between you.
+
 ```bash
-git tag -a v1.0-lab3 -m "Lab 3: baselines, weights, benchmark"
+git tag -a v1.0-lab3 -m "Lab 3: baselines, weights, benchmark"      # if not tagged yet
+git tag -a v2.0-lab4 -m "Lab 4: MATS-Net, ablations, comparison, inference"
 git push origin main --tags
 ```
 
@@ -97,3 +191,4 @@ git push origin main --tags
 3. Algethami et al., *Sensors* 25(9):2916, 2025 (MDPI).
 4. Kanwal et al., *Journal of Electrical and Computer Engineering* 2415428, 2026 (Wiley).
 5. Cherrate et al., *Algorithms* 19(5):399, 2026 (MDPI).
+6. Hu et al., "Squeeze-and-Excitation Networks," CVPR 2018; Vaswani et al., "Attention Is All You Need," NeurIPS 2017; Yu & Koltun, "Multi-Scale Context Aggregation by Dilated Convolutions," ICLR 2016; Guo et al., "On Calibration of Modern Neural Networks," ICML 2017 (design building blocks).

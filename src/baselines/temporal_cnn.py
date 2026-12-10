@@ -1,4 +1,4 @@
-"""Baseline 1 — Temporal 1D-CNN: local motion patterns via convolutions over time."""
+"""[ASSIGNMENT 3 · Module 2 · Baseline 1]  Baseline 1 — Temporal 1D-CNN: local motion patterns via convolutions over time."""
 from torch import nn
 
 

@@ -1,4 +1,4 @@
-"""Module 3 — shared multi-metric evaluation (reused unchanged in Lab 4).
+"""[ASSIGNMENT 3 · Module 3 — reused unchanged by Assignment 4]  Module 3 — shared multi-metric evaluation (reused unchanged in Lab 4).
 
 Run after training:  python -m src.metrics
 
@@ -113,11 +113,17 @@ def plot_confusion_matrix(cm: np.ndarray, class_names, path, title: str) -> None
 
 
 def load_checkpoint_model(path, device):
-    """Rebuild a baseline from its saved checkpoint (used by metrics, demo and Lab 4)."""
+    """Rebuild a baseline or the proposed MATS-Net from its saved checkpoint."""
     ck = torch.load(path, map_location=device, weights_only=False)
     h = ck["hparams"]
-    model = build_model(ck["model_key"], ck["input_dim"], ck["num_classes"], hidden=h["hidden"],
-                        dropout=h["dropout"], sequence_length=ck["sequence_length"]).to(device)
+    if ck["model_key"] == "mats_net":           # Lab 4 proposed model (buffers restored by load_state_dict)
+        from .proposed_model import build_proposed
+        model = build_proposed(ck["num_classes"], np.zeros(ck["input_dim"]), np.ones(ck["input_dim"]),
+                               input_dim=ck["input_dim"], sequence_length=ck["sequence_length"], **h).to(device)
+        ck["state_dict"].setdefault("temperature", torch.ones(1))   # uncalibrated checkpoints
+    else:
+        model = build_model(ck["model_key"], ck["input_dim"], ck["num_classes"], hidden=h["hidden"],
+                            dropout=h["dropout"], sequence_length=ck["sequence_length"]).to(device)
     model.load_state_dict(ck["state_dict"])
     return model.eval(), ck
 

@@ -60,3 +60,29 @@ evaluation:
   latency_repeats: 100
   latency_batch_size: 1
   top_k: 5
+
+# ----------------------------------------------------------------- Lab 4 (Phase II)
+proposed:
+  name: MATS-Net
+  hidden: 128
+  dropout: 0.2
+  heads: 4
+  num_blocks: 2
+  max_epochs: 80                    # augmented training converges more slowly than the baselines
+  early_stopping_patience: 12
+  label_smoothing: 0.1
+  augmentation:                     # applied to raw landmark coordinates, training batches only
+    rotation_deg: 15
+    scale: [0.85, 1.15]
+    translate: 0.08
+    mirror_prob: 0.5                # flip x and swap hand slots (left-handed signer / mirrored camera)
+    time_crop: 0.12                 # random crop of up to 12 % at each end, re-stretched to 60 frames
+    jitter_std: 0.003
+    time_mask_prob: 0.3
+    time_mask_frames: 8
+  # primary evaluation metrics declared before training (Lab 3 gap analysis):
+  primary_metrics: [test_macro_f1, cross_device_macro_f1]
+
+paths_lab4:
+  proposed_dir: saved_models/proposed
+  ablations_dir: saved_models/ablations

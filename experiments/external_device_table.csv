@@ -1,9 +1,9 @@
 model,eval_set,n,accuracy,macro_f1,weighted_f1,roc_auc_macro_ovr
-Temporal CNN,mobile_data,2236,0.5845,0.5508,0.5461,0.9621
-Temporal CNN,webcam_data,1219,0.8638,0.8367,0.8366,0.9844
-BiLSTM,mobile_data,2236,0.3175,0.3114,0.3028,0.8806
-BiLSTM,webcam_data,1219,0.5053,0.4779,0.4775,0.9664
-BiGRU,mobile_data,2236,0.3672,0.3431,0.3354,0.9256
-BiGRU,webcam_data,1219,0.6514,0.6131,0.6129,0.9827
-Transformer Encoder,mobile_data,2236,0.5617,0.5192,0.5323,0.9452
-Transformer Encoder,webcam_data,1219,0.8138,0.7873,0.7872,0.9813
+Temporal CNN,mobile_data,2236,0.5787,0.5462,0.5374,0.9673
+Temporal CNN,webcam_data,1219,0.8540,0.8257,0.8256,0.9871
+BiLSTM,mobile_data,2236,0.3399,0.3214,0.3217,0.8944
+BiLSTM,webcam_data,1219,0.5242,0.5024,0.5020,0.9655
+BiGRU,mobile_data,2236,0.3663,0.3424,0.3347,0.9256
+BiGRU,webcam_data,1219,0.6530,0.6161,0.6159,0.9828
+Transformer Encoder,mobile_data,2236,0.6011,0.5640,0.5663,0.9529
+Transformer Encoder,webcam_data,1219,0.8187,0.8040,0.8038,0.9811

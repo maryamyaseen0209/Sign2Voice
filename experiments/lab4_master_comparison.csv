@@ -1,0 +1,6 @@
+Category,Model,Reference / design,Params (M),Accuracy,Precision (macro),Recall (macro),Macro-F1,Weighted-F1,Balanced accuracy,ROC-AUC (macro OvR),PR-AUC (macro),Top-5 accuracy,Log-loss,ECE,Latency (ms/sample),Latency p95 (ms),Test errors (of 499),Phone Macro-F1,Webcam Macro-F1,Cross-device Macro-F1
+Baseline 1,Temporal CNN,"Temporal CNN / TCN — Algethami et al., Sensors 2025",0.1397,0.9920,0.9905,0.9910,0.9904,0.9920,0.9910,1.0000,0.9991,1.0000,0.0352,0.0181,0.2059,0.3002,4,0.5462,0.8257,0.6860
+Baseline 2,BiLSTM,"BiLSTM — Kanwal et al., J. Electr. Comput. Eng. 2026",0.6929,0.9800,0.9773,0.9776,0.9751,0.9797,0.9776,0.9999,0.9952,0.9960,0.0786,0.0107,2.5237,2.9668,10,0.3214,0.5024,0.4119
+Baseline 3,BiGRU,"BiGRU — Cherrate et al., Algorithms 2026",0.5281,0.9880,0.9862,0.9866,0.9852,0.9880,0.9866,1.0000,0.9990,0.9980,0.0484,0.0159,3.8388,4.0668,6,0.3424,0.6161,0.4793
+Baseline 4,Transformer Encoder,"Transformer Encoder — Cherrate et al., Algorithms 2026",0.4291,0.9940,0.9944,0.9925,0.9927,0.9941,0.9925,1.0000,1.0000,0.9980,0.0229,0.0061,0.7238,0.8671,3,0.5640,0.8040,0.6840
+Proposed (Ours),MATS-Net,MATS-Net (ours): HGN + multi-scale residual SE + attention pooling,0.3988,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.0018,0.0018,2.3971,4.4505,0,0.8913,0.9237,0.9075

@@ -1,4 +1,4 @@
-"""Module 1 — leakage-free, deterministic data pipeline for Sign2Voice-PK.
+"""[ASSIGNMENT 3 · Module 1 — reused by Assignment 4]  Module 1 — leakage-free, deterministic data pipeline for Sign2Voice-PK.
 
 Run once:  python -m src.data_pipeline
 
@@ -36,7 +36,7 @@ import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 
-from .utils import array_sha256, load_config, load_json, rel, save_json, set_seed
+from .utils import array_sha256, load_config, load_json, rel, resample, save_json, set_seed
 
 
 # --------------------------------------------------------------------------- download
@@ -93,14 +93,6 @@ def read_subset(zf: zipfile.ZipFile, subset: str, min_frames: int):
             row.update(status="excluded", reason=str(err))
         rows.append(row)
     return clips, pd.DataFrame(rows)
-
-
-def resample(x: np.ndarray, length: int) -> np.ndarray:
-    """Linear interpolation along time to a fixed number of frames."""
-    if len(x) == length:
-        return x.copy()
-    old_t, new_t = np.linspace(0, 1, len(x)), np.linspace(0, 1, length)
-    return np.stack([np.interp(new_t, old_t, x[:, j]) for j in range(x.shape[1])], axis=1).astype(np.float32)
 
 
 # --------------------------------------------------------------------------- splitting

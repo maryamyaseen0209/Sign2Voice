@@ -1,4 +1,4 @@
-"""Build the 4-page Lab 3 technical report from the measured result files."""
+"""[ASSIGNMENT 3 · report builder]  Build the 4-page Lab 3 technical report from the measured result files."""
 import json
 import sys
 from pathlib import Path

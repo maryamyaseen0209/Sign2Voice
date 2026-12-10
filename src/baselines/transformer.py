@@ -1,4 +1,4 @@
-"""Baseline 4 — Transformer encoder (2 layers, 4 heads) with learned positional embeddings."""
+"""[ASSIGNMENT 3 · Module 2 · Baseline 4]  Baseline 4 — Transformer encoder (2 layers, 4 heads) with learned positional embeddings."""
 import torch
 from torch import nn
 

@@ -1,4 +1,4 @@
-"""Module 2 — train the four baselines under identical conditions and store best weights.
+"""[ASSIGNMENT 3 · Module 2]  Module 2 — train the four baselines under identical conditions and store best weights.
 
 Run:  python -m src.baselines.train_baselines            (all four)
       python -m src.baselines.train_baselines --only bigru

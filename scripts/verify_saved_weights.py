@@ -1,4 +1,4 @@
-"""5-minute in-lab check-off: prove every saved baseline reloads cleanly and reproduces its results.
+"""[ASSIGNMENT 3 + 4 · viva check]  In-lab check-off: prove every saved checkpoint (4 baselines, proposed MATS-Net, 5 ablations) reloads cleanly.
 
 Run:  python scripts/verify_saved_weights.py
 
@@ -49,6 +49,22 @@ def main() -> int:
               f"   sha256 {'OK' if sha_ok else 'MISMATCH'} | params {m['params']:,} {'OK' if params_ok else 'MISMATCH'}"
               f" | best val epoch {ck['best_epoch']}\n"
               f"   test accuracy {res['accuracy']:.4f} | macro-F1 {res['macro_f1']:.4f} | {match}\n")
+    # Lab 4: proposed model and every ablation checkpoint
+    extra = []
+    if "proposed" in manifest:
+        extra.append(("Proposed", manifest["proposed"], cfg["paths"]["proposed_dir"]))
+    for a in manifest.get("ablations", []):
+        extra.append(("Ablation", a, cfg["paths"]["ablations_dir"]))
+    for kind, m, folder in extra:
+        path = folder / m["file"]
+        sha_ok = path.exists() and file_sha256(path) == m["sha256"]
+        model, ck = load_checkpoint_model(path, device)
+        params_ok = count_parameters(model) == m["params"]
+        res = classification_metrics(y, predict_proba(model, X, device), len(data["class_names"]))
+        ok &= sha_ok and params_ok
+        print(f"{kind:9s} {m.get('variant', ''):28s} {m['file']}\n"
+              f"   sha256 {'OK' if sha_ok else 'MISMATCH'} | params {m['params']:,} {'OK' if params_ok else 'MISMATCH'}"
+              f" | best val epoch {ck['best_epoch']} | test macro-F1 {res['macro_f1']:.4f}\n")
     print("ALL CHECKS PASSED" if ok else "SOME CHECKS FAILED")
     return 0 if ok else 1
 

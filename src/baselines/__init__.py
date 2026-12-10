@@ -1,4 +1,4 @@
-"""Registry of the four Lab 3 baselines. Every model maps [batch, 60, 126] -> [batch, classes]."""
+"""[ASSIGNMENT 3 · Module 2]  Registry of the four Lab 3 baselines. Every model maps [batch, 60, 126] -> [batch, classes]."""
 from .bigru import BiGRU
 from .bilstm import BiLSTM
 from .temporal_cnn import TemporalCNN
