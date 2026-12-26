@@ -295,7 +295,7 @@ async function runArena() {
       const ok = trueWord ? r.prediction === trueWord : null;
       return `<tr class="${r.assignment === 4 ? "mine" : ""}">
         <td class="text"><b>${r.model}</b></td>
-        <td class="text"><span class="tag ${r.assignment === 4 ? "a4" : "a3"} small">${r.assignment === 4 ? "Assignment 4" : "Assignment 3"}</span></td>
+        <td class="text"><span class="tag ${r.assignment === 4 ? "a4" : "a3"} small">${r.assignment === 4 ? "Proposed" : "Baseline"}</span></td>
         <td class="text word ${ok === false ? "no" : ""}">${pretty(r.prediction)}${ok === true ? " ✓" : ""}</td>
         <td><div class="conf-cell"><div class="meter"><span style="width:${pct(r.confidence)};background:${r.assignment === 4 ? "var(--a4)" : "var(--a3)"}"></span></div>${pct(r.confidence)}</div></td>
         <td class="text">${pretty(r.top3[1].word)} (${pct(r.top3[1].probability)})</td>
@@ -326,6 +326,29 @@ const f1 = (v) => (100 * v).toFixed(1);
 const f3 = (v) => Number(v).toFixed(3);
 
 function renderResults(R) {
+  const crossBox = $("#chartCrossF1");
+  const latBox = $("#chartLatency");
+  if (crossBox && latBox && R.lab4_master) {
+    const maxLat = Math.max(...R.lab4_master.map((r) => r["Latency (ms/sample)"]), 1);
+    crossBox.innerHTML = R.lab4_master.map((r) => {
+      const pctVal = (100 * r["Cross-device Macro-F1"]).toFixed(1);
+      return `<div class="bchart-row ${r.Model === "MATS-Net" ? "ours" : ""}">
+        <span class="lbl">${r.Model}</span>
+        <span class="bchart-track"><span class="bchart-fill" style="width:${pctVal}%"></span></span>
+        <span class="bchart-val">${pctVal}%</span>
+      </div>`;
+    }).join("");
+    latBox.innerHTML = R.lab4_master.map((r) => {
+      const ms = Number(r["Latency (ms/sample)"]).toFixed(2);
+      const w = ((r["Latency (ms/sample)"] / maxLat) * 100).toFixed(1);
+      return `<div class="bchart-row ${r.Model === "MATS-Net" ? "ours" : ""}">
+        <span class="lbl">${r.Model}</span>
+        <span class="bchart-track"><span class="bchart-fill" style="width:${w}%"></span></span>
+        <span class="bchart-val">${ms} ms</span>
+      </div>`;
+    }).join("");
+  }
+  if (!$("#a3Stats")) return;
   const d = R.dataset;
   $("#a3Stats").innerHTML = [
     [d.classes, "PSL words"], [d.clips_kept_primary?.toLocaleString(), "laptop clips kept"],
@@ -381,7 +404,7 @@ function renderResults(R) {
         <figure><img src="/experiments/failure_cases/case_${f.case}.png" alt="Explanation for failure case ${f.case}" loading="lazy"></figure></details>
     </div>`).join("");
 }
-$("#cmSelect").addEventListener("change", (e) => ($("#cmImg").src = `/experiments/${e.target.value}/confusion_matrix.png`));
+if ($("#cmSelect")) $("#cmSelect").addEventListener("change", (e) => ($("#cmImg").src = `/experiments/${e.target.value}/confusion_matrix.png`));
 
 // ------------------------------------------------------------------ project map
 const TREE = [
@@ -413,7 +436,7 @@ const TREE = [
   ["Sign2Voice_PK_Assignment_4_Report.docx / .pdf", 0, ["a4"], "Assignment 4 report."],
 ];
 const TAG_TEXT = { a3: "A3", a4: "A4", web: "Web", shared: "Both" };
-$("#tree").innerHTML = TREE.map(([p, depth, tags, desc]) =>
+if ($("#tree")) $("#tree").innerHTML = TREE.map(([p, depth, tags, desc]) =>
   `<li class="depth${depth} ${tags.length === 1 ? tags[0] : "shared"}"><span class="path">${p}</span>
    <span class="tags">${tags.map((t) => `<span class="tag ${t} small">${TAG_TEXT[t]}</span>`).join("")}</span>
    <span class="desc">${desc}</span></li>`).join("");
@@ -431,5 +454,5 @@ $("#tree").innerHTML = TREE.map(([p, depth, tags, desc]) =>
     $("#camStatus").innerHTML = `<span class="error">Server not reachable: ${err.message}</span>`;
   }
   const tab = location.hash.slice(1);
-  if (["live", "arena", "a3", "a4", "map"].includes(tab)) openTab(tab);
+  if (["live", "arena", "insights"].includes(tab)) openTab(tab);
 })();

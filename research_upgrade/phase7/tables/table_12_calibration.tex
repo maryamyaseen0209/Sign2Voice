@@ -1,0 +1,28 @@
+\begin{table}
+\caption{Uncalibrated (T=1.0) vs validation-fitted temperature scaling calibration metrics.}
+\label{tab:calibration}
+\begin{tabular}{llrrrrrrr}
+\toprule
+model & eval\_set & calibrated & temperature & accuracy & macro\_f1 & nll\_log\_loss & ece & brier \\
+\midrule
+v2\_MATS-Net & test & False & 1.000000 & 1.000000 & 1.000000 & 0.089400 & 0.084600 & 0.008900 \\
+v2\_MATS-Net & test & True & 0.582800 & 1.000000 & 1.000000 & 0.001800 & 0.001800 & 0.000100 \\
+v2\_MATS-Net & mobile & False & 1.000000 & 0.890400 & 0.891300 & 0.648100 & 0.126000 & 0.195200 \\
+v2\_MATS-Net & mobile & True & 0.582800 & 0.890400 & 0.891300 & 0.642200 & 0.055700 & 0.176200 \\
+v2\_MATS-Net & webcam & False & 1.000000 & 0.927800 & 0.923700 & 0.369500 & 0.117200 & 0.110400 \\
+v2\_MATS-Net & webcam & True & 0.582800 & 0.927800 & 0.923700 & 0.272300 & 0.036600 & 0.104300 \\
+v3\_HGN-5\_MATSNet & test & False & 1.000000 & 0.986000 & 0.980600 & 0.138600 & 0.079000 & 0.028400 \\
+v3\_HGN-5\_MATSNet & test & True & 0.693700 & 0.986000 & 0.980600 & 0.073100 & 0.013400 & 0.021700 \\
+v3\_HGN-5\_MATSNet & mobile & False & 1.000000 & 0.801900 & 0.794900 & 0.976800 & 0.120300 & 0.318500 \\
+v3\_HGN-5\_MATSNet & mobile & True & 0.693700 & 0.801900 & 0.794900 & 0.957900 & 0.059900 & 0.301500 \\
+v3\_HGN-5\_MATSNet & webcam & False & 1.000000 & 0.902400 & 0.885400 & 0.557600 & 0.120300 & 0.167300 \\
+v3\_HGN-5\_MATSNet & webcam & True & 0.693700 & 0.902400 & 0.885400 & 0.494800 & 0.021400 & 0.148500 \\
+v3\_HGN\_TCNN & test & False & 1.000000 & 0.994000 & 0.991400 & 0.259500 & 0.197200 & 0.078000 \\
+v3\_HGN\_TCNN & test & True & 0.500000 & 0.994000 & 0.991400 & 0.029900 & 0.017300 & 0.010400 \\
+v3\_HGN\_TCNN & mobile & False & 1.000000 & 0.820200 & 0.799400 & 0.998800 & 0.182100 & 0.336200 \\
+v3\_HGN\_TCNN & mobile & True & 0.500000 & 0.820200 & 0.799400 & 1.113200 & 0.060400 & 0.283500 \\
+v3\_HGN\_TCNN & webcam & False & 1.000000 & 0.878600 & 0.853700 & 0.747900 & 0.183000 & 0.249700 \\
+v3\_HGN\_TCNN & webcam & True & 0.500000 & 0.878600 & 0.853700 & 0.739800 & 0.050100 & 0.203700 \\
+\bottomrule
+\end{tabular}
+\end{table}

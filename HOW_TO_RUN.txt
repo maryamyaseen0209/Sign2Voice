@@ -1,0 +1,18 @@
+Sign2Voice-PK - how to run (no commands needed)
+
+1. Double-click START_WEBSITE.bat
+   - A black window opens. Keep it open.
+   - Chrome opens http://127.0.0.1:5000 after about 10 seconds.
+     If it does not, open Chrome yourself and type 127.0.0.1:5000
+   - To stop the website, close the black window.
+
+2. For the viva (each opens its own window):
+   - RUN_ASSIGNMENT_3.bat : reloads the 4 baseline models, prints the results and gap analysis
+   - RUN_ASSIGNMENT_4.bat : comparison of all 5 models, ablation study, live inference test
+   - RUN_TESTS.bat        : 16 automatic checks + weight verification
+
+The .bat files use your virtual environment at
+D:\University work\7th semester\ANN and DL\Sign2Voice\.venv
+If it is not there, they use the normal "python" and install the packages once.
+
+Which file belongs to which assignment: see PROJECT_MAP.md

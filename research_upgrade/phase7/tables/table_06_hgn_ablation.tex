@@ -1,0 +1,16 @@
+\begin{table}
+\caption{HGN feature-level ablation status and executed results (v3).}
+\label{tab:hgn_ablation}
+\begin{tabular}{llrlrrrr}
+\toprule
+Variant & Description & Dim & Status & Test\_F1 & Phone\_F1 & Webcam\_F1 & Cross\_Device\_F1 \\
+\midrule
+HGN-0 & Raw 126-D landmarks & 126 & configured\_not\_run & NaN & NaN & NaN & NaN \\
+HGN-1 & Wrist-centred only & 126 & configured\_not\_run & NaN & NaN & NaN & NaN \\
+HGN-2 & Wrist-centred + palm scale & 126 & configured\_not\_run & NaN & NaN & NaN & NaN \\
+HGN-3 & HGN-2 + wrist trajectory & 132 & configured\_not\_run & NaN & NaN & NaN & NaN \\
+HGN-4 & HGN-3 + temporal velocity & 264 & configured\_not\_run & NaN & NaN & NaN & NaN \\
+HGN-5 & Complete HGN + hand presence & 266 & executed & 0.980600 & 0.794900 & 0.885400 & 0.840100 \\
+\bottomrule
+\end{tabular}
+\end{table}

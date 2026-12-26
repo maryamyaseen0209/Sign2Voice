@@ -1,0 +1,20 @@
+\begin{table}
+\caption{Controlled CPU latency benchmark (100 warm-up, 1,000 measured runs, batch=1).}
+\label{tab:latency}
+\begin{tabular}{lllrrrrr}
+\toprule
+model & scope & device & num\_threads & repeats & mean\_ms & median\_ms & p95\_ms \\
+\midrule
+v2\_Temporal CNN & model\_only & cpu & 6 & 1000 & 0.400200 & 0.405200 & 0.481500 \\
+v2\_BiLSTM & model\_only & cpu & 6 & 1000 & 2.095200 & 2.163100 & 2.489000 \\
+v2\_BiGRU & model\_only & cpu & 6 & 1000 & 9.465300 & 9.492400 & 11.000400 \\
+v2\_Transformer Encoder & model\_only & cpu & 6 & 1000 & 0.918300 & 0.946500 & 1.053200 \\
+v2\_MATS-Net & model\_only & cpu & 6 & 1000 & 3.775700 & 3.934100 & 4.388300 \\
+v3\_HGN-5\_MATSNet & model\_only & cpu & 6 & 1000 & 3.736100 & 3.923300 & 4.256500 \\
+v3\_HGN\_TCNN & model\_only & cpu & 6 & 1000 & 0.823500 & 0.867000 & 0.986600 \\
+v3\_Raw\_TCNN & model\_only & cpu & 6 & 1000 & 0.389400 & 0.388300 & 0.453200 \\
+v2\_MATS-Net\_ModelPredictor & pipeline\_no\_explain & cpu & 6 & 100 & 3.711600 & 3.239300 & 4.575100 \\
+v2\_MATS-Net\_ModelPredictor & pipeline\_with\_xai\_occlusion & cpu & 6 & 20 & 30.707400 & 31.269800 & 33.497700 \\
+\bottomrule
+\end{tabular}
+\end{table}

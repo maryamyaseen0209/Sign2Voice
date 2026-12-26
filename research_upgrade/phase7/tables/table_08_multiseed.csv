@@ -1,0 +1,6 @@
+seed,variant,status,params_M,train_time_s,test_macro_f1,mobile_macro_f1,webcam_macro_f1,cross_device_macro_f1,test_log_loss,test_ece
+42,HGN-5_seed42,executed,0.3988,165.9,0.9806,0.7949,0.8854,0.8401,0.0731,0.0134
+21,HGN-5_seed21,configured_not_run,0.3988,,,,,,,
+63,HGN-5_seed63,configured_not_run,0.3988,,,,,,,
+84,HGN-5_seed84,configured_not_run,0.3988,,,,,,,
+105,HGN-5_seed105,configured_not_run,0.3988,,,,,,,

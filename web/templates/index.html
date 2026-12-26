@@ -9,24 +9,20 @@
 </head>
 <body>
 <header class="masthead">
-  <div class="brand">
+  <a class="brand" href="/" title="Back to Home">
     <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
       <g stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round">
         <path d="M20 34 L12 22 M20 34 L17 14 M20 34 L22 12 M20 34 L27 15 M20 34 L31 21"/>
       </g>
       <g fill="var(--amber)"><circle cx="12" cy="22" r="2.6"/><circle cx="17" cy="14" r="2.6"/><circle cx="22" cy="12" r="2.6"/><circle cx="27" cy="15" r="2.6"/><circle cx="31" cy="21" r="2.6"/><circle cx="20" cy="34" r="3"/></g>
     </svg>
-    <div>
-      <h1>Sign2Voice-PK</h1>
-      <p>Pakistan Sign Language words, recognised from hand movement and spoken aloud</p>
-    </div>
-  </div>
+    <span>Sign2Voice-PK</span>
+  </a>
   <nav class="tabs" role="tablist" aria-label="Sections">
-    <button role="tab" aria-selected="true" data-tab="live"><span class="dot web"></span>Live recognition</button>
-    <button role="tab" aria-selected="false" data-tab="arena"><span class="dot a3"></span><span class="dot a4"></span>Compare models</button>
-    <button role="tab" aria-selected="false" data-tab="a3"><span class="dot a3"></span>Assignment 3</button>
-    <button role="tab" aria-selected="false" data-tab="a4"><span class="dot a4"></span>Assignment 4</button>
-    <button role="tab" aria-selected="false" data-tab="map"><span class="dot map"></span>Project map</button>
+    <button role="tab" aria-selected="true" data-tab="live">Live recognition</button>
+    <button role="tab" aria-selected="false" data-tab="arena">Compare models</button>
+    <button role="tab" aria-selected="false" data-tab="insights">Model insights</button>
+    <a class="nav-home" href="/">← Home</a>
   </nav>
 </header>
 
@@ -34,9 +30,9 @@
 <!-- =========================================================== LIVE -->
 <section id="live" class="panel" role="tabpanel">
   <div class="lead-row">
-    <p class="lead">Sign one word in front of the camera. The browser tracks 21 points on each hand; MATS-Net, the
-      model from Assignment 4, reads the movement and says the word.</p>
-    <span class="tag web">Web app, running the Assignment 4 model</span>
+    <p class="lead">Sign one word in front of the camera. The browser tracks 21 points on each hand; MATS-Net reads the
+      movement and says the word.</p>
+    <span class="tag web">Live MATS-Net inference</span>
   </div>
 
   <div class="live-grid">
@@ -71,7 +67,7 @@
 
       <div class="sample-strip">
         <h3>Unseen sample clips</h3>
-        <p class="hint">Raw clips never used for training: three from the locked test split and four from a phone or a separate webcam. "airplane" and "arrival" are clips all four Assignment 3 baselines get wrong. No camera needed.</p>
+        <p class="hint">Raw clips never used for training: three from the locked test split and four from a phone or a separate webcam. "airplane" and "arrival" are clips all four baseline models get wrong. No camera needed.</p>
         <div class="sample-list" id="sampleList"></div>
         <label class="upload">Or upload a <code>.npy</code> clip ([frames, 126])
           <input type="file" id="npyFile" accept=".npy">
@@ -93,7 +89,7 @@
         </div>
         <p class="truth" id="resTruth" hidden></p>
         <dl class="facts">
-          <div><dt>Model</dt><dd>MATS-Net <span class="tag a4 small">A4</span></dd></div>
+          <div><dt>Model</dt><dd>MATS-Net <span class="tag a4 small">Proposed</span></dd></div>
           <div><dt>Model time</dt><dd id="resLat"></dd></div>
           <div><dt>Hand order</dt><dd id="resHands"></dd></div>
           <div><dt>Frames</dt><dd id="resFrames"></dd></div>
@@ -119,9 +115,9 @@
 <!-- =========================================================== ARENA -->
 <section id="arena" class="panel" role="tabpanel" hidden>
   <div class="lead-row">
-    <p class="lead">One clip, five models. The four Assignment 3 baselines and the Assignment 4 MATS-Net all receive
+    <p class="lead">One clip, five models. The four baseline models and MATS-Net all receive
       exactly the same 60 × 126 input.</p>
-    <span class="tag a3">Assignment 3 baselines</span><span class="tag a4">Assignment 4 model</span>
+    <span class="tag a3">Baselines</span><span class="tag a4">MATS-Net (Proposed)</span>
   </div>
   <div class="arena-controls">
     <label>Clip
@@ -131,138 +127,52 @@
   </div>
   <p class="hint" id="arenaNote">Phone and webcam samples come from devices the models never trained on — that is where the baselines struggle.</p>
   <table class="data arena-table" id="arenaTable" hidden>
-    <thead><tr><th>Model</th><th>Assignment</th><th>Predicted word</th><th>Confidence</th><th>Runner-up</th><th>Time (ms)</th></tr></thead>
+    <thead><tr><th>Model</th><th>Type</th><th>Predicted word</th><th>Confidence</th><th>Runner-up</th><th>Time (ms)</th></tr></thead>
     <tbody></tbody>
   </table>
 </section>
 
-<!-- =========================================================== A3 -->
-<section id="a3" class="panel assignment a3-scope" role="tabpanel" hidden>
-  <header class="assignment-head">
-    <span class="tag a3">Assignment 3, Phase I (release v1.0-lab3)</span>
-    <h2>Leakage-free data, four literature baselines, saved weights and a multi-metric benchmark</h2>
-  </header>
-
-  <article class="block">
-    <h3>Module 1 — data pipeline</h3>
-    <p class="files">Code <code>src/data_pipeline.py</code> · settings <code>configs/config.yaml</code> · saved <code>saved_models/preprocessors/</code></p>
-    <div class="stat-row" id="a3Stats"></div>
-    <p>Each word was recorded as 50 back-to-back takes, so neighbouring takes are near-copies. Blocks of five consecutive
-      takes go to one split only, and the scaler is fitted on training frames only.</p>
-    <table class="data" id="leakTable"></table>
-  </article>
-
-  <article class="block">
-    <h3>Module 2 — four baselines and saved weights</h3>
-    <p class="files">Code <code>src/baselines/</code> (temporal_cnn, bilstm, bigru, transformer, train_baselines) · weights <code>saved_models/baselines/</code> · <code>saved_models/weights_manifest.json</code></p>
-    <div class="gallery four" id="curveGallery"></div>
-  </article>
-
-  <article class="block">
-    <h3>Module 3 — multi-metric benchmark on the locked test set</h3>
-    <p class="files">Code <code>src/metrics.py</code> · results <code>experiments/lab3_baselines_table.csv</code></p>
-    <div class="table-wrap"><table class="data" id="a3Table"></table></div>
-    <div class="gallery two">
-      <figure><img src="/experiments/comparison_metrics.png" alt="Test metrics per baseline" loading="lazy"><figcaption>Held-out test metrics</figcaption></figure>
-      <figure><img src="/experiments/cross_device_macro_f1.png" alt="Macro-F1 on unseen devices" loading="lazy"><figcaption>Same-device test against unseen phone and webcam</figcaption></figure>
-    </div>
-    <label class="inline">Confusion matrix
-      <select id="cmSelect">
-        <option value="temporal_cnn">Temporal CNN</option><option value="bilstm">BiLSTM</option>
-        <option value="bigru">BiGRU</option><option value="transformer">Transformer Encoder</option>
-      </select>
-    </label>
-    <figure class="cm"><img id="cmImg" src="/experiments/temporal_cnn/confusion_matrix.png" alt="Confusion matrix" loading="lazy"></figure>
-  </article>
-
-  <article class="block">
-    <h3>Gap analysis — what Assignment 4 had to fix</h3>
-    <p class="files">Generated into <code>experiments/gap_analysis.md</code></p>
-    <div class="gap" id="gapText"></div>
-  </article>
-</section>
-
-<!-- =========================================================== A4 -->
-<section id="a4" class="panel assignment a4-scope" role="tabpanel" hidden>
-  <header class="assignment-head">
-    <span class="tag a4">Assignment 4, Phase II (release v2.0-lab4)</span>
-    <h2>MATS-Net: a custom model built from the Assignment 3 gaps, ablated, compared and packaged for inference</h2>
-  </header>
-
-  <article class="block split">
-    <div>
-      <h3>Module 4 — proposed architecture</h3>
-      <p class="files">Code <code>src/proposed_model.py</code>, <code>src/train_proposed.py</code> · weights <code>saved_models/proposed/best_model.pt</code></p>
-      <ul class="plain">
-        <li><b>Hand-geometry normalisation</b> — wrist-centred, palm-length-scaled hands plus motion; fixes the collapse on new cameras.</li>
-        <li><b>Multi-scale residual SE blocks</b> — dilated convolutions see short, medium and long movements.</li>
-        <li><b>Attention pooling</b> — weights the frames that matter instead of averaging all 60.</li>
-        <li><b>Augmentation, label smoothing, calibration</b> — against over-fitting, with honest confidence.</li>
-      </ul>
-    </div>
-    <figure><img src="/experiments/lab4_architecture.png" alt="MATS-Net architecture with tensor shapes" loading="lazy"></figure>
-  </article>
-
-  <article class="block">
-    <h3>Module 6 — master comparison on the same locked test set</h3>
-    <p class="files">Code <code>src/compare_models.py</code> (reuses <code>src/metrics.py</code>) · results <code>experiments/lab4_master_comparison.csv</code></p>
-    <div class="table-wrap"><table class="data" id="masterTable"></table></div>
-    <div class="gallery two">
-      <figure><img src="/experiments/lab4_tradeoff.png" alt="Accuracy against latency" loading="lazy"><figcaption>Accuracy against latency, and robustness on unseen devices</figcaption></figure>
-      <figure><img src="/experiments/lab4_roc_pr_curves.png" alt="ROC and PR curves" loading="lazy"><figcaption>Micro-averaged ROC and precision-recall curves</figcaption></figure>
-    </div>
-  </article>
-
-  <article class="block">
-    <h3>Module 5 — ablation study</h3>
-    <p class="files">Code <code>src/ablation_study.py</code> · weights <code>saved_models/ablations/</code> · results <code>experiments/lab4_ablation_table.csv</code></p>
-    <div class="table-wrap"><table class="data" id="ablationTable"></table></div>
-    <figure><img src="/experiments/lab4_ablation_delta.png" alt="Ablation delta plot" loading="lazy"><figcaption>Cost of removing each component</figcaption></figure>
-  </article>
-
-  <article class="block">
-    <h3>Failure audit — five concrete cases</h3>
-    <p class="files">Results <code>experiments/lab4_failure_audit.csv</code>, figures <code>experiments/failure_cases/</code></p>
-    <div id="failureList" class="failures"></div>
-  </article>
-
-  <article class="block">
-    <h3>Inference engine and explanations</h3>
-    <p class="files">Code <code>src/inference.py</code> (ModelPredictor — saved weights and preprocessors only) · demo clips <code>samples/</code></p>
-    <p>The Live recognition tab of this site calls the same <code>ModelPredictor.predict()</code> that the lab sheet
-      requires: it returns the word, confidence, latency and an explanation (attention per frame, occlusion importance per keypoint).</p>
-    <pre class="cmd">python src/inference.py</pre>
-  </article>
-</section>
-
-<!-- =========================================================== MAP -->
-<section id="map" class="panel" role="tabpanel" hidden>
-  <div class="lead-row">
-    <p class="lead">Every folder in the project, coloured by the assignment it belongs to. Open this tab during the viva
-      when you need to find a file.</p>
+<!-- =========================================================== INSIGHTS -->
+<section id="insights" class="panel" role="tabpanel" hidden>
+  <div class="insight-cards">
+    <div class="icard"><b>100.0%</b><span>Test Macro-F1</span></div>
+    <div class="icard"><b>90.75%</b><span>Cross-Device F1</span></div>
+    <div class="icard"><b>0.40 M</b><span>Parameters</span></div>
+    <div class="icard"><b>3.9 ms</b><span>CPU Latency</span></div>
   </div>
-  <div class="legend">
-    <span class="tag a3">Assignment 3</span><span class="tag a4">Assignment 4</span><span class="tag web">Web app</span><span class="tag shared">Shared by both</span>
+
+  <div class="diag-card">
+    <h3>MATS-Net Pipeline</h3>
+    <div class="arch-flow">
+      <div class="anode"><span>Input</span><b>60 × 126</b><small>2 hands · 21 pts</small></div>
+      <div class="aarrow">→</div>
+      <div class="anode accent"><span>HGN-5</span><b>60 × 266</b><small>Wrist + scale + vel</small></div>
+      <div class="aarrow">→</div>
+      <div class="anode"><span>2× MSR-SE</span><b>128 ch</b><small>Dilations 1, 2, 4</small></div>
+      <div class="aarrow">→</div>
+      <div class="anode"><span>Transformer</span><b>4 heads</b><small>Temporal context</small></div>
+      <div class="aarrow">→</div>
+      <div class="anode accent"><span>Attn Pool</span><b>60 weights</b><small>Key frames</small></div>
+      <div class="aarrow">→</div>
+      <div class="anode goal"><span>Output</span><b>67 Words</b><small>Spoken aloud</small></div>
+    </div>
   </div>
-  <div class="map-grid">
-    <ul class="tree" id="tree"></ul>
-    <div class="runbook">
-      <h3>Commands for the viva</h3>
-      <div class="run a3-scope"><span class="tag a3 small">A3</span><pre class="cmd">python -m src.data_pipeline
-python scripts/verify_saved_weights.py
-python -m src.metrics</pre></div>
-      <div class="run a4-scope"><span class="tag a4 small">A4</span><pre class="cmd">python -m src.compare_models
-python -m src.ablation_study --skip-training
-python src/inference.py</pre></div>
-      <div class="run web-scope"><span class="tag web small">Web</span><pre class="cmd">python web/app.py</pre></div>
-      <p class="hint">Training commands (<code>train_baselines</code>, <code>train_proposed</code>, full <code>ablation_study</code>) are not needed in the viva: every trained model is already saved and verified.</p>
+
+  <div class="insight-grid">
+    <div class="diag-card">
+      <h3>Cross-Device Macro-F1 (%)</h3>
+      <div class="bar-chart" id="chartCrossF1"></div>
+    </div>
+    <div class="diag-card">
+      <h3>CPU Latency (ms / clip)</h3>
+      <div class="bar-chart" id="chartLatency"></div>
     </div>
   </div>
 </section>
 </main>
 
 <footer class="foot">
-  <p>AIC380 Artificial Neural Networks &amp; Deep Learning · COMSATS University Islamabad, Attock · Dataset: Dynamic Word-Level PSL (SignSpeak team, Hugging Face)</p>
+  <p>Maryam Yaseen (FA23-BCS-058) and Ayesha Ahmed Saeed (FA23-BCS-018) · COMSATS University Islamabad, Attock · Dataset: Dynamic Word-Level PSL (SignSpeak team, Hugging Face)</p>
 </footer>
 
 <script type="module" src="{{ url_for('static', filename='js/app.js') }}"></script>

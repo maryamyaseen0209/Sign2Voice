@@ -1,0 +1,30 @@
+\begin{table}
+\caption{Phone (67 vs 61 common classes) and Webcam (61 common classes) comparison.}
+\label{tab:common61}
+\begin{tabular}{llllrrrrrrrrrr}
+\toprule
+model & eval\_id & subset & vocab\_scope & n\_clips & n\_classes & accuracy & balanced\_accuracy & macro\_precision & macro\_recall & macro\_f1 & weighted\_f1 & roc\_auc\_macro\_ovr & ece \\
+\midrule
+Temporal CNN & mobile\_67\_all & mobile\_data & 67\_all & 2236 & 67 & 0.578700 & 0.586900 & 0.657300 & 0.586900 & 0.546200 & 0.537400 & 0.967300 & 0.280400 \\
+Temporal CNN & mobile\_61\_common & mobile\_data & 61\_common & 2033 & 61 & 0.576500 & 0.579300 & 0.664200 & 0.579300 & 0.546300 & 0.544700 & 0.970500 & 0.278900 \\
+Temporal CNN & webcam\_61\_all & webcam\_data & 61\_common & 1219 & 61 & 0.854000 & 0.854100 & 0.841500 & 0.854100 & 0.825700 & 0.825600 & 0.987100 & 0.052900 \\
+BiLSTM & mobile\_67\_all & mobile\_data & 67\_all & 2236 & 67 & 0.339900 & 0.338400 & 0.401600 & 0.338400 & 0.321400 & 0.321700 & 0.894400 & 0.368500 \\
+BiLSTM & mobile\_61\_common & mobile\_data & 61\_common & 2033 & 61 & 0.336000 & 0.334400 & 0.407000 & 0.334400 & 0.325500 & 0.326900 & 0.897900 & 0.376000 \\
+BiLSTM & webcam\_61\_all & webcam\_data & 61\_common & 1219 & 61 & 0.524200 & 0.524600 & 0.606200 & 0.524600 & 0.502400 & 0.502000 & 0.965500 & 0.263700 \\
+BiGRU & mobile\_67\_all & mobile\_data & 67\_all & 2236 & 67 & 0.366300 & 0.375700 & 0.485100 & 0.375700 & 0.342400 & 0.334700 & 0.925600 & 0.329000 \\
+BiGRU & mobile\_61\_common & mobile\_data & 61\_common & 2033 & 61 & 0.351700 & 0.356700 & 0.484800 & 0.356700 & 0.325100 & 0.322000 & 0.930000 & 0.336600 \\
+BiGRU & webcam\_61\_all & webcam\_data & 61\_common & 1219 & 61 & 0.653000 & 0.653300 & 0.692600 & 0.653300 & 0.616100 & 0.615900 & 0.982800 & 0.158100 \\
+Transformer Encoder & mobile\_67\_all & mobile\_data & 67\_all & 2236 & 67 & 0.601100 & 0.601800 & 0.630700 & 0.601800 & 0.564000 & 0.566300 & 0.952900 & 0.168900 \\
+Transformer Encoder & mobile\_61\_common & mobile\_data & 61\_common & 2033 & 61 & 0.611900 & 0.608700 & 0.635700 & 0.608700 & 0.572600 & 0.580200 & 0.953600 & 0.151100 \\
+Transformer Encoder & webcam\_61\_all & webcam\_data & 61\_common & 1219 & 61 & 0.818700 & 0.818900 & 0.847200 & 0.818900 & 0.804000 & 0.803800 & 0.981100 & 0.054400 \\
+MATS-Net & mobile\_67\_all & mobile\_data & 67\_all & 2236 & 67 & 0.890400 & 0.894300 & 0.906300 & 0.894300 & 0.891300 & 0.886900 & 0.972000 & 0.055700 \\
+MATS-Net & mobile\_61\_common & mobile\_data & 61\_common & 2033 & 61 & 0.894200 & 0.893500 & 0.910300 & 0.893500 & 0.893800 & 0.894200 & 0.970100 & 0.052000 \\
+MATS-Net & webcam\_61\_all & webcam\_data & 61\_common & 1219 & 61 & 0.927800 & 0.927900 & 0.943000 & 0.927900 & 0.923700 & 0.923600 & 0.999500 & 0.036600 \\
+Temporal CNN & common\_61\_average & mobile+webcam & 61\_common & 3252 & 61 & 0.680500 & 0.716700 & 0.752800 & 0.716700 & 0.686000 & 0.650000 & 0.978800 & 0.194200 \\
+BiLSTM & common\_61\_average & mobile+webcam & 61\_common & 3252 & 61 & 0.406500 & 0.429500 & 0.506600 & 0.429500 & 0.414000 & 0.392500 & 0.931700 & 0.333900 \\
+BiGRU & common\_61\_average & mobile+webcam & 61\_common & 3252 & 61 & 0.464600 & 0.505000 & 0.588700 & 0.505000 & 0.470600 & 0.432200 & 0.956400 & 0.269700 \\
+Transformer Encoder & common\_61\_average & mobile+webcam & 61\_common & 3252 & 61 & 0.689400 & 0.713800 & 0.741400 & 0.713800 & 0.688300 & 0.664000 & 0.967400 & 0.114900 \\
+MATS-Net & common\_61\_average & mobile+webcam & 61\_common & 3252 & 61 & 0.906800 & 0.910700 & 0.926600 & 0.910700 & 0.908800 & 0.905200 & 0.984800 & 0.046200 \\
+\bottomrule
+\end{tabular}
+\end{table}

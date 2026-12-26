@@ -1,0 +1,18 @@
+\begin{table}
+\caption{Cross-recording Macro-F1 across laptop test, phone, and webcam.}
+\label{tab:cross_recording}
+\begin{tabular}{llrrrr}
+\toprule
+Version & Model & Test\_F1 & Phone\_67\_F1 & Webcam\_61\_F1 & Cross\_Device\_Mean \\
+\midrule
+v2.0 & Temporal CNN & 0.990400 & 0.546200 & 0.825700 & 0.686000 \\
+v2.0 & BiLSTM & 0.975100 & 0.321400 & 0.502400 & 0.411900 \\
+v2.0 & BiGRU & 0.985200 & 0.342400 & 0.616100 & 0.479300 \\
+v2.0 & Transformer Encoder & 0.992700 & 0.564000 & 0.804000 & 0.684000 \\
+v2.0 & MATS-Net & 1.000000 & 0.891300 & 0.923700 & 0.907500 \\
+v3.0 & raw\_tcnn\_matched & 0.993100 & 0.525400 & 0.838100 & 0.681800 \\
+v3.0 & hgn\_tcnn\_matched & 0.991400 & 0.799400 & 0.853700 & 0.826500 \\
+v3.0 & HGN-5 & 0.980600 & 0.794900 & 0.885400 & 0.840100 \\
+\bottomrule
+\end{tabular}
+\end{table}

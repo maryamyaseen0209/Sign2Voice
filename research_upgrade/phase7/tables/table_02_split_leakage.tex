@@ -1,0 +1,13 @@
+\begin{table}
+\caption{Split strategy and nearest-neighbour leakage verification.}
+\label{tab:split_leakage}
+\begin{tabular}{lrrr}
+\toprule
+split & mean\_nn\_distance & nn\_same\_class\_rate & nn\_is\_adjacent\_take\_rate \\
+\midrule
+random\_stratified & 6.449012 & 0.709742 & 0.101392 \\
+v2\_take\_block\_group & 6.811363 & 0.679359 & 0.016032 \\
+v3\_contiguous\_block\_guard & 7.219115 & 0.665331 & 0.000000 \\
+\bottomrule
+\end{tabular}
+\end{table}

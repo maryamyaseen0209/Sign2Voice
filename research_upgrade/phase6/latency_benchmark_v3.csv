@@ -1,0 +1,11 @@
+model,scope,os,processor,python,torch,device,num_threads,batch_size,warmup,repeats,mean_ms,median_ms,p95_ms,std_ms
+v2_Temporal CNN,model_only,Windows-11-10.0.26300-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3.13.17,2.15.0+cpu,cpu,6,1,100,1000,0.4002,0.4052,0.4815,0.0476
+v2_BiLSTM,model_only,Windows-11-10.0.26300-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3.13.17,2.15.0+cpu,cpu,6,1,100,1000,2.0952,2.1631,2.489,0.2435
+v2_BiGRU,model_only,Windows-11-10.0.26300-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3.13.17,2.15.0+cpu,cpu,6,1,100,1000,9.4653,9.4924,11.0004,2.5334
+v2_Transformer Encoder,model_only,Windows-11-10.0.26300-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3.13.17,2.15.0+cpu,cpu,6,1,100,1000,0.9183,0.9465,1.0532,0.0929
+v2_MATS-Net,model_only,Windows-11-10.0.26300-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3.13.17,2.15.0+cpu,cpu,6,1,100,1000,3.7757,3.9341,4.3883,0.657
+v3_HGN-5_MATSNet,model_only,Windows-11-10.0.26300-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3.13.17,2.15.0+cpu,cpu,6,1,100,1000,3.7361,3.9233,4.2565,0.4426
+v3_HGN_TCNN,model_only,Windows-11-10.0.26300-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3.13.17,2.15.0+cpu,cpu,6,1,100,1000,0.8235,0.867,0.9866,0.1212
+v3_Raw_TCNN,model_only,Windows-11-10.0.26300-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3.13.17,2.15.0+cpu,cpu,6,1,100,1000,0.3894,0.3883,0.4532,0.0425
+v2_MATS-Net_ModelPredictor,pipeline_no_explain,Windows-11-10.0.26300-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3.13.17,2.15.0+cpu,cpu,6,1,5,100,3.7116,3.2393,4.5751,1.8664
+v2_MATS-Net_ModelPredictor,pipeline_with_xai_occlusion,Windows-11-10.0.26300-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",3.13.17,2.15.0+cpu,cpu,6,1,5,20,30.7074,31.2698,33.4977,2.202

@@ -1,0 +1,19 @@
+\begin{table}
+\caption{Architectural and training ablation status and executed results (v3).}
+\label{tab:arch_ablation}
+\begin{tabular}{lllrrrr}
+\toprule
+Variant & Description & Status & Test\_F1 & Log\_Loss & ECE & Cross\_Device\_F1 \\
+\midrule
+Full\_MATSNet\_v3 & Full MATS-Net v3 (HGN-5) & executed & 0.980600 & 0.073100 & 0.013400 & 0.840100 \\
+No\_MSR\_Blocks & Remove MSR blocks & configured\_not\_run & NaN & NaN & NaN & NaN \\
+Plain\_Conv & Replace MSR with plain conv & configured\_not\_run & NaN & NaN & NaN & NaN \\
+No\_Transformer & Remove Transformer encoder & configured\_not\_run & NaN & NaN & NaN & NaN \\
+Mean\_Pool & Replace attention pooling with mean & configured\_not\_run & NaN & NaN & NaN & NaN \\
+E1\_No\_Aug & E1: Aug off, LS on & configured\_not\_run & NaN & NaN & NaN & NaN \\
+E2\_No\_LS & E2: Aug on, LS off & configured\_not\_run & NaN & NaN & NaN & NaN \\
+E3\_No\_Aug\_No\_LS & E3: Aug off, LS off & configured\_not\_run & NaN & NaN & NaN & NaN \\
+No\_Temp\_Cal & Uncalibrated (T=1.0) & executed & 0.980600 & 0.138600 & 0.079000 & 0.840100 \\
+\bottomrule
+\end{tabular}
+\end{table}

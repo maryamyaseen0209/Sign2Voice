@@ -1,0 +1,83 @@
+# Sign2Voice-PK | Phase 1 (v3.0-research) — Reproducible Dataset & Split Configuration
+# Preserves configs/config.yaml and v2.0 artefacts untouched.
+
+seed: 42
+version: "3.0-phase1"
+
+paths:
+  raw_dir: data/raw
+  legacy_processed_dir: data/processed
+  legacy_manifest_csv: experiments/data_manifest.csv
+  legacy_preprocessors_dir: saved_models/preprocessors
+  legacy_baselines_dir: saved_models/baselines
+  legacy_proposed_dir: saved_models/proposed
+  legacy_weights_manifest: saved_models/weights_manifest.json
+  phase1_dir: research_upgrade/phase1
+  preprocessors_dir: research_upgrade/phase1/preprocessors
+
+dataset:
+  hf_repo: mohibkhansherwani/DynamicWordLevelPakistanSignLanguageDataset
+  revision: 1ba8b9fc58ad01431e50031fe3fe31e4d01f689d
+  archive: PakistanSignLanguageDatasetV2.zip
+  primary_subset: laptop_data
+  external_subset:
+    - mobile_data
+    - webcam_data
+  exclude_labels:
+    - test_word
+    - test2
+  min_frames: 15
+  min_samples_per_class: 20
+  sequence_length: 60
+  features_per_frame: 126
+
+split_v3:
+  strategy: contiguous_take_block_guard
+  block_size: 5
+  train_blocks_per_class: 7
+  guard_takes: 1                    # purge takes within <= guard_takes of a train/eval boundary
+  purge_from: train                 # purge boundary takes from train to preserve eval block integrity
+
+evaluation:
+  top_k: 5
+
+augmentation_v3:
+  rotation_deg: 15
+  scale: [0.85, 1.15]
+  translate: 0.08
+  mirror_prob: 0.0                  # disabled by default: horizontal flip + hand swap violates PSL semantics (e.g. left_hand)
+  mirror_allowed_classes: []        # optional explicit whitelist if mirroring is ever enabled for symmetric signs
+  mirror_excluded_classes:          # classes where mirroring is strictly forbidden
+    - left_hand
+  time_crop: 0.12                   # random chronological crop up to 12% at each end, re-stretched to T frames
+  frame_drop_prob: 0.0              # optional random frame drop rate (chronological, preserves endpoints)
+  jitter_std: 0.003
+  time_mask_prob: 0.3
+  time_mask_frames: 8
+  hand_drop_prob: 0.0               # optional simulated single-hand dropout for robustness testing
+
+training_v3:
+  hidden: 128
+  dropout: 0.2
+  heads: 4
+  num_blocks: 2
+  batch_size: 32
+  max_epochs: 80
+  early_stopping_patience: 12
+  monitor: val_macro_f1
+  optimizer: AdamW
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  lr_scheduler:
+    name: ReduceLROnPlateau
+    factor: 0.5
+    patience: 4
+  gradient_clip_norm: 5.0
+  label_smoothing: 0.1
+  calibrate_temperature: true
+
+paths_phase3:
+  output_dir: research_upgrade/phase3
+  checkpoints_dir: research_upgrade/phase3/checkpoints
+  curves_dir: research_upgrade/phase3/learning_curves
+  figures_dir: research_upgrade/phase3/figures

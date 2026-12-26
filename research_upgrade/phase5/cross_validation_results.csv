@@ -1,0 +1,6 @@
+fold,train_clips,val_clips,train_groups,val_groups,group_overlap,val_classes_present,total_classes
+1,2677,670,536,134,0,67,67
+2,2677,670,536,134,0,67,67
+3,2678,669,536,134,0,67,67
+4,2678,669,536,134,0,67,67
+5,2678,669,536,134,0,67,67

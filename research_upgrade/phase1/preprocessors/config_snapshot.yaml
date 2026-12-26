@@ -1,0 +1,42 @@
+# Sign2Voice-PK | Phase 1 (v3.0-research) — Reproducible Dataset & Split Configuration
+# Preserves configs/config.yaml and v2.0 artefacts untouched.
+
+seed: 42
+version: "3.0-phase1"
+
+paths:
+  raw_dir: data/raw
+  legacy_processed_dir: data/processed
+  legacy_manifest_csv: experiments/data_manifest.csv
+  legacy_preprocessors_dir: saved_models/preprocessors
+  legacy_baselines_dir: saved_models/baselines
+  legacy_proposed_dir: saved_models/proposed
+  legacy_weights_manifest: saved_models/weights_manifest.json
+  phase1_dir: research_upgrade/phase1
+  preprocessors_dir: research_upgrade/phase1/preprocessors
+
+dataset:
+  hf_repo: mohibkhansherwani/DynamicWordLevelPakistanSignLanguageDataset
+  revision: 1ba8b9fc58ad01431e50031fe3fe31e4d01f689d
+  archive: PakistanSignLanguageDatasetV2.zip
+  primary_subset: laptop_data
+  external_subset:
+    - mobile_data
+    - webcam_data
+  exclude_labels:
+    - test_word
+    - test2
+  min_frames: 15
+  min_samples_per_class: 20
+  sequence_length: 60
+  features_per_frame: 126
+
+split_v3:
+  strategy: contiguous_take_block_guard
+  block_size: 5
+  train_blocks_per_class: 7
+  guard_takes: 1                    # purge takes within <= guard_takes of a train/eval boundary
+  purge_from: train                 # purge boundary takes from train to preserve eval block integrity
+
+evaluation:
+  top_k: 5

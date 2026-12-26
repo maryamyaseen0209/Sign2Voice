@@ -92,6 +92,11 @@ def _choose_hand_order(raw: np.ndarray, mode: str):
 
 # ------------------------------------------------------------------ pages and API
 @app.get("/")
+def landing():
+    return render_template("landing.html")
+
+
+@app.get("/app")
 def index():
     return render_template("index.html")
 

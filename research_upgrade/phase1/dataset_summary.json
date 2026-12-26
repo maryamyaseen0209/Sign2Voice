@@ -1,0 +1,170 @@
+{
+  "version": "3.0-phase1",
+  "dataset": "mohibkhansherwani/DynamicWordLevelPakistanSignLanguageDataset",
+  "revision": "1ba8b9fc58ad01431e50031fe3fe31e4d01f689d",
+  "archive": "PakistanSignLanguageDatasetV2.zip",
+  "seed": 42,
+  "source_mode": "local_cached_manifest_and_npz",
+  "total_original_clips": 7097,
+  "sample_status_counts": {
+    "kept_for_external_evaluation": 3455,
+    "kept_for_training": 2276,
+    "kept_for_validation": 505,
+    "kept_for_testing": 499,
+    "excluded_out_of_vocabulary": 94,
+    "excluded_no_hand": 87,
+    "excluded_placeholder": 70,
+    "excluded_guard_band": 67,
+    "excluded_low_frequency": 41,
+    "excluded_short": 3
+  },
+  "by_subset_status": {
+    "laptop_data": {
+      "excluded_guard_band": 67,
+      "excluded_low_frequency": 21,
+      "excluded_no_hand": 36,
+      "excluded_placeholder": 49,
+      "excluded_short": 2,
+      "kept_for_testing": 499,
+      "kept_for_training": 2276,
+      "kept_for_validation": 505
+    },
+    "mobile_data": {
+      "excluded_low_frequency": 17,
+      "excluded_no_hand": 34,
+      "excluded_out_of_vocabulary": 94,
+      "kept_for_external_evaluation": 2236
+    },
+    "webcam_data": {
+      "excluded_low_frequency": 3,
+      "excluded_no_hand": 17,
+      "excluded_placeholder": 21,
+      "excluded_short": 1,
+      "kept_for_external_evaluation": 1219
+    }
+  },
+  "final_vocabulary_classes": 67,
+  "v3_split_strategy": "contiguous_take_block_guard",
+  "v3_guard_takes": 1,
+  "v3_split_counts": {
+    "train": 2276,
+    "validation": 505,
+    "test": 499
+  },
+  "v3_guard_purged_count": 67,
+  "v3_group_overlap": 0,
+  "v3_exact_duplicate_overlap": 0,
+  "leakage_comparison": [
+    {
+      "split": "random_stratified",
+      "mean_nn_distance": 6.44901180267334,
+      "nn_same_class_rate": 0.709741550695825,
+      "nn_is_adjacent_take_rate": 0.10139165009940358
+    },
+    {
+      "split": "v2_take_block_group",
+      "mean_nn_distance": 6.8113627433776855,
+      "nn_same_class_rate": 0.6793587174348698,
+      "nn_is_adjacent_take_rate": 0.01603206412825651
+    },
+    {
+      "split": "v3_contiguous_block_guard",
+      "mean_nn_distance": 7.219115257263184,
+      "nn_same_class_rate": 0.6653306613226453,
+      "nn_is_adjacent_take_rate": 0.0
+    }
+  ],
+  "v2_adjacent_nn_cases_count": 8,
+  "v2_adjacent_nn_cases": [
+    {
+      "test_idx": 59,
+      "train_idx": 60,
+      "class": "aircrash",
+      "test_take": 9,
+      "train_take": 10,
+      "test_block": 1,
+      "train_block": 2,
+      "nn_distance": 6.0589
+    },
+    {
+      "test_idx": 1190,
+      "train_idx": 1189,
+      "class": "cow",
+      "test_take": 40,
+      "train_take": 39,
+      "test_block": 8,
+      "train_block": 7,
+      "nn_distance": 4.0374
+    },
+    {
+      "test_idx": 1513,
+      "train_idx": 1514,
+      "class": "door",
+      "test_take": 14,
+      "train_take": 15,
+      "test_block": 2,
+      "train_block": 3,
+      "nn_distance": 4.7691
+    },
+    {
+      "test_idx": 1819,
+      "train_idx": 1818,
+      "class": "generator",
+      "test_take": 20,
+      "train_take": 19,
+      "test_block": 4,
+      "train_block": 3,
+      "nn_distance": 13.6661
+    },
+    {
+      "test_idx": 2024,
+      "train_idx": 2023,
+      "class": "hello",
+      "test_take": 25,
+      "train_take": 24,
+      "test_block": 5,
+      "train_block": 4,
+      "nn_distance": 0.5642
+    },
+    {
+      "test_idx": 2028,
+      "train_idx": 2029,
+      "class": "hello",
+      "test_take": 29,
+      "train_take": 30,
+      "test_block": 5,
+      "train_block": 6,
+      "nn_distance": 0.5874
+    },
+    {
+      "test_idx": 2356,
+      "train_idx": 2357,
+      "class": "mobile_phone",
+      "test_take": 9,
+      "train_take": 10,
+      "test_block": 1,
+      "train_block": 2,
+      "nn_distance": 9.0063
+    },
+    {
+      "test_idx": 2522,
+      "train_idx": 2521,
+      "class": "peacock",
+      "test_take": 25,
+      "train_take": 24,
+      "test_block": 5,
+      "train_block": 4,
+      "nn_distance": 4.1493
+    }
+  ],
+  "v3_adjacent_nn_cases_count": 0,
+  "mobile_only_classes_6": [
+    "doctor",
+    "help",
+    "hungry",
+    "need",
+    "where",
+    "who"
+  ],
+  "common_classes_count": 61
+}

@@ -1,0 +1,18 @@
+\begin{table}
+\caption{Held-out test comparison across v2.0 and executed v3.0 models.}
+\label{tab:baselines}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Version & Model & Params\_M & Accuracy & Macro\_F1 & Weighted\_F1 & Top5\_Acc & Log\_Loss & ECE \\
+\midrule
+v2.0 & Temporal CNN & 0.139700 & 0.992000 & 0.990400 & 0.992000 & 1.000000 & 0.035200 & 0.018100 \\
+v2.0 & BiLSTM & 0.692900 & 0.980000 & 0.975100 & 0.979700 & 0.996000 & 0.078600 & 0.010700 \\
+v2.0 & BiGRU & 0.528100 & 0.988000 & 0.985200 & 0.988000 & 0.998000 & 0.048400 & 0.015900 \\
+v2.0 & Transformer Encoder & 0.429100 & 0.994000 & 0.992700 & 0.994100 & 0.998000 & 0.022900 & 0.006100 \\
+v2.0 & MATS-Net & 0.398800 & 1.000000 & 1.000000 & 1.000000 & 1.000000 & 0.001800 & 0.001800 \\
+v3.0 & raw\_tcnn\_matched & 0.139700 & 0.992000 & 0.993100 & 0.991900 & 1.000000 & 0.202600 & 0.155400 \\
+v3.0 & hgn\_tcnn\_matched & 0.193500 & 0.994000 & 0.991400 & 0.993800 & 1.000000 & 0.029900 & 0.017300 \\
+v3.0 & HGN-5 & 0.398800 & 0.986000 & 0.980600 & 0.984600 & NaN & 0.073100 & 0.013400 \\
+\bottomrule
+\end{tabular}
+\end{table}
