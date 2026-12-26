@@ -1,0 +1,6 @@
+variant,description,removed,params_M,latency_ms,best_val_epoch,val_macro_f1,test_accuracy,test_macro_f1,test_weighted_f1,test_roc_auc,test_pr_auc,test_log_loss,test_ece,mobile_data_macro_f1,webcam_data_macro_f1,cross_device_macro_f1,delta_test_macro_f1,delta_test_accuracy,delta_cross_device_macro_f1,delta_mobile_data_macro_f1,delta_webcam_data_macro_f1,delta_test_log_loss
+A,Full MATS-Net,-,0.3988,1.6047,25,0.9979,1.0000,1.0000,1.0000,1.0000,1.0000,0.0018,0.0018,0.8913,0.9237,0.9075,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+B,w/o Hand-Geometry Normalisation (primary),no_geometry,0.3809,1.3874,26,0.9941,0.9900,0.9880,0.9896,1.0000,1.0000,0.0313,0.0082,0.4766,0.8567,0.6666,-0.0120,-0.0100,-0.2409,-0.4147,-0.0670,0.0295
+C,w/o Multi-Scale Residual SE blocks,no_multiscale,0.2909,0.8328,24,0.9948,0.9940,0.9944,0.9941,1.0000,1.0000,0.0136,0.0081,0.8946,0.8903,0.8925,-0.0056,-0.0060,-0.0150,0.0033,-0.0333,0.0118
+D,w/o Temporal Attention + attention pooling,no_attention,0.2503,1.6069,21,0.9979,0.9960,0.9948,0.9960,1.0000,1.0000,0.0081,0.0043,0.8048,0.8751,0.8400,-0.0052,-0.0040,-0.0675,-0.0865,-0.0485,0.0063
+E,w/o Augmentation + Label Smoothing,no_training_enh,0.3988,1.7988,13,1.0000,0.9940,0.9925,0.9939,1.0000,1.0000,0.0226,0.0066,0.8297,0.8755,0.8526,-0.0075,-0.0060,-0.0549,-0.0617,-0.0482,0.0208

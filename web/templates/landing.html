@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign2Voice-PK: Pakistan Sign Language, spoken out loud</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%2317262b'/%3E%3Cg fill='%23f0a830'%3E%3Ccircle cx='12' cy='22' r='3'/%3E%3Ccircle cx='17' cy='13' r='3'/%3E%3Ccircle cx='23' cy='11' r='3'/%3E%3Ccircle cx='28' cy='15' r='3'/%3E%3Ccircle cx='20' cy='32' r='3.5'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="/">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><g stroke="#9fb7b2" stroke-width="2" fill="none" stroke-linecap="round"><path d="M20 34 L12 22 M20 34 L17 14 M20 34 L22 12 M20 34 L27 15 M20 34 L31 21"/></g><g fill="#f0a830"><circle cx="12" cy="22" r="2.6"/><circle cx="17" cy="14" r="2.6"/><circle cx="22" cy="12" r="2.6"/><circle cx="27" cy="15" r="2.6"/><circle cx="31" cy="21" r="2.6"/><circle cx="20" cy="34" r="3"/></g></svg>
+    Sign2Voice-PK
+  </a>
+  <nav aria-label="Page sections">
+    <a href="#how">How it works</a>
+    <a href="#results">Results</a>
+    <a href="#assignments">The journey</a>
+    <a class="nav-cta" href="/app">Open live demo</a>
+  </nav>
+</header>
+
+<!-- ======================================================= HERO with sign trail -->
+<section class="hero" id="hero" aria-label="Introduction">
+  <div class="trail" id="trail" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <h1>Pakistan Sign Language,<br>spoken out loud.</h1>
+    <p class="hero-sub">A camera follows 21 points on each hand. Our model reads the movement, recognises one of
+      67 PSL words and the browser says it. Move your cursor here: every card is a real hand pose from the dataset.</p>
+    <div class="hero-actions">
+      <a class="btn amber" href="/app">Try it with your camera</a>
+      <a class="btn line" href="/app#arena">See five models compete</a>
+    </div>
+  </div>
+  <p class="hero-word" id="heroWord" aria-live="off"></p>
+</section>
+
+<!-- ======================================================= HOW IT WORKS (a real sequence) -->
+<section class="how" id="how">
+  <h2>From a moving hand to a spoken word</h2>
+  <ol class="steps">
+    <li>
+      <svg viewBox="0 0 80 60" aria-hidden="true"><rect x="6" y="8" width="52" height="40" rx="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M58 22 L74 14 V42 L58 34 Z" fill="currentColor"/></svg>
+      <h3>Camera</h3><p>A webcam or phone films the signer, about 30 frames a second.</p>
+    </li>
+    <li>
+      <svg viewBox="0 0 80 60" aria-hidden="true"><g stroke="currentColor" stroke-width="2.5" fill="none"><path d="M40 52 L26 34 M40 52 L33 18 M40 52 L42 14 M40 52 L50 18 M40 52 L57 30"/></g><g fill="#f0a830"><circle cx="26" cy="34" r="4"/><circle cx="33" cy="18" r="4"/><circle cx="42" cy="14" r="4"/><circle cx="50" cy="18" r="4"/><circle cx="57" cy="30" r="4"/><circle cx="40" cy="52" r="4.5"/></g></svg>
+      <h3>Hand points</h3><p>MediaPipe finds 21 points per hand: 60 frames × 126 numbers per sign.</p>
+    </li>
+    <li>
+      <svg viewBox="0 0 80 60" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10 44 Q25 10 40 30 T70 18"/></g><circle cx="10" cy="44" r="4" fill="#f0a830"/><circle cx="40" cy="30" r="4" fill="#f0a830"/><circle cx="70" cy="18" r="4" fill="#f0a830"/></svg>
+      <h3>Shape and motion</h3><p>Points are measured from the wrist and scaled to the palm, and their movement is added.</p>
+    </li>
+    <li>
+      <svg viewBox="0 0 80 60" aria-hidden="true"><g fill="currentColor"><rect x="8" y="34" width="9" height="18" rx="2"/><rect x="22" y="22" width="9" height="30" rx="2"/><rect x="36" y="10" width="9" height="42" rx="2" fill="#f0a830"/><rect x="50" y="26" width="9" height="26" rx="2"/><rect x="64" y="38" width="9" height="14" rx="2"/></g></svg>
+      <h3>MATS-Net</h3><p>Our model weighs the important frames and picks the most likely of 67 words.</p>
+    </li>
+    <li>
+      <svg viewBox="0 0 80 60" aria-hidden="true"><path d="M12 22 H24 L38 10 V50 L24 38 H12 Z" fill="currentColor"/><g fill="none" stroke="#f0a830" stroke-width="3" stroke-linecap="round"><path d="M48 22 Q54 30 48 38"/><path d="M56 15 Q67 30 56 45"/></g></svg>
+      <h3>Voice</h3><p>The word appears on screen and is spoken aloud, in a few milliseconds.</p>
+    </li>
+  </ol>
+</section>
+
+<!-- ======================================================= RESULTS -->
+<section class="results" id="results">
+  <div class="results-head">
+    <h2>Accurate in the lab, and on cameras it has never seen</h2>
+    <p>Every model was tested on the same 499 locked test clips, then on 3,455 recordings from a phone and a second webcam
+      that were never used for training. That second test is where earlier models fell apart.</p>
+  </div>
+  <div class="figures">
+    <div class="fig"><b>100%</b><span>test Macro-F1 for MATS-Net (0 of 499 clips wrong)</span></div>
+    <div class="fig"><b>68% → 91%</b><span>accuracy on unseen phone and webcam recordings, best earlier model vs ours</span></div>
+    <div class="fig"><b>0.40 M</b><span>parameters, smaller than three of the four earlier models</span></div>
+    <div class="fig"><b>2.4 ms</b><span>per sign on a laptop CPU, far inside one video frame (33 ms)</span></div>
+  </div>
+  <figure class="race" aria-label="Macro-F1 on unseen devices for each model">
+    <figcaption>Macro-F1 on recordings from devices the models never saw</figcaption>
+    <div class="race-rows" id="raceRows"></div>
+  </figure>
+</section>
+
+<!-- ======================================================= ASSIGNMENTS -->
+<section class="assignments" id="assignments">
+  <h2>Built in two phases</h2>
+  <div class="phase-grid">
+    <article class="phase a3">
+      <p class="phase-tag">Phase 1</p>
+      <h3>A fair benchmark</h3>
+      <p>We cleaned the data, split it so near-identical recordings could not leak into the test set, and trained four
+        models from recent research: Temporal CNN, BiLSTM, BiGRU and a Transformer.</p>
+      <p>They reached 97–99% on the test set, but the gap analysis showed they collapsed on new cameras.</p>
+      <a href="/app#a3">See the baseline results</a>
+    </article>
+    <article class="phase a4">
+      <p class="phase-tag">Phase 2</p>
+      <h3>MATS-Net, our own model</h3>
+      <p>Each part fixes one gap: hand-geometry normalisation for new cameras, multi-scale motion blocks and attention for
+        similar signs, augmentation against over-fitting.</p>
+      <p>An ablation study proves every part helps, and every prediction comes with an explanation.</p>
+      <a href="/app#a4">See how MATS-Net works</a>
+    </article>
+  </div>
+</section>
+
+<!-- ======================================================= CTA -->
+<section class="cta">
+  <h2>Sign a word and hear it.</h2>
+  <p>Works with any laptop camera in Chrome or Edge. No camera? Replay one of the unseen sample clips.</p>
+  <a class="btn amber" href="/app">Open the live demo</a>
+</section>
+
+<footer class="foot">
+  <div>
+    <b>Sign2Voice-PK</b>
+    <p>Maryam Yaseen (FA23-BCS-058) and Ayesha Ahmed Saeed (FA23-BCS-018)</p>
+  </div>
+  <div>
+    <p>AIC380 Artificial Neural Networks and Deep Learning, supervised by Ms. Maryam Bibi</p>
+    <p>COMSATS University Islamabad, Attock Campus. Data: Dynamic Word-Level PSL dataset, SignSpeak team.</p>
+  </div>
+</footer>
+
+<script type="module" src="{{ url_for('static', filename='js/landing.js') }}"></script>
+</body>
+</html>
