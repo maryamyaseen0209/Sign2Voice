@@ -1,11 +1,11 @@
-# Sign2Voice-PK — AIC380 Lab Assignments 3 & 4 (Semester Project Phases I–II)
+# Sign2Voice-PK
 
 Isolated dynamic **Pakistan Sign Language (PSL) word recognition** from MediaPipe hand-landmark sequences.
 Lab 3 delivers a leakage-free data pipeline, four trained baseline deep-learning models with archived weights,
 and a shared multi-metric benchmark with a gap analysis for Lab 4.
 
 Release tag: **`v1.0-lab3`** · Course: AIC380 ANN & Deep Learning, COMSATS University Islamabad (Attock) · Instructor: Ms. Maryam Bibi
-Group: Maryam Yaseen (FA23-BCS-058), Umm-e-Aimen (FA23-BCS-027)
+Group: Maryam Yaseen (FA23-BCS-058), Ayesha Ahmed Saeed (FA23-BCS-018)
 
 ## Results (locked test set, 499 clips, 67 words)
 
