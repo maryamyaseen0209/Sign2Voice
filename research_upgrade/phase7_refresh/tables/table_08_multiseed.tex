@@ -1,0 +1,18 @@
+% Needs booktabs and graphicx
+\begin{table*}[htbp]
+\centering
+\caption{Seed-level results and execution status.}
+\label{tab:multiseed}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{rllrrrrrrrr}
+\toprule
+seed & variant & status & params\_M & train\_time\_s & test\_macro\_f1 & mobile\_macro\_f1 & webcam\_macro\_f1 & cross\_device\_macro\_f1 & test\_log\_loss & test\_ece \\
+\midrule
+42 & HGN-5\_seed42 & executed & 0.3988 & 165.9000 & 0.9806 & 0.7949 & 0.8854 & 0.8401 & 0.0731 & 0.0134 \\
+21 & HGN-5\_seed21 & configured\_not\_run & 0.3988 & -- & -- & -- & -- & -- & -- & -- \\
+63 & HGN-5\_seed63 & configured\_not\_run & 0.3988 & -- & -- & -- & -- & -- & -- & -- \\
+84 & HGN-5\_seed84 & configured\_not\_run & 0.3988 & -- & -- & -- & -- & -- & -- & -- \\
+105 & HGN-5\_seed105 & configured\_not\_run & 0.3988 & -- & -- & -- & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}}
+\end{table*}

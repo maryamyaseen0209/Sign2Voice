@@ -1,0 +1,11 @@
+model,scope,device,num_threads,repeats,mean_ms,median_ms,p95_ms
+v2_Temporal CNN,model_only,cpu,6,1000,0.4002,0.4052,0.4815
+v2_BiLSTM,model_only,cpu,6,1000,2.0952,2.1631,2.489
+v2_BiGRU,model_only,cpu,6,1000,9.4653,9.4924,11.0004
+v2_Transformer Encoder,model_only,cpu,6,1000,0.9183,0.9465,1.0532
+v2_MATS-Net,model_only,cpu,6,1000,3.7757,3.9341,4.3883
+v3_HGN-5_MATSNet,model_only,cpu,6,1000,3.7361,3.9233,4.2565
+v3_HGN_TCNN,model_only,cpu,6,1000,0.8235,0.867,0.9866
+v3_Raw_TCNN,model_only,cpu,6,1000,0.3894,0.3883,0.4532
+v2_MATS-Net_ModelPredictor,pipeline_no_explain,cpu,6,100,3.7116,3.2393,4.5751
+v2_MATS-Net_ModelPredictor,pipeline_with_xai_occlusion,cpu,6,20,30.7074,31.2698,33.4977

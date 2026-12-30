@@ -1,0 +1,28 @@
+[START] hgn_transformer seed=84 device=cpu started_at=2026-12-29T12:15:55.631631+00:00 split_sha=422e82807424
+[hgn_transformer|s84] ep 01 loss 2.5719 trF1 0.5412 valF1 0.8613 *
+[hgn_transformer|s84] ep 02 loss 1.1993 trF1 0.9318 valF1 0.9884 *
+[hgn_transformer|s84] ep 03 loss 0.9290 trF1 0.9749 valF1 0.9820
+[hgn_transformer|s84] ep 04 loss 0.8710 trF1 0.9863 valF1 0.9834
+[hgn_transformer|s84] ep 05 loss 0.8503 trF1 0.9859 valF1 0.9880
+[hgn_transformer|s84] ep 06 loss 0.8129 trF1 0.9935 valF1 0.9822
+[hgn_transformer|s84] ep 07 loss 0.7969 trF1 0.9974 valF1 0.9857
+[hgn_transformer|s84] ep 08 loss 0.7774 trF1 0.9987 valF1 0.9881
+[hgn_transformer|s84] ep 09 loss 0.7736 trF1 0.9978 valF1 0.9905 *
+[hgn_transformer|s84] ep 10 loss 0.7709 trF1 0.9978 valF1 0.9881
+[hgn_transformer|s84] ep 11 loss 0.7651 trF1 0.9996 valF1 0.9886
+[hgn_transformer|s84] ep 12 loss 0.7620 trF1 0.9996 valF1 0.9905 *
+[hgn_transformer|s84] ep 13 loss 0.7603 trF1 1.0000 valF1 0.9905
+[hgn_transformer|s84] ep 14 loss 0.7646 trF1 0.9978 valF1 0.9912 *
+[hgn_transformer|s84] ep 15 loss 0.7578 trF1 1.0000 valF1 0.9912
+[hgn_transformer|s84] ep 16 loss 0.7553 trF1 1.0000 valF1 0.9881
+[hgn_transformer|s84] ep 17 loss 0.7634 trF1 0.9982 valF1 0.9889
+[hgn_transformer|s84] ep 18 loss 0.7547 trF1 0.9996 valF1 0.9886
+[hgn_transformer|s84] ep 19 loss 0.7531 trF1 0.9996 valF1 0.9900
+[hgn_transformer|s84] ep 20 loss 0.7530 trF1 0.9991 valF1 0.9905
+[hgn_transformer|s84] ep 21 loss 0.7503 trF1 0.9996 valF1 0.9820
+[hgn_transformer|s84] ep 22 loss 0.7497 trF1 1.0000 valF1 0.9881
+[hgn_transformer|s84] ep 23 loss 0.7486 trF1 1.0000 valF1 0.9905
+[hgn_transformer|s84] ep 24 loss 0.7495 trF1 0.9987 valF1 0.9912
+[hgn_transformer|s84] ep 25 loss 0.7481 trF1 1.0000 valF1 0.9912
+[hgn_transformer|s84] ep 26 loss 0.7471 trF1 1.0000 valF1 0.9912
+[EARLY_STOP] hgn_transformer|s84 stopped at epoch 26 (best_epoch=14, best_val_f1=0.9912)

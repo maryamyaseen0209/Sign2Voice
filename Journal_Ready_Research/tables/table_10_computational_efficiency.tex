@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\caption{Parameter counts, training time, and model-only CPU inference latency (batch size 1).}
+\label{tab:efficiency}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Model & Params & Mean Train Time (s) & CPU Latency Med (ms) & Latency Source \\
+\midrule
+Raw Temporal CNN & 139715 & 114.2000 & 0.4220 & Seed 42 Phase 1 \\
+HGN-5 Temporal CNN & 193475 & 96.7600 & 0.8400 & Seed 42 Phase 1 \\
+Raw Transformer & 429123 & 341.3600 & 0.9770 & Seed 42 PaperRuns \\
+HGN-5 Transformer & 447043 & 584.4000 & 1.0700 & Seed 42 PaperRuns \\
+MATS-Net HGN-5 & 398820 & 139.5000 & 4.5954 & 5-seed Phase 4 (train time excl. sleep outlier s105) \\
+MATS-Net HGN-4 & 398564 & 274.2800 & 4.7128 & 5-seed Phase 4 \\
+\bottomrule
+\end{tabular}
+\end{table*}

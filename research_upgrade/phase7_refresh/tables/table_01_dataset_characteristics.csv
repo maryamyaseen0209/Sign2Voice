@@ -1,0 +1,5 @@
+Subset,Original,Kept_Eval,Train,Val,Test,External,Excluded,Classes
+laptop_data,3455,3280,2276,505,499,0,175,67
+mobile_data,2381,2236,0,0,0,2236,145,67
+webcam_data,1261,1219,0,0,0,1219,42,61
+Total,7097,6735,2276,505,499,3455,362,67

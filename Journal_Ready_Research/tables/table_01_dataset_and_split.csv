@@ -1,0 +1,7 @@
+Split / Subset,Clips,Classes,Take Blocks,Role
+Laptop train (v3 guard),2276,67,—,Training (scaler fit)
+Laptop validation (v3),505,67,—,Checkpoint selection & temp cal.
+Laptop test (v3),499,67,100,In-domain test
+Mobile external,2236,67,474,Cross-recording external eval
+Webcam external,1219,61,244,Cross-recording external eval
+Guard-band purged,67,67,—,Excluded from train (leakage=0.0%)

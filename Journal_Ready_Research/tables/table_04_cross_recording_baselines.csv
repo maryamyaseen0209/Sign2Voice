@@ -1,0 +1,9 @@
+tag,representation,params,macro_f1,phone_macro_f1,webcam_macro_f1,cross_device_macro_f1
+raw_tcnn_matched,Raw-126,139715,0.9931,0.5254,0.8381,0.6818
+hgn_tcnn_matched,HGN-5,193475,0.9914,0.7994,0.8537,0.8265
+raw_transformer_matched,Raw-126,429123,0.9913,0.6215,0.8437,0.7326
+hgn_transformer_matched,HGN-5,447043,0.9889,0.7605,0.8461,0.8033
+raw_bilstm_matched,Raw-126,692931,0.9859,0.421,0.6349,0.528
+raw_bigru_matched,Raw-126,528067,0.9859,0.4515,0.6914,0.5714
+motion_transformer_adapted,Raw-126,322244,0.994,0.5201,0.8264,0.6733
+skeleton_gcn_adapted,Raw-126,145155,0.9188,0.1165,0.3523,0.2344

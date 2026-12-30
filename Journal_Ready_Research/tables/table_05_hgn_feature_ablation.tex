@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\caption{Controlled HGN feature ablation (single-seed, seed 42). HGN-0/1/2 share exactly 380,900 parameters.}
+\label{tab:hgn_ablation}
+\small
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+variant & component\_added & hgn\_dim & params & delta\_params\_vs\_prev & mobile\_macro\_f1 & delta\_mobile\_vs\_prev & webcam\_macro\_f1 & delta\_webcam\_vs\_prev & cross\_device\_macro\_f1 \\
+\midrule
+HGN-0 & Baseline (Raw 126-D landmarks) & 126 & 380900 & 0 & 0.4725 & 0.0000 & 0.8505 & 0.0000 & 0.6615 \\
+HGN-1 & + Wrist centering & 126 & 380900 & 0 & 0.6941 & 0.2216 & 0.8139 & -0.0366 & 0.7540 \\
+HGN-2 & + Palm-scale normalization & 126 & 380900 & 0 & 0.7472 & 0.0531 & 0.8475 & 0.0336 & 0.7973 \\
+HGN-3 & + Wrist trajectory (+6-D) & 132 & 381668 & 768 & 0.8031 & 0.0559 & 0.8689 & 0.0214 & 0.8360 \\
+HGN-4 & + Temporal velocity (+132-D) & 264 & 398564 & 16896 & 0.8519 & 0.0488 & 0.9040 & 0.0351 & 0.8779 \\
+HGN-5 & + Hand-presence indicators (+2-D) & 266 & 398820 & 256 & 0.7949 & -0.0570 & 0.8854 & -0.0186 & 0.8401 \\
+\bottomrule
+\end{tabular}
+\end{table*}

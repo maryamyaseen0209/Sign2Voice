@@ -1,0 +1,7 @@
+Variant,Description,Dim,Status,Test_F1,Phone_F1,Webcam_F1,Cross_Device_F1
+HGN-0,Raw 126-D landmarks,126,executed,0.994,0.4725,0.8505,0.6615
+HGN-1,Wrist-centred only,126,executed,0.9873,0.6941,0.8139,0.754
+HGN-2,Wrist-centred + palm scale,126,executed,0.9754,0.7472,0.8475,0.7973
+HGN-3,HGN-2 + wrist trajectory,132,executed,0.9847,0.8031,0.8689,0.836
+HGN-4,HGN-3 + temporal velocity,264,executed,0.9824,0.8519,0.904,0.8779
+HGN-5,Complete HGN + hand presence,266,executed,0.9806,0.7949,0.8854,0.8401

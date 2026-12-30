@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\caption{Paired five-seed Macro-F1 differences with 10,000-resample take-block bootstrap 95\% CIs and Holm--Bonferroni adjusted paired $t$-test $p$-values (Mobile-67 and Webcam-61).}
+\label{tab:phase5_main_stats}
+\begin{tabular}{llrrrrrl}
+\toprule
+Comparison (A $-$ B) & Subset & Mean $\Delta$ & Seed SD & $d_z$ & 95\% Block-Boot CI & $p_{\text{Holm}}$ & Seeds $+$ \\
+\midrule
+HGN-5 TCNN vs. Raw TCNN & mobile\_67 & +0.2500 & 0.0141 & +17.70 & [+0.2343, +0.2685] & 0.0000 & 5/5 \\
+HGN-5 TCNN vs. Raw TCNN & webcam\_61 & +0.0336 & 0.0244 & +1.38 & [+0.0180, +0.0561] & 0.1475 & 5/5 \\
+HGN-5 Transformer vs. Raw Transformer & mobile\_67 & +0.1360 & 0.0539 & +2.52 & [+0.1221, +0.1516] & 0.0146 & 5/5 \\
+HGN-5 Transformer vs. Raw Transformer & webcam\_61 & +0.0128 & 0.0410 & +0.31 & [-0.0067, +0.0381] & 1.0000 & 3/5 \\
+MATS-Net HGN-4 vs. MATS-Net HGN-5 & mobile\_67 & +0.0368 & 0.0598 & +0.62 & [+0.0301, +0.0449] & 0.4813 & 4/5 \\
+MATS-Net HGN-4 vs. MATS-Net HGN-5 & webcam\_61 & +0.0304 & 0.0294 & +1.04 & [+0.0199, +0.0417] & 0.2439 & 5/5 \\
+MATS-Net HGN-5 vs. HGN-5 TCNN & mobile\_67 & +0.0056 & 0.0254 & +0.22 & [-0.0037, +0.0155] & 0.6493 & 3/5 \\
+MATS-Net HGN-5 vs. HGN-5 TCNN & webcam\_61 & +0.0066 & 0.0212 & +0.31 & [-0.0084, +0.0222] & 1.0000 & 3/5 \\
+\bottomrule
+\end{tabular}
+\end{table*}

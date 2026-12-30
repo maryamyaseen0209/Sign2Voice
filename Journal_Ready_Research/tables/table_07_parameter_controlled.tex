@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\caption{Parameter-controlled evidence and proposed (not yet executed) capacity-matched controls.}
+\label{tab:param_control}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+family & model & status & params & param\_delta\_vs\_ref & mobile\_macro\_f1 & cross\_device\_macro\_f1 \\
+\midrule
+MATS-Net & HGN-0 (Raw 126-D) & completed\_1seed & 380900 & 0 & 0.4725 & 0.6615 \\
+MATS-Net & HGN-1 (Wrist-centered 126-D) & completed\_1seed & 380900 & 0 & 0.6941 & 0.7540 \\
+MATS-Net & HGN-2 (Wrist + Palm scale 126-D) & completed\_1seed & 380900 & 0 & 0.7472 & 0.7973 \\
+Temporal CNN & raw\_tcnn (hidden=128) & completed\_5seed & 139715 & -53760 & 0.5471 & 0.6869 \\
+Temporal CNN & hgn\_tcnn (HGN-5, hidden=128) & completed\_5seed & 193475 & 0 & 0.7971 & 0.8286 \\
+Temporal CNN & PROPOSED raw\_tcnn\_wide (hidden=157) & proposed\_not\_run & 194119 & 644 & — & — \\
+Temporal CNN & PROPOSED raw\_tcnn\_pad266 (zero-padded 266-D) & proposed\_not\_run & 193475 & 0 & — & — \\
+Transformer & raw\_transformer (hidden=128) & completed\_5seed & 429123 & -17920 & 0.6345 & 0.7389 \\
+Transformer & hgn\_transformer (HGN-5, hidden=128) & completed\_5seed & 447043 & 0 & 0.7705 & 0.8133 \\
+Transformer & PROPOSED raw\_transformer\_wide (hidden=132) & proposed\_not\_run & 455203 & 8160 & — & — \\
+Transformer & PROPOSED raw\_transformer\_pad266 (zero-padded 266-D) & proposed\_not\_run & 447043 & 0 & — & — \\
+\bottomrule
+\end{tabular}
+\end{table*}

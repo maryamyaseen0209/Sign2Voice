@@ -1,0 +1,17 @@
+% Needs booktabs and graphicx
+\begin{table*}[htbp]
+\centering
+\caption{Dataset characteristics and reconciled clip accounting (v3).}
+\label{tab:dataset}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Subset & Original & Kept\_Eval & Train & Val & Test & External & Excluded & Classes \\
+\midrule
+laptop\_data & 3455 & 3280 & 2276 & 505 & 499 & 0 & 175 & 67 \\
+mobile\_data & 2381 & 2236 & 0 & 0 & 0 & 2236 & 145 & 67 \\
+webcam\_data & 1261 & 1219 & 0 & 0 & 0 & 1219 & 42 & 61 \\
+Total & 7097 & 6735 & 2276 & 505 & 499 & 3455 & 362 & 67 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

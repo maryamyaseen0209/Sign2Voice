@@ -1,0 +1,38 @@
+% Needs booktabs and graphicx
+\begin{table*}[htbp]
+\centering
+\caption{Synthetic perturbation test Macro-F1 (not real external devices).}
+\label{tab:robustness}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+perturbation & level & HGN-5\_MATSNet\_v3 & HGN\_TCNN\_v3 & Raw\_TCNN\_v3 \\
+\midrule
+clean & 0.0000 & 0.9806 & 0.9914 & 0.9931 \\
+coord\_noise & 0.0050 & 0.9829 & 0.9914 & 0.9931 \\
+coord\_noise & 0.0150 & 0.9767 & 0.9914 & 0.9946 \\
+coord\_noise & 0.0300 & 0.7914 & 0.9970 & 0.9867 \\
+landmark\_mask & 2.0000 & 0.1200 & 0.1534 & 0.6114 \\
+landmark\_mask & 5.0000 & 0.0562 & 0.0813 & 0.3442 \\
+landmark\_mask & 10.0000 & 0.0158 & 0.0220 & 0.1055 \\
+missing\_frames & 0.1000 & 0.9783 & 0.9893 & 0.9886 \\
+missing\_frames & 0.3000 & 0.9813 & 0.9893 & 0.9041 \\
+missing\_frames & 0.5000 & 0.9577 & 0.9456 & 0.5421 \\
+rotation & 10.0000 & 0.9809 & 0.9916 & 0.9931 \\
+rotation & 25.0000 & 0.9715 & 0.9735 & 0.9925 \\
+rotation & 45.0000 & 0.9302 & 0.8924 & 0.9738 \\
+scale & 0.7000 & 0.9806 & 0.9914 & 0.9698 \\
+scale & 1.3000 & 0.9806 & 0.9914 & 0.9856 \\
+scale & 1.6000 & 0.9806 & 0.9914 & 0.9748 \\
+speed\_variation & 0.1000 & 0.9711 & 0.9750 & 0.9910 \\
+speed\_variation & 0.2000 & 0.9338 & 0.9526 & 0.9702 \\
+speed\_variation & 0.3000 & 0.8629 & 0.9040 & 0.9321 \\
+temporal\_drop & 0.1500 & 0.9595 & 0.9841 & 0.9931 \\
+temporal\_drop & 0.3000 & 0.9648 & 0.9893 & 0.9931 \\
+temporal\_drop & 0.5000 & 0.9708 & 0.9806 & 0.9961 \\
+translation & 0.0500 & 0.9806 & 0.9914 & 0.9946 \\
+translation & 0.1500 & 0.9806 & 0.9914 & 0.9843 \\
+translation & 0.3000 & 0.9806 & 0.9914 & 0.8926 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

@@ -1,0 +1,2 @@
+tag,arch,representation,policy,params,params_M,size_MB,best_val_epoch,val_macro_f1,train_time_s,temperature,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,top5_accuracy,log_loss,roc_auc_macro_ovr,pr_auc_macro,ece,phone_macro_f1,webcam_macro_f1,cross_device_macro_f1,latency_ms,latency_p95_ms,sha256
+hgn_transformer_matched,transformer,HGN-5,matched,447043,0.447,1.8022,11,0.9936,251.5,0.6841,0.992,0.993,0.9896,0.9889,0.9911,1.0,0.0239,1.0,1.0,0.0101,0.7605,0.8461,0.8033,1.07,1.154,d904bce83c2e039c1eacb29d00d77e37c28631826c77cdcdffbbb2a76e3e08c8

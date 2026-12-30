@@ -1,0 +1,22 @@
+% Needs booktabs and graphicx
+\begin{table*}[htbp]
+\centering
+\caption{Architectural and training ablation status and executed results (v3).}
+\label{tab:arch_ablation}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllrrrr}
+\toprule
+Variant & Description & Status & Test\_F1 & Log\_Loss & ECE & Cross\_Device\_F1 \\
+\midrule
+Full\_MATSNet\_v3 & Full MATS-Net v3 (HGN-5) & executed & 0.9806 & 0.0731 & 0.0134 & 0.8401 \\
+No\_MSR\_Blocks & Remove MSR blocks & executed & 0.9948 & 0.0213 & 0.0051 & 0.8583 \\
+Plain\_Conv & Replace MSR with plain conv & executed & 0.9763 & 0.0507 & 0.0114 & 0.8585 \\
+No\_Transformer & Remove Transformer encoder & executed & 0.9901 & 0.0356 & 0.0072 & 0.8382 \\
+Mean\_Pool & Replace attention pooling with mean & executed & 0.9942 & 0.0227 & 0.0127 & 0.8617 \\
+E1\_No\_Aug & E1: Aug off, LS on & executed & 0.9955 & 0.0250 & 0.0059 & 0.8207 \\
+E2\_No\_LS & E2: Aug on, LS off & executed & 0.9823 & 0.0562 & 0.0154 & 0.7692 \\
+E3\_No\_Aug\_No\_LS & E3: Aug off, LS off & executed & 0.9883 & 0.0314 & 0.0070 & 0.8290 \\
+No\_Temp\_Cal & Uncalibrated (T=1.0) & executed & 0.9806 & 0.1386 & 0.0790 & 0.8401 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

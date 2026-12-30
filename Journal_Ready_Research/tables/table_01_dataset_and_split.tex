@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering
+\caption{Sign2Voice-PK v3 dataset splits, class counts, and guard-band integrity.}
+\label{tab:dataset_split}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Split / Subset & Clips & Classes & Take Blocks & Role \\
+\midrule
+Laptop train (v3 guard) & 2276 & 67 & — & Training (scaler fit) \\
+Laptop validation (v3) & 505 & 67 & — & Checkpoint selection \& temp cal. \\
+Laptop test (v3) & 499 & 67 & 100 & In-domain test \\
+Mobile external & 2236 & 67 & 474 & Cross-recording external eval \\
+Webcam external & 1219 & 61 & 244 & Cross-recording external eval \\
+Guard-band purged & 67 & 67 & — & Excluded from train (leakage=0.0\%) \\
+\bottomrule
+\end{tabular}
+\end{table*}

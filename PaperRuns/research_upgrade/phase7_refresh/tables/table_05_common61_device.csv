@@ -1,0 +1,21 @@
+model,eval_id,subset,vocab_scope,n_clips,n_classes,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,roc_auc_macro_ovr,ece
+Temporal CNN,mobile_67_all,mobile_data,67_all,2236,67,0.5787,0.5869,0.6573,0.5869,0.5462,0.5374,0.9673,0.2804
+Temporal CNN,mobile_61_common,mobile_data,61_common,2033,61,0.5765,0.5793,0.6642,0.5793,0.5463,0.5447,0.9705,0.2789
+Temporal CNN,webcam_61_all,webcam_data,61_common,1219,61,0.854,0.8541,0.8415,0.8541,0.8257,0.8256,0.9871,0.0529
+BiLSTM,mobile_67_all,mobile_data,67_all,2236,67,0.3399,0.3384,0.4016,0.3384,0.3214,0.3217,0.8944,0.3685
+BiLSTM,mobile_61_common,mobile_data,61_common,2033,61,0.336,0.3344,0.407,0.3344,0.3255,0.3269,0.8979,0.376
+BiLSTM,webcam_61_all,webcam_data,61_common,1219,61,0.5242,0.5246,0.6062,0.5246,0.5024,0.502,0.9655,0.2637
+BiGRU,mobile_67_all,mobile_data,67_all,2236,67,0.3663,0.3757,0.4851,0.3757,0.3424,0.3347,0.9256,0.329
+BiGRU,mobile_61_common,mobile_data,61_common,2033,61,0.3517,0.3567,0.4848,0.3567,0.3251,0.322,0.93,0.3366
+BiGRU,webcam_61_all,webcam_data,61_common,1219,61,0.653,0.6533,0.6926,0.6533,0.6161,0.6159,0.9828,0.1581
+Transformer Encoder,mobile_67_all,mobile_data,67_all,2236,67,0.6011,0.6018,0.6307,0.6018,0.564,0.5663,0.9529,0.1689
+Transformer Encoder,mobile_61_common,mobile_data,61_common,2033,61,0.6119,0.6087,0.6357,0.6087,0.5726,0.5802,0.9536,0.1511
+Transformer Encoder,webcam_61_all,webcam_data,61_common,1219,61,0.8187,0.8189,0.8472,0.8189,0.804,0.8038,0.9811,0.0544
+MATS-Net,mobile_67_all,mobile_data,67_all,2236,67,0.8904,0.8943,0.9063,0.8943,0.8913,0.8869,0.972,0.0557
+MATS-Net,mobile_61_common,mobile_data,61_common,2033,61,0.8942,0.8935,0.9103,0.8935,0.8938,0.8942,0.9701,0.052
+MATS-Net,webcam_61_all,webcam_data,61_common,1219,61,0.9278,0.9279,0.943,0.9279,0.9237,0.9236,0.9995,0.0366
+Temporal CNN,common_61_average,mobile+webcam,61_common,3252,61,0.6805,0.7167,0.7528,0.7167,0.686,0.65,0.9788,0.1942
+BiLSTM,common_61_average,mobile+webcam,61_common,3252,61,0.4065,0.4295,0.5066,0.4295,0.414,0.3925,0.9317,0.3339
+BiGRU,common_61_average,mobile+webcam,61_common,3252,61,0.4646,0.505,0.5887,0.505,0.4706,0.4322,0.9564,0.2697
+Transformer Encoder,common_61_average,mobile+webcam,61_common,3252,61,0.6894,0.7138,0.7414,0.7138,0.6883,0.664,0.9674,0.1149
+MATS-Net,common_61_average,mobile+webcam,61_common,3252,61,0.9068,0.9107,0.9266,0.9107,0.9088,0.9052,0.9848,0.0462

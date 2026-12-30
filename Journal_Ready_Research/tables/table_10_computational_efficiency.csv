@@ -1,0 +1,7 @@
+Model,Params,Mean Train Time (s),CPU Latency Med (ms),Latency Source
+Raw Temporal CNN,139715,114.2,0.422,Seed 42 Phase 1
+HGN-5 Temporal CNN,193475,96.76,0.84,Seed 42 Phase 1
+Raw Transformer,429123,341.36,0.977,Seed 42 PaperRuns
+HGN-5 Transformer,447043,584.4,1.07,Seed 42 PaperRuns
+MATS-Net HGN-5,398820,139.5,4.5954,5-seed Phase 4 (train time excl. sleep outlier s105)
+MATS-Net HGN-4,398564,274.28,4.7128,5-seed Phase 4

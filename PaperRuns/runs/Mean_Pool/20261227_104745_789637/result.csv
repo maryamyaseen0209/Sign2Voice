@@ -1,0 +1,2 @@
+variant,params,params_M,hgn_dim,best_val_epoch,val_macro_f1,train_time_s,temperature,test_accuracy,test_macro_f1,test_weighted_f1,test_log_loss,test_ece,mobile_macro_f1,webcam_macro_f1,cross_device_macro_f1,latency_ms,latency_p95_ms,description,augment,label_smoothing,sha256
+Mean_Pool,390499,0.3905,266,8,0.992,194.3,0.6336,0.996,0.9942,0.9956,0.0227,0.0127,0.8424,0.881,0.8617,3.907,4.414,Replace attention pooling with mean pooling,True,0.1,39b9cd69b340e482dc43b39fc9c6439725830bd3dac9d0f6b604f70e257bb945

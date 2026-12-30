@@ -1,0 +1,17 @@
+class_name,model_key,mobile_support,mobile_mean_recall,mobile_mean_f1,mobile_zero_recall_seeds,webcam_mean_f1,mobile_mean_hand_det_rate,top_mobile_confusion
+generator,raw_tcnn,31,0.0839,0.1479,0,0.0364,0.7116,bench (75/5s)
+generator,hgn_tcnn,31,0.0968,0.1171,1,0.0,0.7116,donttouch (109/5s)
+generator,mats_hgn4,31,0.0387,0.0591,2,0.0,0.7116,donttouch (106/5s)
+generator,mats_hgn5,31,0.0774,0.1027,1,0.0,0.7116,donttouch (102/5s)
+mobile_phone,raw_tcnn,32,0.0,0.0,5,0.0,0.6443,
+mobile_phone,hgn_tcnn,32,0.0,0.0,5,0.0,0.6443,left_hand (55/5s)
+mobile_phone,mats_hgn4,32,0.0,0.0,5,0.0,0.6443,aircrash (84/5s)
+mobile_phone,mats_hgn5,32,0.0,0.0,5,0.0,0.6443,aircrash (105/5s)
+toothbrush,raw_tcnn,31,0.0,0.0,5,0.7707,0.7725,
+toothbrush,hgn_tcnn,31,0.0,0.0,5,0.9522,0.7725,nailcutter (147/5s)
+toothbrush,mats_hgn4,31,0.0,0.0,5,0.9133,0.7725,toothpaste (114/5s)
+toothbrush,mats_hgn5,31,0.0,0.0,5,0.9735,0.7725,toothpaste (90/5s)
+toothpaste,raw_tcnn,32,0.0,0.0,5,0.8104,0.4072,toothbrush (156/5s)
+toothpaste,hgn_tcnn,32,0.0,0.0,5,0.0,0.4072,toothbrush (160/5s)
+toothpaste,mats_hgn4,32,0.0,0.0,5,0.5971,0.4072,toothbrush (140/5s)
+toothpaste,mats_hgn5,32,0.0,0.0,5,0.3419,0.4072,toothbrush (160/5s)

@@ -1,0 +1,10 @@
+{
+  "device": "cpu",
+  "model_key": "hgn_transformer",
+  "numpy": "2.5.4",
+  "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "seed": 21,
+  "sklearn": "1.9.1",
+  "started_at": "2026-12-29T12:06:39.812151+00:00",
+  "torch": "2.15.0+cpu"
+}

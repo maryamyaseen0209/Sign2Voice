@@ -1,0 +1,2 @@
+seed,params,params_M,hgn_dim,best_val_epoch,val_macro_f1,train_time_s,temperature,test_accuracy,test_macro_f1,test_weighted_f1,test_log_loss,test_ece,mobile_macro_f1,webcam_macro_f1,cross_device_macro_f1,latency_ms,latency_p95_ms,variant,status,sha256
+63,398820,0.3988,266,4,0.9939,132.2,0.5436,0.99,0.9889,0.9896,0.0293,0.0061,0.8147,0.8625,0.8386,3.075,4.642,HGN-5_seed63,executed,78fdfbfed1042626cb12277e759e8ee40734e91ee02407475727d7869600d3e4

@@ -1,0 +1,32 @@
+[START] raw_transformer seed=84 device=cpu started_at=2026-12-29T11:52:50.236738+00:00 split_sha=422e82807424
+[raw_transformer|s84] ep 01 loss 2.7928 trF1 0.4390 valF1 0.7612 *
+[raw_transformer|s84] ep 02 loss 1.4074 trF1 0.8824 valF1 0.9434 *
+[raw_transformer|s84] ep 03 loss 1.0526 trF1 0.9514 valF1 0.9536 *
+[raw_transformer|s84] ep 04 loss 0.9313 trF1 0.9767 valF1 0.9812 *
+[raw_transformer|s84] ep 05 loss 0.8904 trF1 0.9825 valF1 0.9865 *
+[raw_transformer|s84] ep 06 loss 0.8488 trF1 0.9877 valF1 0.9881 *
+[raw_transformer|s84] ep 07 loss 0.8310 trF1 0.9925 valF1 0.9856
+[raw_transformer|s84] ep 08 loss 0.8070 trF1 0.9952 valF1 0.9940 *
+[raw_transformer|s84] ep 09 loss 0.8143 trF1 0.9904 valF1 0.9949 *
+[raw_transformer|s84] ep 10 loss 0.8241 trF1 0.9895 valF1 0.9788
+[raw_transformer|s84] ep 11 loss 0.8052 trF1 0.9947 valF1 0.9896
+[raw_transformer|s84] ep 12 loss 0.8066 trF1 0.9930 valF1 0.9955 *
+[raw_transformer|s84] ep 13 loss 0.7850 trF1 0.9965 valF1 0.9928
+[raw_transformer|s84] ep 14 loss 0.7877 trF1 0.9947 valF1 0.9970 *
+[raw_transformer|s84] ep 15 loss 0.7782 trF1 0.9991 valF1 0.9970
+[raw_transformer|s84] ep 16 loss 0.7646 trF1 0.9996 valF1 0.9970
+[raw_transformer|s84] ep 17 loss 0.7704 trF1 0.9974 valF1 0.9985 *
+[raw_transformer|s84] ep 18 loss 0.7586 trF1 1.0000 valF1 1.0000 *
+[raw_transformer|s84] ep 19 loss 0.7594 trF1 0.9982 valF1 1.0000
+[raw_transformer|s84] ep 20 loss 0.7701 trF1 0.9965 valF1 1.0000
+[raw_transformer|s84] ep 21 loss 0.7602 trF1 0.9987 valF1 0.9890
+[raw_transformer|s84] ep 22 loss 0.7716 trF1 0.9960 valF1 0.9955
+[raw_transformer|s84] ep 23 loss 0.7610 trF1 0.9982 valF1 0.9970
+[raw_transformer|s84] ep 24 loss 0.7514 trF1 0.9996 valF1 1.0000
+[raw_transformer|s84] ep 25 loss 0.7485 trF1 1.0000 valF1 1.0000
+[raw_transformer|s84] ep 26 loss 0.7522 trF1 0.9991 valF1 1.0000
+[raw_transformer|s84] ep 27 loss 0.7461 trF1 1.0000 valF1 1.0000
+[raw_transformer|s84] ep 28 loss 0.7447 trF1 1.0000 valF1 1.0000
+[raw_transformer|s84] ep 29 loss 0.7452 trF1 1.0000 valF1 1.0000
+[raw_transformer|s84] ep 30 loss 0.7443 trF1 1.0000 valF1 1.0000
+[EARLY_STOP] raw_transformer|s84 stopped at epoch 30 (best_epoch=18, best_val_f1=1.0000)

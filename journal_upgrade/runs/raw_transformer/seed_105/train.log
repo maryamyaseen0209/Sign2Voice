@@ -1,0 +1,31 @@
+[START] raw_transformer seed=105 device=cpu started_at=2026-12-29T11:59:40.248864+00:00 split_sha=422e82807424
+[raw_transformer|s105] ep 01 loss 2.8670 trF1 0.4072 valF1 0.6470 *
+[raw_transformer|s105] ep 02 loss 1.4621 trF1 0.8549 valF1 0.9107 *
+[raw_transformer|s105] ep 03 loss 1.0384 trF1 0.9595 valF1 0.9569 *
+[raw_transformer|s105] ep 04 loss 0.9206 trF1 0.9767 valF1 0.9620 *
+[raw_transformer|s105] ep 05 loss 0.8758 trF1 0.9864 valF1 0.9744 *
+[raw_transformer|s105] ep 06 loss 0.8361 trF1 0.9930 valF1 0.9857 *
+[raw_transformer|s105] ep 07 loss 0.8249 trF1 0.9925 valF1 0.9882 *
+[raw_transformer|s105] ep 08 loss 0.8131 trF1 0.9939 valF1 0.9941 *
+[raw_transformer|s105] ep 09 loss 0.8298 trF1 0.9921 valF1 0.9877
+[raw_transformer|s105] ep 10 loss 0.7999 trF1 0.9956 valF1 0.9616
+[raw_transformer|s105] ep 11 loss 0.7912 trF1 0.9951 valF1 0.9338
+[raw_transformer|s105] ep 12 loss 0.8177 trF1 0.9908 valF1 0.9640
+[raw_transformer|s105] ep 13 loss 0.7907 trF1 0.9960 valF1 0.9821
+[raw_transformer|s105] ep 14 loss 0.7697 trF1 0.9991 valF1 0.9970 *
+[raw_transformer|s105] ep 15 loss 0.7635 trF1 0.9987 valF1 0.9979 *
+[raw_transformer|s105] ep 16 loss 0.7611 trF1 1.0000 valF1 0.9970
+[raw_transformer|s105] ep 17 loss 0.7576 trF1 1.0000 valF1 1.0000 *
+[raw_transformer|s105] ep 18 loss 0.7673 trF1 0.9973 valF1 0.9970
+[raw_transformer|s105] ep 19 loss 0.7576 trF1 0.9996 valF1 0.9948
+[raw_transformer|s105] ep 20 loss 0.7606 trF1 0.9982 valF1 0.9979
+[raw_transformer|s105] ep 21 loss 0.7563 trF1 0.9996 valF1 0.9970
+[raw_transformer|s105] ep 22 loss 0.7531 trF1 1.0000 valF1 0.9970
+[raw_transformer|s105] ep 23 loss 0.7538 trF1 0.9991 valF1 0.9970
+[raw_transformer|s105] ep 24 loss 0.7520 trF1 0.9996 valF1 0.9970
+[raw_transformer|s105] ep 25 loss 0.7504 trF1 1.0000 valF1 0.9970
+[raw_transformer|s105] ep 26 loss 0.7503 trF1 0.9991 valF1 0.9970
+[raw_transformer|s105] ep 27 loss 0.7494 trF1 1.0000 valF1 0.9970
+[raw_transformer|s105] ep 28 loss 0.7485 trF1 1.0000 valF1 0.9970
+[raw_transformer|s105] ep 29 loss 0.7479 trF1 1.0000 valF1 0.9970
+[EARLY_STOP] raw_transformer|s105 stopped at epoch 29 (best_epoch=17, best_val_f1=1.0000)

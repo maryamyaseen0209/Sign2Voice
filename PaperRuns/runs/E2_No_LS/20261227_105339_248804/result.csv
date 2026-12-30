@@ -1,0 +1,2 @@
+variant,params,params_M,hgn_dim,best_val_epoch,val_macro_f1,train_time_s,temperature,test_accuracy,test_macro_f1,test_weighted_f1,test_log_loss,test_ece,mobile_macro_f1,webcam_macro_f1,cross_device_macro_f1,latency_ms,latency_p95_ms,description,augment,label_smoothing,sha256
+E2_No_LS,398820,0.3988,266,3,0.9902,147.9,0.6937,0.988,0.9823,0.9861,0.0562,0.0154,0.7322,0.8061,0.7692,4.167,5.999,"E2: Augmentation on, label smoothing off",True,0.0,5e2f72d03b70c973c59b2fbfdcc14fe3f98638c4ecd8e6de4fb6a056a720c827

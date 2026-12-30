@@ -170,9 +170,9 @@ Commit the work in role-sized pieces from each member's own GitHub account, for 
 
 | Member | Role | Commit |
 |---|---|---|
-| Umm-e-Aimen | Data engineering (M1) | `configs/`, `src/data_pipeline.py`, `src/utils.py`, `saved_models/preprocessors/`, split checks |
+| Ayesha Ahmed Saeed | Data engineering (M1) | `configs/`, `src/data_pipeline.py`, `src/utils.py`, `saved_models/preprocessors/`, split checks |
 | Maryam Yaseen | Modelling (M2) | `src/baselines/`, `saved_models/baselines/`, `saved_models/weights_manifest.json`, learning curves |
-| Umm-e-Aimen | Evaluation (M3) | `src/metrics.py`, `experiments/` results, `scripts/verify_saved_weights.py`, tests |
+| Ayesha Ahmed Saeed | Evaluation (M3) | `src/metrics.py`, `experiments/` results, `scripts/verify_saved_weights.py`, tests |
 | Maryam Yaseen | Report & release | report PDF, README, notebook, then tag `v1.0-lab3` |
 
 Lab 4 suggestion: one member commits `src/proposed_model.py` + `src/train_proposed.py` + `saved_models/proposed/`,

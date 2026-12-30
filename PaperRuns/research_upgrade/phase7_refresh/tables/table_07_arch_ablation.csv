@@ -1,0 +1,10 @@
+Variant,Description,Status,Test_F1,Log_Loss,ECE,Cross_Device_F1
+Full_MATSNet_v3,Full MATS-Net v3 (HGN-5),executed,0.9806,0.0731,0.0134,0.8401
+No_MSR_Blocks,Remove MSR blocks,executed,0.9948,0.0213,0.0051,0.8583
+Plain_Conv,Replace MSR with plain conv,executed,0.9763,0.0507,0.0114,0.8585
+No_Transformer,Remove Transformer encoder,executed,0.9901,0.0356,0.0072,0.8382
+Mean_Pool,Replace attention pooling with mean,executed,0.9942,0.0227,0.0127,0.8617
+E1_No_Aug,"E1: Aug off, LS on",executed,0.9955,0.025,0.0059,0.8207
+E2_No_LS,"E2: Aug on, LS off",executed,0.9823,0.0562,0.0154,0.7692
+E3_No_Aug_No_LS,"E3: Aug off, LS off",executed,0.9883,0.0314,0.007,0.829
+No_Temp_Cal,Uncalibrated (T=1.0),executed,0.9806,0.1386,0.079,0.8401

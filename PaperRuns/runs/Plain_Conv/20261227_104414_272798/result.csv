@@ -1,0 +1,2 @@
+variant,params,params_M,hgn_dim,best_val_epoch,val_macro_f1,train_time_s,temperature,test_accuracy,test_macro_f1,test_weighted_f1,test_log_loss,test_ece,mobile_macro_f1,webcam_macro_f1,cross_device_macro_f1,latency_ms,latency_p95_ms,description,augment,label_smoothing,sha256
+Plain_Conv,290884,0.2909,266,9,0.9954,207.1,0.5993,0.98,0.9763,0.9788,0.0507,0.0114,0.8388,0.8781,0.8585,1.929,2.596,Replace MSR with ordinary temporal conv,True,0.1,c551fece857c20437bfbff3e9e59a2496abd91380f07f6cd23608f3a422a6955

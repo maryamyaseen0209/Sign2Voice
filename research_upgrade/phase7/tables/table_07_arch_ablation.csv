@@ -7,4 +7,4 @@ Mean_Pool,Replace attention pooling with mean,configured_not_run,,,,
 E1_No_Aug,"E1: Aug off, LS on",configured_not_run,,,,
 E2_No_LS,"E2: Aug on, LS off",configured_not_run,,,,
 E3_No_Aug_No_LS,"E3: Aug off, LS off",configured_not_run,,,,
-No_Temp_Cal,Uncalibrated (T=1.0),executed,0.9806,0.1386,0.079,0.8401
+No_Temp_Cal,Uncalibrated (T=1.0),configured_not_run,,,,

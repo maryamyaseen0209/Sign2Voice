@@ -1,0 +1,26 @@
+% Needs booktabs and graphicx
+\begin{table*}[htbp]
+\centering
+\caption{Cross-recording Macro-F1 across laptop test, phone, and webcam.}
+\label{tab:cross_recording}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+Version & Model & Test\_F1 & Phone\_67\_F1 & Webcam\_61\_F1 & Cross\_Device\_Mean \\
+\midrule
+v2.0 & Temporal CNN & 0.9904 & 0.5462 & 0.8257 & 0.6860 \\
+v2.0 & BiLSTM & 0.9751 & 0.3214 & 0.5024 & 0.4119 \\
+v2.0 & BiGRU & 0.9852 & 0.3424 & 0.6161 & 0.4793 \\
+v2.0 & Transformer Encoder & 0.9927 & 0.5640 & 0.8040 & 0.6840 \\
+v2.0 & MATS-Net & 1.0000 & 0.8913 & 0.9237 & 0.9075 \\
+v3.0 & raw\_tcnn\_matched & 0.9931 & 0.5254 & 0.8381 & 0.6818 \\
+v3.0 & hgn\_tcnn\_matched & 0.9914 & 0.7994 & 0.8537 & 0.8265 \\
+v3.0 & HGN-0 & 0.9940 & 0.4725 & 0.8505 & 0.6615 \\
+v3.0 & HGN-1 & 0.9873 & 0.6941 & 0.8139 & 0.7540 \\
+v3.0 & HGN-2 & 0.9754 & 0.7472 & 0.8475 & 0.7973 \\
+v3.0 & HGN-3 & 0.9847 & 0.8031 & 0.8689 & 0.8360 \\
+v3.0 & HGN-4 & 0.9824 & 0.8519 & 0.9040 & 0.8779 \\
+v3.0 & HGN-5 & 0.9806 & 0.7949 & 0.8854 & 0.8401 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

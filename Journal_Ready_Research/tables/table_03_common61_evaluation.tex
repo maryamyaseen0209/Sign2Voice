@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\caption{Common 61-class paired five-seed evaluation with 10,000-resample take-block bootstrap 95% CIs.}
+\label{tab:common61}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+label & subset & mean\_f1\_a & mean\_f1\_b & mean\_diff & sd\_diff & boot\_seed\_mean\_ci95\_lo & boot\_seed\_mean\_ci95\_hi & paired\_t\_p\_holm4 \\
+\midrule
+HGN-5 TCNN vs. Raw TCNN & mobile\_common61 & 0.7957 & 0.5533 & 0.2424 & 0.0176 & 0.2259 & 0.2619 & 0.0000 \\
+HGN-5 TCNN vs. Raw TCNN & webcam\_common61 & 0.8602 & 0.8266 & 0.0336 & 0.0244 & 0.0180 & 0.0561 & 0.1475 \\
+HGN-5 Transformer vs. Raw Transformer & mobile\_common61 & 0.7678 & 0.6332 & 0.1346 & 0.0557 & 0.1203 & 0.1514 & 0.0170 \\
+HGN-5 Transformer vs. Raw Transformer & webcam\_common61 & 0.8561 & 0.8433 & 0.0128 & 0.0410 & -0.0067 & 0.0381 & 1.0000 \\
+MATS-Net HGN-4 vs. MATS-Net HGN-5 & mobile\_common61 & 0.8357 & 0.8017 & 0.0339 & 0.0550 & 0.0266 & 0.0424 & 0.4797 \\
+MATS-Net HGN-4 vs. MATS-Net HGN-5 & webcam\_common61 & 0.8972 & 0.8668 & 0.0304 & 0.0294 & 0.0199 & 0.0417 & 0.2439 \\
+MATS-Net HGN-5 vs. HGN-5 TCNN & mobile\_common61 & 0.8017 & 0.7957 & 0.0061 & 0.0285 & -0.0034 & 0.0168 & 0.6593 \\
+MATS-Net HGN-5 vs. HGN-5 TCNN & webcam\_common61 & 0.8668 & 0.8602 & 0.0066 & 0.0212 & -0.0084 & 0.0222 & 1.0000 \\
+\bottomrule
+\end{tabular}
+\end{table*}

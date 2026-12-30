@@ -1,0 +1,22 @@
+[START] mats_hgn4 seed=105 device=cpu started_at=2026-12-29T13:12:52.075735+00:00 split_sha=422e82807424
+[mats_hgn4|s105] ep 01 loss 2.0869 trF1 0.7012 valF1 0.9700 *
+[mats_hgn4|s105] ep 02 loss 0.9923 trF1 0.9610 valF1 0.9899 *
+[mats_hgn4|s105] ep 03 loss 0.8763 trF1 0.9815 valF1 0.9779
+[mats_hgn4|s105] ep 04 loss 0.8576 trF1 0.9916 valF1 0.9918 *
+[mats_hgn4|s105] ep 05 loss 0.8415 trF1 0.9881 valF1 0.9703
+[mats_hgn4|s105] ep 06 loss 0.8377 trF1 0.9908 valF1 0.9918
+[mats_hgn4|s105] ep 07 loss 0.8412 trF1 0.9882 valF1 0.9939 *
+[mats_hgn4|s105] ep 08 loss 0.8157 trF1 0.9947 valF1 0.9963 *
+[mats_hgn4|s105] ep 09 loss 0.8137 trF1 0.9939 valF1 0.9939
+[mats_hgn4|s105] ep 10 loss 0.8034 trF1 0.9961 valF1 0.9939
+[mats_hgn4|s105] ep 11 loss 0.8031 trF1 0.9951 valF1 0.9939
+[mats_hgn4|s105] ep 12 loss 0.7912 trF1 0.9982 valF1 0.9939
+[mats_hgn4|s105] ep 13 loss 0.7832 trF1 1.0000 valF1 0.9939
+[mats_hgn4|s105] ep 14 loss 0.7779 trF1 1.0000 valF1 0.9939
+[mats_hgn4|s105] ep 15 loss 0.7770 trF1 0.9996 valF1 0.9920
+[mats_hgn4|s105] ep 16 loss 0.7752 trF1 0.9987 valF1 0.9939
+[mats_hgn4|s105] ep 17 loss 0.7781 trF1 0.9982 valF1 0.9939
+[mats_hgn4|s105] ep 18 loss 0.7706 trF1 1.0000 valF1 0.9939
+[mats_hgn4|s105] ep 19 loss 0.7681 trF1 0.9996 valF1 0.9939
+[mats_hgn4|s105] ep 20 loss 0.7677 trF1 1.0000 valF1 0.9939
+[EARLY_STOP] mats_hgn4|s105 stopped at epoch 20 (best_epoch=8, best_val_f1=0.9963)

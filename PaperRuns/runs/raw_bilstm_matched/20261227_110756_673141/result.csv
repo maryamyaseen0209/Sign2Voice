@@ -1,0 +1,2 @@
+tag,arch,representation,policy,params,params_M,size_MB,best_val_epoch,val_macro_f1,train_time_s,temperature,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,top5_accuracy,log_loss,roc_auc_macro_ovr,pr_auc_macro,ece,phone_macro_f1,webcam_macro_f1,cross_device_macro_f1,latency_ms,latency_p95_ms,sha256
+raw_bilstm_matched,bilstm,Raw-126,matched,692931,0.6929,2.7797,29,0.9985,279.5,0.5,0.984,0.9894,0.9866,0.9859,0.9831,0.994,0.1867,1.0,0.9985,0.116,0.421,0.6349,0.528,1.756,2.234,04aaedf67e00de87b62097f442e60ecb2e8a0c837326a2742dba6c6332e428a6

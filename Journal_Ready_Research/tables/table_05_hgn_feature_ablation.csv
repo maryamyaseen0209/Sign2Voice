@@ -1,0 +1,7 @@
+variant,component_added,hgn_dim,params,delta_params_vs_prev,mobile_macro_f1,delta_mobile_vs_prev,webcam_macro_f1,delta_webcam_vs_prev,cross_device_macro_f1
+HGN-0,Baseline (Raw 126-D landmarks),126,380900,0,0.4725,0.0,0.8505,0.0,0.6615
+HGN-1,+ Wrist centering,126,380900,0,0.6941,0.2216,0.8139,-0.0366,0.754
+HGN-2,+ Palm-scale normalization,126,380900,0,0.7472,0.0531,0.8475,0.0336,0.7973
+HGN-3,+ Wrist trajectory (+6-D),132,381668,768,0.8031,0.0559,0.8689,0.0214,0.836
+HGN-4,+ Temporal velocity (+132-D),264,398564,16896,0.8519,0.0488,0.904,0.0351,0.8779
+HGN-5,+ Hand-presence indicators (+2-D),266,398820,256,0.7949,-0.057,0.8854,-0.0186,0.8401

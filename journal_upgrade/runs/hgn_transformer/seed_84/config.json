@@ -1,0 +1,64 @@
+{
+  "augmentation_v3": {
+    "frame_drop_prob": 0.0,
+    "hand_drop_prob": 0.0,
+    "jitter_std": 0.003,
+    "mirror_allowed_classes": [],
+    "mirror_excluded_classes": [
+      "left_hand"
+    ],
+    "mirror_prob": 0.0,
+    "rotation_deg": 15,
+    "scale": [
+      0.85,
+      1.15
+    ],
+    "time_crop": 0.12,
+    "time_mask_frames": 8,
+    "time_mask_prob": 0.3,
+    "translate": 0.08
+  },
+  "class_map_sha256": "117d1d6d8cce09bbfdae7799443c973bab94ac0b4f4456c234613dc60936ea99",
+  "config_v3_sha256": "70a193c3c04508f2159d09d86044bed22bf71b9ceba3507187d25e6b89d28cf6",
+  "created_at": "2026-12-29T12:15:51.328940+00:00",
+  "model_key": "hgn_transformer",
+  "scaler_params_sha256": "821ed07c033896bff0d074c7515a452996b83c95d2f2dea50ff2f618e10c6b21",
+  "seed": 84,
+  "spec": {
+    "arch": "transformer",
+    "description": "HGN-5 Transformer (matched training policy)",
+    "kind": "phase4",
+    "legacy_tag": "hgn_transformer_matched",
+    "policy": "matched",
+    "use_hgn": true
+  },
+  "split_indices_sha256": "422e828074247ea9f827cfa05684412510c38f4f72fe5b1a599db9a6584348d5",
+  "split_v3": {
+    "block_size": 5,
+    "guard_takes": 1,
+    "purge_from": "train",
+    "strategy": "contiguous_take_block_guard",
+    "train_blocks_per_class": 7
+  },
+  "training_v3": {
+    "batch_size": 32,
+    "calibrate_temperature": true,
+    "dropout": 0.2,
+    "early_stopping_patience": 12,
+    "gradient_clip_norm": 5.0,
+    "heads": 4,
+    "hidden": 128,
+    "label_smoothing": 0.1,
+    "learning_rate": 0.001,
+    "lr_scheduler": {
+      "factor": 0.5,
+      "name": "ReduceLROnPlateau",
+      "patience": 4
+    },
+    "max_epochs": 80,
+    "monitor": "val_macro_f1",
+    "num_blocks": 2,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001
+  }
+}

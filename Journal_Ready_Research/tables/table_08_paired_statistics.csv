@@ -1,0 +1,21 @@
+label,subset,mean_diff,sd_diff,cohens_dz,n_positive_seeds,boot_seed_mean_ci95_lo,boot_seed_mean_ci95_hi,paired_t_p_holm4
+HGN-5 TCNN vs. Raw TCNN,mobile_67,0.25,0.0141,17.702,5,0.2343,0.2685,8e-06
+HGN-5 TCNN vs. Raw TCNN,webcam_61,0.0336,0.0244,1.378,5,0.018,0.0561,0.1475
+HGN-5 TCNN vs. Raw TCNN,mobile_common61,0.2424,0.0176,13.777,5,0.2259,0.2619,2.8e-05
+HGN-5 TCNN vs. Raw TCNN,webcam_common61,0.0336,0.0244,1.378,5,0.018,0.0561,0.1475
+HGN-5 TCNN vs. Raw TCNN,laptop_test_67,-0.0045,0.0048,-0.941,1,-0.0334,0.0133,0.412812
+HGN-5 Transformer vs. Raw Transformer,mobile_67,0.136,0.0539,2.521,5,0.1221,0.1516,0.014628
+HGN-5 Transformer vs. Raw Transformer,webcam_61,0.0128,0.041,0.311,3,-0.0067,0.0381,1.0
+HGN-5 Transformer vs. Raw Transformer,mobile_common61,0.1346,0.0557,2.416,5,0.1203,0.1514,0.017037
+HGN-5 Transformer vs. Raw Transformer,webcam_common61,0.0128,0.041,0.311,3,-0.0067,0.0381,1.0
+HGN-5 Transformer vs. Raw Transformer,laptop_test_67,-0.0079,0.0087,-0.91,1,-0.0362,0.0101,0.412812
+MATS-Net HGN-4 vs. MATS-Net HGN-5,mobile_67,0.0368,0.0598,0.616,4,0.0301,0.0449,0.481302
+MATS-Net HGN-4 vs. MATS-Net HGN-5,webcam_61,0.0304,0.0294,1.037,5,0.0199,0.0417,0.243912
+MATS-Net HGN-4 vs. MATS-Net HGN-5,mobile_common61,0.0339,0.055,0.617,4,0.0266,0.0424,0.479686
+MATS-Net HGN-4 vs. MATS-Net HGN-5,webcam_common61,0.0304,0.0294,1.037,5,0.0199,0.0417,0.243912
+MATS-Net HGN-4 vs. MATS-Net HGN-5,laptop_test_67,-0.0049,0.0099,-0.494,2,-0.0215,0.0141,0.662054
+MATS-Net HGN-5 vs. HGN-5 TCNN,mobile_67,0.0056,0.0254,0.219,3,-0.0037,0.0155,0.649308
+MATS-Net HGN-5 vs. HGN-5 TCNN,webcam_61,0.0066,0.0212,0.312,3,-0.0084,0.0222,1.0
+MATS-Net HGN-5 vs. HGN-5 TCNN,mobile_common61,0.0061,0.0285,0.213,3,-0.0034,0.0168,0.659265
+MATS-Net HGN-5 vs. HGN-5 TCNN,webcam_common61,0.0066,0.0212,0.312,3,-0.0084,0.0222,1.0
+MATS-Net HGN-5 vs. HGN-5 TCNN,laptop_test_67,-0.002,0.01,-0.2,2,-0.0188,0.0121,0.678391

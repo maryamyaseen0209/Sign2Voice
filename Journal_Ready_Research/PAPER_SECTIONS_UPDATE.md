@@ -1,0 +1,15 @@
+# Manuscript Sections Update Guide
+
+**Recommended Title:** *Evaluating Geometry- and Motion-Aware Hand Representations for Cross-Recording Isolated Pakistan Sign Language Recognition*
+
+| Manuscript Section | Exact Updates Required | Supporting Package Artifact |
+|---|---|---|
+| **Title & Abstract** | Shift framing from claiming a novel SOTA architecture (`MATS-Net`) to evaluating **geometry- and motion-aware representations** across backbones; replace single-seed numbers with 5-seed mean ± SD (`+0.2500` Mobile TCNN, `+0.1360` Mobile Trans; `HGN-4` `0.8684 ± 0.0214` vs `HGN-5` `0.8347 ± 0.0233` XDev F1). | `FINAL_RESEARCH_REPORT.md`, `tables/table_02_five_seed_comparison.*` |
+| **Introduction & Contributions** | Qualify novelty; explicitly state **no** universal superiority, **no** signer-independence, **no** SOTA, and **no** deployment claim. | `RESEARCH_CONTRIBUTIONS.md`, `CLAIM_EVIDENCE_MATRIX.csv` |
+| **Dataset & Split Protocol** | Report exact v3 counts (`2,276/505/499`, `67` purged guard-band clips, `0.00%` adjacent-take leakage) and separate `mobile=2,236` (67 cls) and `webcam=1,219` (61 cls) plus common-61 vocabulary. | `tables/table_01_dataset_and_split.*`, `tables/table_03_common61_evaluation.*` |
+| **Main Results** | Replace single-seed baseline table with 5-seed comparison table (`table_02`) and paired `Raw vs HGN-5` bar chart (`fig_02`) + 5-seed distribution plot (`fig_03`). Keep single-seed aux baselines (`BiLSTM`, `BiGRU`, `MotionTransformer`, `SkeletonGCN`) in separate table (`table_04`). | `tables/table_02_*`, `table_04_*`, `figures/fig_02_*`, `fig_03_*` |
+| **Ablation & Capacity Control** | Highlight exact `380,900`-param `HGN-0/1/2` control (`table_05`, `fig_04`) and explicitly note full HGN-5 capacity matching is not yet established (`table_07`, `fig_09`). Label `HGN-0..3` and arch ablations (`table_06`) as single-seed. | `tables/table_05_*`, `table_06_*`, `table_07_*`, `figures/fig_04_*`, `fig_09_*` |
+| **Statistical Analysis** | Present both 10k take-block bootstrap 95% CIs **and** `n=5` Holm–Bonferroni seed-level `p`-values (`table_08`, `fig_05`). Note sample-vs-seed divergence for `HGN-4 vs HGN-5` and inconclusive `MATS HGN-5 vs HGN-5 TCNN`. | `tables/table_08_paired_statistics.*`, `figures/fig_05_confidence_intervals.*` |
+| **Robustness, Calibration & Failures** | Report both calibration improvement (`table_11`) and **negative findings**: landmark-masking collapse (`table_09`, `fig_08`) and 5/5-seed zero-recall Mobile classes (`table_12`, `fig_06`). | `tables/table_09_*`, `table_11_*`, `table_12_*`, `figures/fig_06_*`, `fig_08_*` |
+| **Limitations & Future Work** | Explicitly disclose lack of signer IDs, prior inspection of external sets, single-seed ablations, open full-HGN-5 capacity control, and future continuous/signer-independent/mobile/usability work. | `LIMITATIONS_AND_FUTURE_WORK.md` |
+| **Reproducibility Statement** | Cite pinned HF revision, SHA-256 hashes, Python/PyTorch versions, `8/8` passing `pytest` suite, and `ARTIFACT_MANIFEST.csv`. | `REPRODUCIBILITY_GUIDE.md`, `ARTIFACT_MANIFEST.csv` |

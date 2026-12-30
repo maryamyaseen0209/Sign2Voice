@@ -1,0 +1,21 @@
+% Needs booktabs and graphicx
+\begin{table*}[htbp]
+\centering
+\caption{Cluster-aware bootstrap (10,000 replicates) 95\% CIs and paired p-values.}
+\label{tab:stats}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllrrrrrrrrrrr}
+\toprule
+model\_a & model\_b & eval\_set & n\_clips & n\_clusters & n\_boot & macro\_f1\_a & ci95\_low\_a & ci95\_high\_a & macro\_f1\_b & diff\_a\_minus\_b & diff\_ci95\_low & diff\_ci95\_high & paired\_bootstrap\_p \\
+\midrule
+HGN-5\_MATSNet\_v3 & Raw\_TCNN\_v3 & test & 499 & 100 & 10000 & 0.9806 & 0.9696 & 0.9980 & 0.9931 & -0.0126 & -0.0246 & 0.0081 & 0.3430 \\
+HGN-5\_MATSNet\_v3 & HGN\_TCNN\_v3 & test & 499 & 100 & 10000 & 0.9806 & 0.9696 & 0.9980 & 0.9914 & -0.0108 & -0.0192 & 0.0000 & 0.0622 \\
+HGN-5\_MATSNet\_v3 & Raw\_TCNN\_v3 & mobile & 2236 & 474 & 10000 & 0.7949 & 0.7692 & 0.8079 & 0.5254 & 0.2695 & 0.2467 & 0.2955 & 0.0000 \\
+HGN-5\_MATSNet\_v3 & HGN\_TCNN\_v3 & mobile & 2236 & 474 & 10000 & 0.7949 & 0.7692 & 0.8079 & 0.7994 & -0.0045 & -0.0213 & 0.0131 & 0.6354 \\
+HGN-5\_MATSNet\_v3 & Raw\_TCNN\_v3 & webcam & 1219 & 244 & 10000 & 0.8854 & 0.8573 & 0.9045 & 0.8381 & 0.0473 & 0.0246 & 0.0733 & 0.0008 \\
+HGN-5\_MATSNet\_v3 & HGN\_TCNN\_v3 & webcam & 1219 & 244 & 10000 & 0.8854 & 0.8573 & 0.9045 & 0.8537 & 0.0317 & 0.0107 & 0.0529 & 0.0060 \\
+v2\_MATSNet & v2\_Transformer & mobile & 2236 & 474 & 10000 & 0.8913 & 0.8711 & 0.9015 & 0.5640 & 0.3273 & 0.3069 & 0.3558 & 0.0000 \\
+v2\_MATSNet & v2\_Transformer & webcam & 1219 & 244 & 10000 & 0.9237 & 0.9017 & 0.9385 & 0.8040 & 0.1197 & 0.0954 & 0.1545 & 0.0000 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

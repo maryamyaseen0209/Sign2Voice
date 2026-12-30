@@ -74,7 +74,7 @@ story += [Paragraph("Sign2Voice-PK — Lab Assignment 3 Technical Report", title
           Paragraph("Literature-Backed Baseline Deep Learning Models, Weight Archiving &amp; Multi-Metric Benchmarking", sub),
           Paragraph("AIC380 Artificial Neural Networks &amp; Deep Learning (Lab) · Instructor: Ms. Maryam Bibi · "
                     "COMSATS University Islamabad, Attock Campus · Fall 2026", sub),
-          Paragraph("Group: Maryam Yaseen (FA23-BCS-058), Umm-e-Aimen (FA23-BCS-027) · "
+          Paragraph("Group: Maryam Yaseen (FA23-BCS-058), Ayesha Ahmed Saeed (FA23-BCS-018) · "
                     "Repository: github.com/maryamyaseen0209/Sign2Voice · Release tag: <b>v1.0-lab3</b>", sub),
           Spacer(1, 4)]
 
@@ -273,6 +273,6 @@ def footer(c, d):
 
 doc = SimpleDocTemplate(str(OUT), pagesize=A4, leftMargin=1.5 * cm, rightMargin=1.5 * cm, topMargin=1.2 * cm,
                         bottomMargin=1.3 * cm, title="Sign2Voice-PK Lab 3 Technical Report",
-                        author="Maryam Yaseen, Umm-e-Aimen")
+                        author="Maryam Yaseen, Ayesha Ahmed Saeed")
 doc.build(story, onFirstPage=footer, onLaterPages=footer)
 print("pages written")

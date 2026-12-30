@@ -1,0 +1,7 @@
+Model,Test Log-Loss,Test ECE
+Raw Temporal CNN,0.1913 ± 0.0269,0.1496 ± 0.0159
+HGN-5 Temporal CNN,0.0414 ± 0.0120,0.0159 ± 0.0015
+Raw Transformer,0.0625 ± 0.0118,0.0494 ± 0.0049
+HGN-5 Transformer,0.0309 ± 0.0105,0.0103 ± 0.0033
+MATS-Net HGN-5,0.0467 ± 0.0243,0.0103 ± 0.0037
+MATS-Net HGN-4,0.0528 ± 0.0215,0.0103 ± 0.0047

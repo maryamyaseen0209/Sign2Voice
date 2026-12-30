@@ -1,0 +1,2 @@
+tag,arch,representation,policy,params,params_M,size_MB,best_val_epoch,val_macro_f1,train_time_s,temperature,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,top5_accuracy,log_loss,roc_auc_macro_ovr,pr_auc_macro,ece,phone_macro_f1,webcam_macro_f1,cross_device_macro_f1,latency_ms,latency_p95_ms,sha256
+skeleton_gcn_adapted,skeleton_gcn_adapted,Raw-126,matched,145155,0.1452,0.5953,53,0.9478,597.3,0.5287,0.9279,0.9309,0.9254,0.9188,0.9265,0.988,0.2359,0.9994,0.9744,0.0216,0.1165,0.3523,0.2344,1.078,1.368,7db88518c67203434d5352dee9ce2e5f4f965d68bf3016a62e6222e06ab0a76b

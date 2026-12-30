@@ -1,0 +1,35 @@
+[START] raw_tcnn seed=63 device=cpu started_at=2026-12-29T11:04:23.231666+00:00 split_sha=422e82807424
+[raw_tcnn|s63] ep 01 loss 3.3703 trF1 0.3385 valF1 0.5919 *
+[raw_tcnn|s63] ep 02 loss 2.3511 trF1 0.7265 valF1 0.8368 *
+[raw_tcnn|s63] ep 03 loss 1.7624 trF1 0.8807 valF1 0.9342 *
+[raw_tcnn|s63] ep 04 loss 1.4109 trF1 0.9454 valF1 0.9523 *
+[raw_tcnn|s63] ep 05 loss 1.2566 trF1 0.9583 valF1 0.9425
+[raw_tcnn|s63] ep 06 loss 1.1836 trF1 0.9662 valF1 0.9697 *
+[raw_tcnn|s63] ep 07 loss 1.1200 trF1 0.9736 valF1 0.9700 *
+[raw_tcnn|s63] ep 08 loss 1.0804 trF1 0.9798 valF1 0.9879 *
+[raw_tcnn|s63] ep 09 loss 1.0562 trF1 0.9798 valF1 0.9937 *
+[raw_tcnn|s63] ep 10 loss 1.0363 trF1 0.9828 valF1 0.9828
+[raw_tcnn|s63] ep 11 loss 1.0147 trF1 0.9851 valF1 0.9888
+[raw_tcnn|s63] ep 12 loss 0.9966 trF1 0.9864 valF1 0.9937
+[raw_tcnn|s63] ep 13 loss 0.9829 trF1 0.9891 valF1 0.9865
+[raw_tcnn|s63] ep 14 loss 0.9809 trF1 0.9838 valF1 0.9907
+[raw_tcnn|s63] ep 15 loss 0.9528 trF1 0.9921 valF1 0.9936
+[raw_tcnn|s63] ep 16 loss 0.9335 trF1 0.9952 valF1 0.9979 *
+[raw_tcnn|s63] ep 17 loss 0.9302 trF1 0.9939 valF1 0.9979
+[raw_tcnn|s63] ep 18 loss 0.9345 trF1 0.9925 valF1 0.9957
+[raw_tcnn|s63] ep 19 loss 0.9208 trF1 0.9921 valF1 0.9979
+[raw_tcnn|s63] ep 20 loss 0.9159 trF1 0.9956 valF1 0.9957
+[raw_tcnn|s63] ep 21 loss 0.9127 trF1 0.9956 valF1 1.0000 *
+[raw_tcnn|s63] ep 22 loss 0.9104 trF1 0.9947 valF1 1.0000
+[raw_tcnn|s63] ep 23 loss 0.9137 trF1 0.9938 valF1 0.9979
+[raw_tcnn|s63] ep 24 loss 0.9113 trF1 0.9939 valF1 0.9979
+[raw_tcnn|s63] ep 25 loss 0.9085 trF1 0.9943 valF1 0.9979
+[raw_tcnn|s63] ep 26 loss 0.9032 trF1 0.9930 valF1 1.0000
+[raw_tcnn|s63] ep 27 loss 0.8954 trF1 0.9956 valF1 1.0000
+[raw_tcnn|s63] ep 28 loss 0.8843 trF1 0.9956 valF1 0.9979
+[raw_tcnn|s63] ep 29 loss 0.8863 trF1 0.9956 valF1 1.0000
+[raw_tcnn|s63] ep 30 loss 0.8788 trF1 0.9965 valF1 1.0000
+[raw_tcnn|s63] ep 31 loss 0.8812 trF1 0.9987 valF1 0.9979
+[raw_tcnn|s63] ep 32 loss 0.8787 trF1 0.9956 valF1 0.9979
+[raw_tcnn|s63] ep 33 loss 0.8732 trF1 0.9960 valF1 1.0000
+[EARLY_STOP] raw_tcnn|s63 stopped at epoch 33 (best_epoch=21, best_val_f1=1.0000)

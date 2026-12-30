@@ -1,0 +1,31 @@
+% Needs booktabs and graphicx
+\begin{table*}[htbp]
+\centering
+\caption{Uncalibrated (T=1.0) vs validation-fitted temperature scaling calibration metrics.}
+\label{tab:calibration}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrrrr}
+\toprule
+model & eval\_set & calibrated & temperature & accuracy & macro\_f1 & nll\_log\_loss & ece & brier \\
+\midrule
+v2\_MATS-Net & test & False & 1.0000 & 1.0000 & 1.0000 & 0.0894 & 0.0846 & 0.0089 \\
+v2\_MATS-Net & test & True & 0.5828 & 1.0000 & 1.0000 & 0.0018 & 0.0018 & 0.0001 \\
+v2\_MATS-Net & mobile & False & 1.0000 & 0.8904 & 0.8913 & 0.6481 & 0.1260 & 0.1952 \\
+v2\_MATS-Net & mobile & True & 0.5828 & 0.8904 & 0.8913 & 0.6422 & 0.0557 & 0.1762 \\
+v2\_MATS-Net & webcam & False & 1.0000 & 0.9278 & 0.9237 & 0.3695 & 0.1172 & 0.1104 \\
+v2\_MATS-Net & webcam & True & 0.5828 & 0.9278 & 0.9237 & 0.2723 & 0.0366 & 0.1043 \\
+v3\_HGN-5\_MATSNet & test & False & 1.0000 & 0.9860 & 0.9806 & 0.1386 & 0.0790 & 0.0284 \\
+v3\_HGN-5\_MATSNet & test & True & 0.6937 & 0.9860 & 0.9806 & 0.0731 & 0.0134 & 0.0217 \\
+v3\_HGN-5\_MATSNet & mobile & False & 1.0000 & 0.8019 & 0.7949 & 0.9768 & 0.1203 & 0.3185 \\
+v3\_HGN-5\_MATSNet & mobile & True & 0.6937 & 0.8019 & 0.7949 & 0.9579 & 0.0599 & 0.3015 \\
+v3\_HGN-5\_MATSNet & webcam & False & 1.0000 & 0.9024 & 0.8854 & 0.5576 & 0.1203 & 0.1673 \\
+v3\_HGN-5\_MATSNet & webcam & True & 0.6937 & 0.9024 & 0.8854 & 0.4948 & 0.0214 & 0.1485 \\
+v3\_HGN\_TCNN & test & False & 1.0000 & 0.9940 & 0.9914 & 0.2595 & 0.1972 & 0.0780 \\
+v3\_HGN\_TCNN & test & True & 0.5000 & 0.9940 & 0.9914 & 0.0299 & 0.0173 & 0.0104 \\
+v3\_HGN\_TCNN & mobile & False & 1.0000 & 0.8202 & 0.7994 & 0.9988 & 0.1821 & 0.3362 \\
+v3\_HGN\_TCNN & mobile & True & 0.5000 & 0.8202 & 0.7994 & 1.1132 & 0.0604 & 0.2835 \\
+v3\_HGN\_TCNN & webcam & False & 1.0000 & 0.8786 & 0.8537 & 0.7479 & 0.1830 & 0.2497 \\
+v3\_HGN\_TCNN & webcam & True & 0.5000 & 0.8786 & 0.8537 & 0.7398 & 0.0501 & 0.2037 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

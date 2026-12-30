@@ -1,0 +1,23 @@
+% Needs booktabs and graphicx
+\begin{table*}[htbp]
+\centering
+\caption{CPU latency by scope. Repetition counts vary by row.}
+\label{tab:latency}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllrrrrr}
+\toprule
+model & scope & device & num\_threads & repeats & mean\_ms & median\_ms & p95\_ms \\
+\midrule
+v2\_Temporal CNN & model\_only & cpu & 6 & 1000 & 0.4002 & 0.4052 & 0.4815 \\
+v2\_BiLSTM & model\_only & cpu & 6 & 1000 & 2.0952 & 2.1631 & 2.4890 \\
+v2\_BiGRU & model\_only & cpu & 6 & 1000 & 9.4653 & 9.4924 & 11.0004 \\
+v2\_Transformer Encoder & model\_only & cpu & 6 & 1000 & 0.9183 & 0.9465 & 1.0532 \\
+v2\_MATS-Net & model\_only & cpu & 6 & 1000 & 3.7757 & 3.9341 & 4.3883 \\
+v3\_HGN-5\_MATSNet & model\_only & cpu & 6 & 1000 & 3.7361 & 3.9233 & 4.2565 \\
+v3\_HGN\_TCNN & model\_only & cpu & 6 & 1000 & 0.8235 & 0.8670 & 0.9866 \\
+v3\_Raw\_TCNN & model\_only & cpu & 6 & 1000 & 0.3894 & 0.3883 & 0.4532 \\
+v2\_MATS-Net\_ModelPredictor & pipeline\_no\_explain & cpu & 6 & 100 & 3.7116 & 3.2393 & 4.5751 \\
+v2\_MATS-Net\_ModelPredictor & pipeline\_with\_xai\_occlusion & cpu & 6 & 20 & 30.7074 & 31.2698 & 33.4977 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

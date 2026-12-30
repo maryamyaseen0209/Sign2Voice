@@ -1,0 +1,55 @@
+class_name,is_prompt_focus_class,model_key,mobile_support,mobile_mean_prec,mobile_mean_recall,mobile_mean_f1,mobile_zero_recall_seeds,webcam_mean_f1,laptop_test_mean_f1,mobile_mean_hand_det_rate,mobile_mean_frame_count,top_mobile_confusion
+absolutely,False,raw_tcnn,31,0.5453,0.4,0.4578,1,0.986,0.9778,0.3611,60.0,
+absolutely,False,hgn_tcnn,31,0.6228,0.7097,0.6159,0,0.8379,1.0,0.3611,60.0,
+absolutely,False,raw_transformer,31,0.5375,0.8839,0.6626,0,0.9709,0.9,0.3611,60.0,
+absolutely,False,hgn_transformer,31,0.9026,0.729,0.7597,0,0.9598,1.0,0.3611,60.0,
+absolutely,False,mats_hgn4,31,0.8052,0.4323,0.5255,0,0.9028,1.0,0.3611,60.0,you (84/5s)
+absolutely,False,mats_hgn5,31,0.8423,0.8,0.7679,0,0.9505,1.0,0.3611,60.0,
+all,False,raw_tcnn,33,0.5269,0.4364,0.4555,0,0.0661,0.9628,0.6365,60.0,
+all,False,hgn_tcnn,33,1.0,0.4182,0.5803,0,0.0857,1.0,0.6365,60.0,umbrella (57/5s)
+all,False,raw_transformer,33,0.5453,0.1515,0.2292,0,0.0522,0.9895,0.6365,60.0,chimpanzee (115/5s)
+all,False,hgn_transformer,33,1.0,0.3333,0.4821,0,0.4789,1.0,0.6365,60.0,
+all,False,mats_hgn4,33,1.0,0.4182,0.5452,0,0.4961,0.981,0.6365,60.0,umbrella (64/5s)
+all,False,mats_hgn5,33,0.7917,0.4848,0.5845,1,0.4712,0.9799,0.6365,60.0,umbrella (39/5s)
+generator,True,raw_tcnn,31,0.86,0.0839,0.1479,0,0.0364,0.9778,0.7116,60.0,bench (75/5s)
+generator,True,hgn_tcnn,31,0.2591,0.0968,0.1171,1,0.0,0.8056,0.7116,60.0,donttouch (109/5s)
+generator,True,raw_transformer,31,0.0248,0.0129,0.0169,3,0.0174,1.0,0.7116,60.0,bench (128/5s)
+generator,True,hgn_transformer,31,0.1809,0.0645,0.0943,0,0.019,0.6929,0.7116,60.0,bear (58/5s)
+generator,True,mats_hgn4,31,0.254,0.0387,0.0591,2,0.0,0.6706,0.7116,60.0,donttouch (106/5s)
+generator,True,mats_hgn5,31,0.2885,0.0774,0.1027,1,0.0,0.7619,0.7116,60.0,donttouch (102/5s)
+hello,False,raw_tcnn,51,0.452,0.7922,0.5682,0,0.9103,0.9818,0.3917,60.0,
+hello,False,hgn_tcnn,51,0.9546,0.6627,0.762,0,0.9631,0.9455,0.3917,60.0,also (80/5s)
+hello,False,raw_transformer,51,0.9817,0.8157,0.8907,0,0.8799,1.0,0.3917,60.0,
+hello,False,hgn_transformer,51,0.9689,0.5686,0.698,0,0.9422,0.9667,0.3917,60.0,tissue (55/5s)
+hello,False,mats_hgn4,51,0.9504,0.6078,0.7318,0,0.9649,0.7049,0.3917,60.0,also (81/5s)
+hello,False,mats_hgn5,51,0.72,0.3294,0.4243,1,0.8713,0.9636,0.3917,60.0,also (167/5s)
+mobile_phone,True,raw_tcnn,32,0.0,0.0,0.0,5,0.0,1.0,0.6443,60.0,
+mobile_phone,True,hgn_tcnn,32,0.0,0.0,0.0,5,0.0,1.0,0.6443,60.0,left_hand (55/5s)
+mobile_phone,True,raw_transformer,32,0.0,0.0,0.0,5,0.0,1.0,0.6443,60.0,
+mobile_phone,True,hgn_transformer,32,0.0,0.0,0.0,5,0.0,1.0,0.6443,60.0,left_hand (60/5s)
+mobile_phone,True,mats_hgn4,32,0.0,0.0,0.0,5,0.0,1.0,0.6443,60.0,aircrash (84/5s)
+mobile_phone,True,mats_hgn5,32,0.0,0.0,0.0,5,0.0,1.0,0.6443,60.0,aircrash (105/5s)
+thankyou,False,raw_tcnn,50,0.3333,0.08,0.1255,3,0.8027,1.0,0.3827,60.0,have_a_good_day (111/5s)
+thankyou,False,hgn_tcnn,50,0.9779,0.488,0.6346,0,0.9424,1.0,0.3827,60.0,have_a_good_day (57/5s)
+thankyou,False,raw_transformer,50,0.888,0.684,0.7472,0,0.7738,0.9273,0.3827,60.0,
+thankyou,False,hgn_transformer,50,0.9813,0.624,0.7471,0,0.9226,0.9636,0.3827,60.0,
+thankyou,False,mats_hgn4,50,0.9318,0.512,0.618,0,0.9291,1.0,0.3827,60.0,bring (47/5s)
+thankyou,False,mats_hgn5,50,0.6737,0.356,0.4235,1,0.7348,0.9818,0.3827,60.0,bring (42/5s)
+toothbrush,True,raw_tcnn,31,0.0,0.0,0.0,5,0.7707,1.0,0.7725,60.0,
+toothbrush,True,hgn_tcnn,31,0.0,0.0,0.0,5,0.9522,1.0,0.7725,60.0,nailcutter (147/5s)
+toothbrush,True,raw_transformer,31,0.0,0.0,0.0,5,0.6393,1.0,0.7725,60.0,toothpaste (118/5s)
+toothbrush,True,hgn_transformer,31,0.0,0.0,0.0,5,0.8815,1.0,0.7725,60.0,toothpaste (125/5s)
+toothbrush,True,mats_hgn4,31,0.0,0.0,0.0,5,0.9133,1.0,0.7725,60.0,toothpaste (114/5s)
+toothbrush,True,mats_hgn5,31,0.0,0.0,0.0,5,0.9735,1.0,0.7725,60.0,toothpaste (90/5s)
+toothpaste,True,raw_tcnn,32,0.0,0.0,0.0,5,0.8104,1.0,0.4072,60.0,toothbrush (156/5s)
+toothpaste,True,hgn_tcnn,32,0.0,0.0,0.0,5,0.0,0.9895,0.4072,60.0,toothbrush (160/5s)
+toothpaste,True,raw_transformer,32,0.0,0.0,0.0,5,0.963,1.0,0.4072,60.0,toothbrush (155/5s)
+toothpaste,True,hgn_transformer,32,0.0,0.0,0.0,5,0.3495,1.0,0.4072,60.0,toothbrush (149/5s)
+toothpaste,True,mats_hgn4,32,0.0,0.0,0.0,5,0.5971,1.0,0.4072,60.0,toothbrush (140/5s)
+toothpaste,True,mats_hgn5,32,0.0,0.0,0.0,5,0.3419,1.0,0.4072,60.0,toothbrush (160/5s)
+where,False,raw_tcnn,51,0.8282,0.2549,0.3688,0,,1.0,0.3895,60.0,bring (136/5s)
+where,False,hgn_tcnn,51,0.7909,0.251,0.3652,1,,0.9818,0.3895,60.0,bring (189/5s)
+where,False,raw_transformer,51,0.8723,0.5098,0.6152,0,,1.0,0.3895,60.0,
+where,False,hgn_transformer,51,0.7245,0.2078,0.3049,0,,1.0,0.3895,60.0,bring (192/5s)
+where,False,mats_hgn4,51,0.7978,0.4353,0.5539,0,,1.0,0.3895,60.0,bring (143/5s)
+where,False,mats_hgn5,51,0.8728,0.2471,0.3588,0,,0.9818,0.3895,60.0,bring (189/5s)

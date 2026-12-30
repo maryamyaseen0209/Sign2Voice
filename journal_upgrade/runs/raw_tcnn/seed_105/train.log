@@ -1,0 +1,28 @@
+[START] raw_tcnn seed=105 device=cpu started_at=2026-12-29T11:10:51.244696+00:00 split_sha=422e82807424
+[raw_tcnn|s105] ep 01 loss 3.3327 trF1 0.3516 valF1 0.5782 *
+[raw_tcnn|s105] ep 02 loss 2.3155 trF1 0.7240 valF1 0.9054 *
+[raw_tcnn|s105] ep 03 loss 1.7408 trF1 0.8884 valF1 0.9487 *
+[raw_tcnn|s105] ep 04 loss 1.4258 trF1 0.9350 valF1 0.9363
+[raw_tcnn|s105] ep 05 loss 1.2627 trF1 0.9527 valF1 0.9961 *
+[raw_tcnn|s105] ep 06 loss 1.1660 trF1 0.9692 valF1 0.9956
+[raw_tcnn|s105] ep 07 loss 1.1166 trF1 0.9733 valF1 0.9917
+[raw_tcnn|s105] ep 08 loss 1.0741 trF1 0.9781 valF1 0.9676
+[raw_tcnn|s105] ep 09 loss 1.0561 trF1 0.9728 valF1 0.9870
+[raw_tcnn|s105] ep 10 loss 1.0305 trF1 0.9820 valF1 0.9859
+[raw_tcnn|s105] ep 11 loss 0.9777 trF1 0.9925 valF1 0.9979 *
+[raw_tcnn|s105] ep 12 loss 0.9659 trF1 0.9886 valF1 0.9955
+[raw_tcnn|s105] ep 13 loss 0.9606 trF1 0.9881 valF1 0.9979
+[raw_tcnn|s105] ep 14 loss 0.9508 trF1 0.9895 valF1 1.0000 *
+[raw_tcnn|s105] ep 15 loss 0.9433 trF1 0.9938 valF1 0.9979
+[raw_tcnn|s105] ep 16 loss 0.9392 trF1 0.9921 valF1 1.0000
+[raw_tcnn|s105] ep 17 loss 0.9342 trF1 0.9947 valF1 0.9979
+[raw_tcnn|s105] ep 18 loss 0.9258 trF1 0.9943 valF1 1.0000
+[raw_tcnn|s105] ep 19 loss 0.9285 trF1 0.9947 valF1 0.9979
+[raw_tcnn|s105] ep 20 loss 0.9117 trF1 0.9947 valF1 1.0000
+[raw_tcnn|s105] ep 21 loss 0.9076 trF1 0.9969 valF1 1.0000
+[raw_tcnn|s105] ep 22 loss 0.9001 trF1 0.9969 valF1 1.0000
+[raw_tcnn|s105] ep 23 loss 0.9016 trF1 0.9934 valF1 0.9979
+[raw_tcnn|s105] ep 24 loss 0.8990 trF1 0.9965 valF1 1.0000
+[raw_tcnn|s105] ep 25 loss 0.8943 trF1 0.9969 valF1 1.0000
+[raw_tcnn|s105] ep 26 loss 0.8881 trF1 0.9956 valF1 1.0000
+[EARLY_STOP] raw_tcnn|s105 stopped at epoch 26 (best_epoch=14, best_val_f1=1.0000)
